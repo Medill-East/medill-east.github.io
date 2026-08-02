@@ -13,12 +13,16 @@
 </script>
 <% } %>
 
+
+
 <%- partial('_partial/post-cover') %>
 
 <%
     var isTocEnable = theme.toc.enable && String(page.toc) !== 'false';
     var containerClass = isTocEnable ? 'post-container' : 'container';
 %>
+
+
 
 <main class="<%- containerClass %> content">
 
@@ -27,6 +31,16 @@
     <% } else { %>
     <%- partial('_partial/post-detail.ejs') %>
     <% } %>
+
+<!--PC版-->
+<div id="SOHUCS" sid="请将此处替换为配置SourceID的语句"></div>
+<script charset="utf-8" type="text/javascript" src="https://cy-cdn.kuaizhan.com/upload/changyan.js"></script>
+<script type="text/javascript">
+  window.changyan.api.config({
+    appid: 'cyvKzdPmz',
+    conf: 'prod_7376b8af4a89571f0af28ef94e7ec3e7'
+  });
+</script>
 
 </main>
 
@@ -38,3 +52,4 @@
     });
 </script>
 <% } %>
+

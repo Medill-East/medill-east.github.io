@@ -137,10 +137,10 @@ indexbtn:
 # 首页 banner 中的第二行个人信息配置，留空即不启用
 socialLink:
   github:  https://github.com/Medill-East
-  email: #1181062873@qq.com
+  email: haodong.liao@gmail.com
   facebook: # https://www.facebook.com/xxx
   twitter: # https://twitter.com/xxx
-  qq: #1181062873
+  qq: 931516831
   weibo: # https://weibo.com/xxx
   zhihu: # https://www.zhihu.com/xxx
   rss: #true # true、false
@@ -151,7 +151,7 @@ socialLink:
 # 可以在某篇文章的 Front-matter 中再加上`toc: false`，使该篇文章关闭TOC目录功能
 toc:
   enable: true
-  heading: h2, h3, h4
+  heading: h1, h2, h3, h4
   collapseDepth: 0 # 目录默认展开层级
   showToggleBtn: true # 是否显示切换TOC目录展开收缩的按钮
 
@@ -183,7 +183,7 @@ copyright:
 # 是否激活mathjax数学公式，这是全局配置，但文章仍然不会都开启mathjax渲染，
 # 考虑到mathjax加载比较耗时，你还需要在需要渲染的文章的Front-matter中再加上`mathjax: true`才行.
 mathjax:
-  enable: false
+  enable: true
   cdn: https://cdn.bootcss.com/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_HTMLorMML
 
 # Post word count, reading duration, site total word count.
@@ -208,9 +208,71 @@ clicklove:
 # 在”关于”页面中配置个人信息，包括头像、职业和个人介绍.
 profile:
   avatar: /medias/avatar.jpg
-  career: Product Management
-  introduction: #If you wish to succeed, you should use persistence as your good friend, experience as your reference, prudence as your brother and hope as your sentry.
-    I am a first-year MSc student at the University Of Copenhagen, Denmark. Being interested in spatial-temporal perception in virtual reality, I am pursuing to achieve a better user experience of ”Make happy longer, make bitter shorter”.
+  # career: Product Management
+  introduction: |
+    自 2022 年 9 月加入游戏行业。
+
+    因对“道家哲学的游戏化表达”感兴趣，不断学习，希望能够形成自己独特的游戏设计哲学。
+
+    受陈星汉（Jenova Chen）启发，尝试构建情绪化游戏设计系统（Emotional Game Design System, EGDS）作为设计方法论。
+
+    后受荣格的阴影（Shadow）和自性化（Individuation）概念启发，希望为了自己，和如我一般的人，创造发现阴影和成为自己的机会。
+
+
+    Join the game industry in September 2022.
+
+    Driven by a deep interest in the gamified expression of Taoist philosophy, I continue to explore and learn, aspiring to develop my own distinctive philosophy of game design.
+
+    Inspired by Jenova Chen, I am developing the Emotional Game Design System (EGDS) — a methodological framework for crafting emotional player experiences.
+
+    Guided by Carl Jung’s concept of the Shadow and Individuation, I seek to create opportunities — for myself and for those like me — to discover and embrace our hidden selves, moving toward wholeness through games.
+
+# config my game demos informations in about page.
+# If you don't want to display this `My Demos` content, you can deactivate or delete this configuration.
+# 在“关于”页面配置"我的游戏 Demo"信息，如果你不需要这些信息则可以将其设置为不激活或者将其删除.
+mydemos:
+  enable: true
+  data:
+    Piece Work:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #4A4858 0%, #CB2B2B 100%)'
+      url: https://medill-east.github.io/2026/08/02/20260802-after-finishing-gmtk-game-jam-2026/
+      desc: 写于 2026 年 8 月，对 2026 年 7 月参与 GMTK Game Jam 2026（主题 Countdown）制作的节奏音游《Piece Work》的制作复盘。
+    20 Years:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #263e62 0%, #922622 100%)'
+      url: https://medill-east.github.io/2026/01/11/2026-0111-after-finishing-thatgamejam01/
+      desc: 写于 2026 年 1 月，对 2025 年 12 月 至 2026 年 1 月参与 thatgamejam#01 制作的步行解谜游戏《20 Years》的制作复盘。
+    Eric the Office Breaker & Slices of Shadows:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #BA8B02 0%, #181818 100%)'
+      url: https://medill-east.github.io/2025/08/09/2025-0809-after-finishing-gmtk-game-jam-2025/
+      desc: 写于 2025 年 8 月，对 2025 年 8 月参与 GMTK Game Jam 2025 制作的屏幕点击类游戏，以及随后基于相同素材但是不同叙事主题所做的另一款屏幕点击类游戏的制作复盘。
+    Simulator of the Meaning of Life Game Demo:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #cc5333 0%, #23074d 100%)'
+      url: https://medill-east.github.io/2024/02/25/20240225-simulator-of-the-meaning-of-life/
+      desc: 写于 2024 年 2 月，对 2022 年 11 月至 2024 年 2 月制作的基于 AI 的《人生意义模拟器》游戏 Demo 进行展示及制作复盘。
+    Earn the Name Back For Shadow Puppets Game Demo:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #A3672B 0%, #CEB398 100%)'
+      url: https://medill-east.github.io/2022/08/29/20220829-earnthenamebackforshadowpuppets-demo-showcase-analysis/
+      desc: 写于 2022 年 8 月，对 2022 年 6 至 7 月参与制作的类银河恶魔城横版闯关游戏 Demo 《悬灯与玄灯》所做的展示及制作复盘分析。
+    Yin Yang Messenger Game Demo:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #000000 0%, #82AABE 100%)'
+      url: https://medill-east.github.io/2022/05/29/20220529-yinyangmeseenger-demo-showcase-analysis/
+      desc: 写于 2022 年 5 月，对独立制作于 2022 年 2 月的 2D 平台跳跃解密类游戏的 Demo 所做的展示及分析。
+    Space Jumper Game Demo:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #60A48F 0%, #005863 100%)'
+      url: https://haodongliao.itch.io/my-3d-platformer
+      desc: 制作于 2022 年 2 月的 3D 平台跳跃类小游戏 Demo，欢迎试玩。 
+    For Love Demo 展示及分析:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #DEE0DF 0%, #81C784 100%)'
+      url: https://medill-east.github.io/2021/10/26/for-love-demo-showcase-and-analysis/
+      desc: 写于 2021 年 10 月，对 2018 年 1 月 GGJ 2018 China X CiGA - Chengdu 参与制作的屏幕避障类手游所做的展示及分析。
 
 # config my projects informations in about page.
 # If you don't want to display this `My Projects` content, you can deactivate or delete this configuration.
@@ -218,27 +280,107 @@ profile:
 myProjects:
   enable: true
   data:
-    # hexo-theme-matery:
-    #   icon: fas fa-file-alt
-    #   iconBackground: 'linear-gradient(to bottom right, #66BB6A 0%, #81C784 100%)'
-    #   url: http://github.com/blinkfox/hexo-theme-matery
-    #   desc: This is a Hexo blog theme with 'Material Design' and responsive design.
-    # Fenix:
-    #     icon: fas fa-database
-    #     iconBackground: 'linear-gradient(to bottom right, #F06292 0%, #EF5350 100%)'
-    #     url: https://github.com/blinkfox/fenix
-    #     desc: 这是 Spring Data JPA 复杂或动态 SQL 查询的扩展库。
-    # typora-vue-theme:
-    #     icon: fas fa-file-alt
-    #     iconBackground: 'linear-gradient(to bottom right, #29B6F6 0%, #1E88E5 100%)'
-    #     url: https://github.com/blinkfox/typora-vue-theme
-    #     desc: This is a typora theme inspired by Vue document style.
+    多重人生玩后感 - 你能活出怎样的人生:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #12c2e9 0%, #f64f59 100%)'
+      url: https://medill-east.github.io/2025/11/29/2025-1129-after-playing-the-alters/
+      desc: 写于 2025 年 11 月，基于 EGDS 对游戏《多重人生》的游玩历程进行反思。
+    Pull the Trigger One-Page Design:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #CC95C0 0%, #7AA1D2 100%)'
+      url: https://medill-east.github.io/2024/01/21/20240121-cfgd-chap3-challenge4-electricity
+      desc: 对 2024 年 1 月创作的以电力为主题的谜题《Pull the Trigger》的构思复盘。
+    密码谜题:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #12c2e9 0%, #f64f59 100%)'
+      url: https://medill-east.github.io/2024/01/07/20240107-cfgd-chap3-challenge3-password
+      desc: 对 2024 年 1 月创作的以密码为主题的三个谜题的构思复盘。
+    卦象迷宫 One-Page Design:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #ffffff 0%, #000000 100%)'
+      url: https://medill-east.github.io/2023/11/26/20231126-cfgd-chap3-challenge2-maze
+      desc: 写于 2023 年 11 月，对自制的以迷宫为主题的谜题《卦象迷宫》的构思复盘。
+    PKM 在 Obsidian 上的卡片盒笔记法实践:
+      icon: fas fa-brain
+      iconBackground: 'linear-gradient(to bottom right, #673AB7 0%, #512DA8 100%)'
+      url: https://medill-east.github.io/2023/11/05/20231105-pkm-my-workflow
+      desc: 写于 2023 年 11 月，有关 PKM 和个人在 Obsidian 上使用卡片盒笔记法的实践的 PPT。 
+    对游戏中“禁锢”机制的解构及为百战天龙构思的炸弹谜题:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #108dc7 0%, #ef8e38 100%)'
+      url: https://medill-east.github.io/2023/11/05/20231105-cfgd-chap3-challenge1-bomb
+      desc: 写于 2023 年 11 月，对自制的以百战天龙为背景的炸弹谜题所做的构思复盘。 
+    灵宅救孩 One-Page Design:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #ff9966 0%, #5b9bd5 100%)'
+      url: https://medill-east.github.io/2023/09/24/20230924-cfgd-chap2-challenge3-exploration/
+      desc: 写于 2023 年 9 月，对自制游戏《灵宅救孩》的 One-Page Design 所做的构思复盘。 
+    海内十洲 One-Page Design:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #203A43 0%, #2C5364 100%)'
+      url: https://medill-east.github.io/2023/09/03/20230903-ten-continents-in-the-sea/
+      desc: 写于 2023 年 9 月，对自制游戏《海内十洲》的 One-Page Design 所做的构思复盘。 
+    Content-Linker Plugin:
+      icon: fas fa-code
+      iconBackground: 'linear-gradient(to bottom right, #fbc2eb 0%, #a6c1ee 100%)'
+      url: https://medill-east.github.io/2023/08/26/20230826-obsidian-content-linker-plugin-development-review/
+      desc: 写于 2023 年 8 月，对自制 Obsidian 插件《Content-Linker》的开发回顾。 
+    生克之路 One-Page Design:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #00d2ff 0%, #3a7bd5 100%)'
+      url: https://medill-east.github.io/2023/08/13/20230813-the-way-of-create-and-destory/
+      desc: 写于 2023 年 8 月，对自制游戏《生克之路》的 One-Page Design 所做的构思复盘。 
+    Avatar The Game Teardown Analysis:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #0B1337 0%, #0E376F 100%)'
+      url: https://medill-east.github.io/2022/08/14/20220813-teardown-analysis-avatar-the-game/
+      desc: 写于 2022 年 8 月，对游戏《Avatar The Game》所做的 Teardown Analysis。 
+    暗黑破坏神 3 Teardown Analysis:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #53115C 0%, #394673 100%)'
+      url: https://medill-east.github.io/2022/03/06/teardown-analysis-diabolo/
+      desc: 写于 2022 年 3 月，对游戏《暗黑破坏神 3》所做的 Teardown Analysis。 
+    枪火重生 Teardown Analysis:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #235050 0%, #ECEDC1 100%)'
+      url: https://medill-east.github.io/2021/12/12/teardown-analysis-gunfire-reborn/
+      desc: 写于 2021 年 12 月，对游戏《枪火重生》所做的 Teardown Analysis。 
+    Florence 目标体验及设计反思:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #598CC5 0%, #FFF300 100%)'
+      url: https://medill-east.github.io/2021/11/16/thinking-of-the-florence/
+      desc: 写于 2021 年 11 月，对游戏《Florence》所做的目标体验及设计反思。
+    Clash Heroes 目标体验思考及设计反思:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #503F75 0%, #BD5E74 100%)'
+      url: https://medill-east.github.io/2021/11/06/thinking-of-the-clash-heroes/
+      desc: 写于 2021 年 11 月，对所放出的《Clash Heroes》游戏视频所做的目标体验思考及设计反思。
+    英雄联盟与王者荣耀玩家分段分析:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #1F1F21 0%, #F3C6AC 100%)'
+      url: https://medill-east.github.io/2021/07/26/analysis-of-league-of-legends-and-glory-of-kings-players-segmented/
+      desc: 写于 2021 年 7 月的英雄联盟与王者荣耀玩家分段分析。      
+    神将三国首充策划案:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #F06292 0%, #F3C6AC 100%)'
+      url: https://medill-east.github.io/2021/07/26/shen-jiang-san-guo-first-recharge-plan/
+      desc: 写于 2021 年 7 月的神将三国首充策划案。
+    神将三国游戏体验报告:
+      icon: fas fa-gamepad
+      iconBackground: 'linear-gradient(to bottom right, #A59BB3 0%, #F3C6AC 100%)'
+      url: https://medill-east.github.io/2021/07/26/shen-jiang-san-guo-game-experience-report/
+      desc: 写于 2021 年 7 月的神将三国游戏体验报告。
+    iOS 平台日历软件需求文档:
+      icon: far fa-calendar-check
+      iconBackground: 'linear-gradient(to bottom right, #66BB6A 0%, #81C784 100%)'
+      url: https://op45siya8y.feishu.cn/docs/doccnvPgyHWVyvXrxjIuiVdSJor?from=from_copylink
+      desc: 写于 2021 年 6 月的 iOS 平台日历软件需求文档。
 
 # config my skills informations in about page.
 # If you don't want to display this `My Skills` content, you can deactivate or delete this configuration.
 # 在“关于”页面配置"我的技能"信息，如果你不需要这些信息则可以将其设置为不激活或者将其删除.
 mySkills:
-  enable: true
+  enable: false
   data:
     # Java:
     #   background: 'linear-gradient(to right, #FF0066 0%, #FF00CC 100%)'
@@ -411,8 +553,8 @@ busuanziStatistics:
 # Add google analytics configuration
 # 添加 Google Analytics 配置
 googleAnalytics:
-  enable: false
-  id:
+  enable: true
+  id: G-JZWMY49RQS
 
 # Add baidu analytics configuration
 # 添加 baidu Analytics 配置
@@ -652,3 +794,19 @@ bbtime:
  appId: # 你的appId
  appKey: # 你的appKey
  serverURLs: # https://你的api
+
+#Google Analytics
+# google_analytics: G-JZWMY49RQS  # your google analytics
+
+# extensions
+plugins:
+# - hexo-generator-feed
+- hexo-generator-sitemap
+# #feed atom
+# feed:
+# type: atom
+# path: atom.xml
+# limit: 20
+#sitemap
+sitemap:
+path: sitemap.xml

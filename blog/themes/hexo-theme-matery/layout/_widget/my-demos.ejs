@@ -1,0 +1,31 @@
+<% 
+// the demos information of theme _config.yml. 
+var mydemos=theme.mydemos.data; 
+%>
+  <div class="my-demos">
+    <div class="title center-align" data-aos="zoom-in-up">
+      <i class="fas fa-gamepad"></i>&nbsp;&nbsp;<%- __('My Demos') %>
+    </div>
+    <div class="row">
+      <% if (mydemos) { %>
+        <% Object.keys(mydemos).forEach(function(project) { %>
+          <div class="col s12 m6 l4" data-aos="fade-up">
+            <div class="info center-align">
+              <a href="<%- mydemos[project].url %>" class="icon"
+                style="background: <%- mydemos[project].iconBackground %>" target="_blank">
+                <i class="<%- mydemos[project].icon %>"></i>
+              </a>
+              <div class="info-title">
+                <a href="<%- url_for(mydemos[project].url) %>" target="_blank">
+                  <%- project %>
+                </a>
+              </div>
+              <div class="info-desc">
+                <%= mydemos[project].desc %>
+              </div>
+            </div>
+          </div>
+          <% }); %>
+            <% } %>
+    </div>
+  </div>

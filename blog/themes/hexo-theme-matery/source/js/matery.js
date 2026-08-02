@@ -72,23 +72,52 @@ $(function () {
     let articleInit = function () {
         $('#articleContent a').attr('target', '_blank');
 
+        // 渲染 Obsidian 风格 [[content]] 链接为带浅灰底的 span
+        function renderObsidianLinks() {
+            var ac = document.getElementById('articleContent');
+            if (!ac) return;
+            // 只处理文本节点，避免破坏已有 HTML
+            var walker = document.createTreeWalker(ac, NodeFilter.SHOW_TEXT, null, false);
+            var nodes = [];
+            while (walker.nextNode()) nodes.push(walker.currentNode);
+            nodes.forEach(function(node) {
+                var replaced = node.nodeValue.replace(/\[\[([^\[\]]+)\]\]/g, function(_, content) {
+                    return '<span class="obsidian-link">' + content + '</span>';
+                });
+                if (replaced !== node.nodeValue) {
+                    var span = document.createElement('span');
+                    span.innerHTML = replaced;
+                    node.parentNode.replaceChild(span, node);
+                }
+            });
+        }
+
+        // 图片添加字幕（改进：忽略仅表示尺寸的部分，例如 "900x506"，并在 "Caption | 900x506" 这种写法中只保留 caption）
+        function extractCaption(text) {
+            if (typeof text === 'undefined' || text === null) return '';
+            text = String(text);
+            if (text.trim() === '') return '';
+            // 以 | 分割并 trim 每段，优先返回第一个既非空又不是尺寸的段
+            var parts = text.split('|').map(function (s) { return s.trim(); });
+            // Match single numbers (e.g. "900"), dimension pairs ("900x506", "900×506")
+            // and optional units like px/em/rem/% so they are treated as size-only tokens.
+            var sizeRegex = /^\d+\s*(?:[x×]\s*\d+)?\s*(?:px|em|rem|%)?$/i;
+            for (var i = 0; i < parts.length; i++) {
+                var p = parts[i];
+                if (p && !sizeRegex.test(p)) return p;
+            }
+            return '';
+        }
+
         $('#articleContent img').each(function () {
             let imgPath = $(this).attr('src');
             $(this).wrap('<div class="img-item" data-src="' + imgPath + '" data-sub-html=".caption"></div>');
             // 图片添加阴影
             $(this).addClass("img-shadow img-margin");
-            // 图片添加字幕
+            // 图片添加字幕（优先 alt，再 fallback 到 title），并过滤尺寸-only 文本
             let alt = $(this).attr('alt');
             let title = $(this).attr('title');
-            let captionText = "";
-            // 如果alt为空，title来替
-            if (alt === undefined || alt === "") {
-                if (title !== undefined && title !== "") {
-                    captionText = title;
-                }
-            } else {
-                captionText = alt;
-            }
+            let captionText = extractCaption(alt) || extractCaption(title);
             // 字幕不空，添加之
             if (captionText !== "") {
                 let captionDiv = document.createElement('div');
@@ -97,7 +126,7 @@ $(function () {
                 captionEle.className = 'center-caption';
                 captionEle.innerText = captionText;
                 captionDiv.appendChild(captionEle);
-                this.insertAdjacentElement('afterend', captionDiv)
+                this.insertAdjacentElement('afterend', captionDiv);
             }
         });
         $('#articleContent, #myGallery').lightGallery({
@@ -113,6 +142,7 @@ $(function () {
                 progressElement.style.width = y * 100 + '%';
             });
         }
+        renderObsidianLinks();
     };
     articleInit();
 

@@ -3,6 +3,11 @@
     .about-cover {
         height: 75vh;
     }
+    .introduction {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        text-align: left !important;
+    }
 </style>
 
 <%- partial('_partial/bg-cover') %>
@@ -44,6 +49,10 @@
                 <div class="introduction center-align" data-aos="fade-up"><%= theme.profile.introduction %></div>
 
                 <%- partial('_widget/post-charts') %>
+
+                <% if (theme.mydemos && theme.mydemos.enable) { %>
+                <%- partial('_widget/my-demos') %>
+                <% } %>
 
                 <% if (theme.myProjects && theme.myProjects.enable) { %>
                 <%- partial('_widget/my-projects') %>

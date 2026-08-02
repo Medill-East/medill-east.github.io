@@ -9,26 +9,17 @@ mathjax: true
 summary: 最近在学产品经理的课，有了呈现作品集的需求，遂在网上寻找教程搭建 Blog，在此记录搭建过程。
 tags: blog-building
 categories: Blog
-
 ---
 
+## 20210524 Start to build
 
+### Why
 
----
+最近在学产品经理的课，有了呈现作品集的需求，遂在网上寻找教程搭建 Blog，最终选定了[这篇](https://zhuanlan.zhihu.com/p/35668237)详细的教程，在此记录搭建过程。
 
-[toc]
+### What
 
----
-
-# 20210524 Start to build
-
-## Why
-
-最近在学产品经理的课，有了呈现作品集的需求，遂在网上寻找教程搭建 Blog，最终选定了[这篇]((https://zhuanlan.zhihu.com/p/35668237))详细的教程，在此记录搭建过程。
-
-## What
-
-### Node.js 安装
+#### Node.js 安装
 
 去到官网下载[Node.js 安装包](https://nodejs.org/zh-cn/download/)，按提示安装就好啦。
 
@@ -38,21 +29,21 @@ categories: Blog
 node -v
 ```
 
-### Git 安装
+#### Git 安装
 
 [Git 下载页面](https://git-scm.com/downloads)
 
 > 因为很久之前已经安装过 Git，所以详细步骤先按下不表
 
-### Github 注册及仓库新建
+#### Github 注册及仓库新建
 
-#### Github 注册
+##### Github 注册
 
 移步 [Github 官网](https://github.com/) 完成注册。
 
 > 详细过程这里也按下不表，理由同上
 
-#### 仓库搭建
+##### 仓库搭建
 
 注册完账号后回到自己的页面，然后选择新建仓库：
 
@@ -78,7 +69,7 @@ node -v
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20210524121147.png)
 
-### 安装 Hexo
+#### 安装 Hexo
 
 [教程](https://zhuanlan.zhihu.com/p/35668237)中这里是在本地找了一个位置新建了一个文件夹来存放博客文件，暂时没搞懂和直接放 `github` 上的区别... 
 
@@ -131,7 +122,7 @@ hexo s
 
 然后按 `ctrl + c` 关闭本地服务器。
 
-### 连接 Github 与本地
+#### 连接 Github 与本地
 
 打开命令行后输入如下指令，记得将相应用户名和邮箱改成自己的：
 
@@ -180,7 +171,7 @@ deploy:
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20210524122756.png)
 
-### 写文章 发布文章
+#### 写文章 发布文章
 
 在博客根目录下输入以下指令安装扩展：
 
@@ -222,7 +213,7 @@ hexo d
 
 ---
 
-# 20210526 解决 CSS 样式不加载的问题
+## 20210526 解决 CSS 样式不加载的问题
 
 按照如上步骤配置之后出现了一个问题：在本地预览能够看到的效果部署到网页之后没了 CSS 的效果，所以这里先对这个问题进行一下解决。
 
@@ -245,13 +236,13 @@ root: /
 
 ---
 
-# 20210527 更换主题
+## 20210527 更换主题
 
 这里和 [超详细Hexo+Github博客搭建小白教程](https://zhuanlan.zhihu.com/p/35668237) 中一样，采用的是 [blinkfox](https://blinkfox.github.io/) 的 [Hexo博客主题之hexo-theme-matery的介绍](http://blinkfox.com/2018/09/28/qian-duan/hexo-bo-ke-zhu-ti-zhi-hexo-theme-matery-de-jie-shao/) 该主题。
 
 以下为过程记录。
 
-## 下载
+### 下载
 
 进入根目录的 `themes` 文件夹下，用命令行下载：
 
@@ -260,9 +251,9 @@ git clone https://github.com/blinkfox/hexo-theme-matery.git
 ```
 
 
-## 配置
+### 配置
 
-### 切换主题
+#### 切换主题
 
 修改根目录下 `_config.yml` 的 `theme` 的值：
 
@@ -274,7 +265,7 @@ theme: hexo-theme-matery
  -  两个 `per_page` 的分页条数设为 `6` 的倍数，以优化显示
  -  若是中文用户可以修改 `language` 的值为 `zh-CN`
 
-### 新建分类 categories 页
+#### 新建分类 categories 页
 
 `categories` 用于展示所有分类， 若是 `source` 目录下还没有 `categories/index.md` 文件，就需要新建一个，回到博客根目录(`blog`文件夹)之后运行以下代码：
 
@@ -293,7 +284,7 @@ layout: "categories"
 ---
 ```
 
-### 新建标签 tags 页
+#### 新建标签 tags 页
 
 `tags`页用于展示所有标签，若是 `source` 目录下还没有 `tags/index.md` 文件，就需要新建一个，回到博客根目录(`blog`文件夹)之后运行以下代码：
 
@@ -312,7 +303,7 @@ layout: "tags"
 ---
 ```
 
-### 新建关于我 about 页
+#### 新建关于我 about 页
 
 `about` 页用于展示关于我和我的博客的信息，若是 `source` 目录下还没有 `about/index.md` 文件，就需要新建一个，回到博客根目录(`blog`文件夹)之后运行以下代码：
 
@@ -331,7 +322,7 @@ layout: "about"
 ---
 ```
 
-### 新建友链 friends 页（可选）
+#### 新建友链 friends 页（可选）
 
 `friends` 页用于展示友情链接，若是 `source` 目录下还没有 `friends/index.md` 文件，就需要新建一个，回到博客根目录(`blog`文件夹)之后运行以下代码：
 
@@ -374,7 +365,7 @@ layout: "friends"
 }]
 ```
 
-### 代码高亮
+#### 代码高亮
 
 使用了 [hexo-prism-plugin](https://github.com/ele828/hexo-prism-plugin) 的 Hexo 插件做代码高亮。返回根目录 `blog` 之后运行如下代码：
 
@@ -397,8 +388,8 @@ prism_plugin:
 
 ---
 
-# 20210530 
-### 搜索
+## 20210530 
+#### 搜索
 
 主题中使用了 [hexo-generator-search](https://github.com/wzpan/hexo-generator-search) 的 Hexo 插件来做内容搜索，先回到根目录后，命令如下：
 
@@ -414,7 +405,7 @@ search:
   field: post
 ```
 
-### 中文链接转拼音（可选）
+#### 中文链接转拼音（可选）
 
 Hexo 默认会使得名称为中文的文章的永久链接中也有中文，这样会降低兼容性，而且 `gitment` 评论对中文链接也不支持，这里和教程中一样，使用 [hexo-permalink-pinyin ](https://github.com/viko16/hexo-permalink-pinyin) Hexo 插件在生成文章时生成中文拼音的永久链接：
 
@@ -430,7 +421,7 @@ permalink_pinyin:
   separator: '-' # default: '-'
 ```
 
-### 文章字数统计（可选）
+#### 文章字数统计（可选）
 
 这里和教程中一样，使用 [hexo-wordcount ](https://github.com/willin/hexo-wordcount) Hexo 插件统计文章字数、阅读时长信息：
 
@@ -448,7 +439,7 @@ wordCount:
   totalCount: true
 ```
 
-### 添加 RSS 订阅支持（可选）
+#### 添加 RSS 订阅支持（可选）
 
 这里和教程中一样，使用 [hexo-generator-feed ](https://github.com/hexojs/hexo-generator-feed) Hexo 插件提供 RSS 订阅功能：
 
@@ -475,7 +466,7 @@ feed:
 
 重新生成博客文件，然后在 `public` 文件夹中即可看到 `atom.xml` 文件，说明你已经安装成功了。
 
-### 修改页脚
+#### 修改页脚
 
 页脚修改的配置文件在主题文件(即`themes/hexo-theme-matery`文件夹)的 
 `/layout/_partial/footer.ejs`，包括站点、使用的主题、访问量等。
@@ -487,7 +478,7 @@ hexo clean && hexo g
 ```
 还有同步 `github` 哦
 
-### 修改社交链接
+#### 修改社交链接
 
 在主题 `_config.yml` 文件中，默认支持 `QQ`/`Github`和邮箱的配置，可以在主题文件的 `/layout/_partial/social-link.ejs` 文件中，新增、修改你需要的社交链接地址，增加链接可参考如下代码：
 
@@ -510,11 +501,11 @@ hexo clean && hexo g
 - 微信: fa-wechat
 - QQ: fa-qq
 
-### 修改打赏的二维码图片
+#### 修改打赏的二维码图片
 
 在主题文件的 `source/medias/reward` 文件中，你可以替换成你的的微信和支付宝的打赏二维码图片。
 
-### 配置音乐播放器（可选）
+#### 配置音乐播放器（可选）
 
 要支持音乐播放，就必须开启音乐的播放配置和音乐数据的文件。
 
@@ -560,9 +551,9 @@ music:
   listMaxHeight: # 列表最大高度
 ```
 
-## 文章 Front-matter 介绍
+### 文章 Front-matter 介绍
 
-### Front-matter 选项详解
+#### Front-matter 选项详解
 
 `Front-matter` 选项中的所有内容均为非必填的。但教程的作者仍然建议至少填写 `title` 和 `date` 的值。
 
@@ -590,7 +581,7 @@ music:
 
 以下为教程作者给出的示例：
 
-### 最简示例
+#### 最简示例
 
 ```
 ---
@@ -600,7 +591,7 @@ date: 2018-09-07 09:25:00
 ```
 
 
-### 最全示例
+#### 最全示例
 
 ```
 ---
@@ -622,7 +613,7 @@ tags:
 ---
 ```
 
-### 自动添加文章头
+#### 自动添加文章头
 
 这里参考 [超详细Hexo+Github博客搭建小白教程](https://zhuanlan.zhihu.com/p/35668237) 中所写，把 `/scaffolds/post.md` 修改为如下代码，这样创建新 `post` 的时候就不用手动填充，只需要修改对应信息了：
 
@@ -643,7 +634,7 @@ categories:
 
 ---
 
-# 20210605 
+## 20210605 
 
 ### 自定制修改
 
@@ -759,14 +750,131 @@ myGallery:
 
 ---
 
-# Todo：域名问题
+
+## 20211116 添加评论功能
+
+和教程中一样，这里也使用了畅言评论插件。
+
+1. 首先[在这里](http://changyan.kuaizhan.com/)注册一个畅言账号。
+2. 打开`进入工作台-安装畅言-通用代码安装`页面，复制页面中的代码：
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20211116142114.png)
+
+3. 打开 `.../blog/themes/hexo-theme-matery/layout/post.ejs`
+4. 将上面的代码复制到最底部就可以啦！
+
+效果如下：
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20211116142429.png)
+
+## Todo：域名问题
 
 暂时先凑合用，后面再琢磨域名问题(￣▽￣)"
 
 ---
 
-# References
+## 20220516 添加 Google 搜索收录以及 Google Analytics
+
+### 添加 Google 搜索收录
+
+参考 [Hexo 博客提交百度、谷歌搜索引擎收录](https://blog.csdn.net/qq_36759224/article/details/100899489?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0-100899489-blog-98593529.pc_relevant_aa&spm=1001.2101.3001.4242.1&utm_relevant_index=3)
+
+#### 先生成 sitemap
+切换到 blog 根目录，然后安装相应插件
+
+```
+npm install hexo-generator-sitemap -save
+```
+
+之后找到 hexo 主题下的  `_config.yml` 文件，可以在最后添加以下内容：
+
+```
+# extensions
+plugins:
+- hexo-generator-sitemap
+#sitemap
+sitemap:
+path: sitemap.xml
+```
+
+然后部署：
+
+```
+hexo g && hexo d
+```
+
+此时访问主页的 sitemap 应该能看到了
+如：
+https://medill-east.github.io/sitemap.xml
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516141909.png)
+
+#### 设置 Google Search Console
+
+- 进入[相应网址](https://developers.google.com/search)
+- 登录
+- 然后转到 [Google Search Console](https://search.google.com/search-console?resource_id=https%3A%2F%2Fmedill-east.github.io%2F)
+- 左上方添加资源：
+	![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516141310.png)
+
+	- 其实使用网域方法是优选，但因为我的网站还没搞，就选择用了网址前缀方法
+- 添加站点地图
+	![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516141413.png)
+	这里输入 `sitemap.xml` 就可以。要注意的是这里它可能需要一段时间才能成功获取，可以等个一天再来看看。最终会显示为成功。
+
+
+#### 验证已经加入搜索
+
+直接在 google 中搜索`site:`+自己的网址，可以看到是否被抓取
+
+`site:https://medill-east.github.io/`
+
+### 添加 Google Analytics
+
+#### 创建账号
+
+首先我们需要创建账户，访问[这里](https://analytics.google.com/)**进行操作。
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516144209.png)
+
+根据需要填写信息。
+
+#### 获取 id 并添加
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516144323.png)
+
+找到上述位置的 衡量 ID，复制它
+
+来到 hexo 文件夹下相应 `_config.yml` 文件，matery 主题已经集成好了相应功能，找到下面的代码，将 enable 改为 `true` 并填入相应 id （就是刚才复制的衡量 ID）即可
+
+```
+# Add google analytics configuration
+# 添加 Google Analytics 配置
+googleAnalytics:
+  enable: true
+  id: 
+```
+
+然后记得部署
+
+```
+hexo g && hexo d
+```
+
+#### 查看数据
+
+之后来到 探索页面，就可以看到网站的被访问情况啦！
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/20220516144612.png)
+
+
+---
+
+## References
 
 - [超详细Hexo+Github博客搭建小白教程](https://zhuanlan.zhihu.com/p/35668237)
 - [Hexo博客主题之hexo-theme-matery的介绍](http://blinkfox.com/2018/09/28/qian-duan/hexo-bo-ke-zhu-ti-zhi-hexo-theme-matery-de-jie-shao/)
 - [生成路径的问题，导致css，js无法加载 #1121](https://github.com/hexojs/hexo/issues/1121)
+- [Hexo 博客提交百度、谷歌搜索引擎收录](https://blog.csdn.net/qq_36759224/article/details/100899489?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-0-100899489-blog-98593529.pc_relevant_aa&spm=1001.2101.3001.4242.1&utm_relevant_index=3)
+- [手把手教你用Hexo+Github搭建属于自己的博客(详细图文)](https://www.superweb999.com/article/332856.html)
+- [在github主页中增加访问量统计和google分析](https://qchaha.github.io/2018/09/19/homepageStatistics.html)
