@@ -444,7 +444,8 @@
     
     
     <entry>
-      <title>20260111 - Thinking After Finishing thatgamejam#01</title>
+      <title>20260111
+ - Thinking After Finishing thatgamejam#01</title>
       <link href="2026/01/11/2026-0111-after-finishing-thatgamejam01/"/>
       <url>2026/01/11/2026-0111-after-finishing-thatgamejam01/</url>
       
@@ -3263,7 +3264,605 @@
       <link href="2024/04/28/20240428-emotional-game-design-system-2-intrinsic-feeling-exploration/"/>
       <url>2024/04/28/20240428-emotional-game-design-system-2-intrinsic-feeling-exploration/</url>
       
-        <content type="html"><![CDATA[<h3 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h3><p>前段时间再次听了一遍机核在多年前对陈星汉的专访，有了一个想法——“电影工业中，对于观众的情绪塑造和引发有着相对成熟的方法论，但游戏工业中目前好像还没有这样的方法论，能否构建？”</p><blockquote><p><a href="https://www.gcores.com/radios/14599">专访陈星汉 I （游戏之路） - Jenova Chen</a><br><a href="https://www.gcores.com/radios/14601">专访陈星汉 II - 《Journey》 - Jenova Chen</a></p></blockquote><p>在上一篇文章 <a href="https://medill-east.github.io/2024/04/13/20240413-emotional-game-design-system-1-create-the-system/">情感化游戏设计系统 - 1 - 构建系统</a> 中对情感化游戏设计系统进行了构建，此篇中将从我们常说的探索感 Exploration 出发，尝试将其纳入系统中进行分析，在此记录。</p><p>需要指出的是文中很多内容都是和大语言模型（ChatGPT/Claude/Kimi）讨论后得到，尽管我极力避免，但仍有可能会受到 AI 幻觉的影响。如有错误，欢迎批评指正！</p><h3 id="内容概览"><a href="#内容概览" class="headerlink" title="内容概览"></a>内容概览</h3><ul><li>情感化游戏设计系统（Emotional Game Design System, EGDS）回顾</li><li>[[探索 Exploration]] 如何被纳入系统中进行分析<ul><li>Exploration 与 EGDS 关系概述</li><li>Exploration 与 EGDS 关系解释<ul><li>Exploration contributes to emotional experiences</li><li>Exploration as part of feelings</li><li>Exploration itself and how it is achieved</li></ul></li></ul></li><li>总结</li><li>相关链接</li></ul><h3 id="情感化游戏设计系统（Emotional-Game-Design-System-EGDS）回顾"><a href="#情感化游戏设计系统（Emotional-Game-Design-System-EGDS）回顾" class="headerlink" title="情感化游戏设计系统（Emotional Game Design System, EGDS）回顾"></a>情感化游戏设计系统（Emotional Game Design System, EGDS）回顾</h3><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271604414.png"></p><ul><li>整个游戏最终的目标是为了构建情绪曲线 [[emotional curve]] </li><li>情绪曲线由多个情绪体验 [[Emotional Experiences.excalidraw]] 构成</li><li>情绪体验由 [[感受 feelings]] 铺垫而来</li><li>感受由 [[gameplay &amp; mechanics]] 和 [[storytelling]] 触发</li><li>以上两者又都对 [[narrative]] 进行表达</li></ul><h3 id="探索-Exploration-如何被纳入系统中进行分析"><a href="#探索-Exploration-如何被纳入系统中进行分析" class="headerlink" title="探索 Exploration 如何被纳入系统中进行分析"></a>探索 Exploration 如何被纳入系统中进行分析</h3><blockquote><blockquote><p>最开始其实想讨论的是游戏中那些为你带来不同触动的机制有哪些，思考了一段时间后发现这个题目太大了，并且最终不容易找到落脚点，所以才打算转向稍微具体一些的题目。</p><p>[[探索 Exploration]] 作为游玩体验中经常被提到的一种，很适合作为讨论的起点。</p></blockquote></blockquote><h4 id="Exploration-与-EGDS-关系概述"><a href="#Exploration-与-EGDS-关系概述" class="headerlink" title="Exploration 与 EGDS 关系概述"></a>Exploration 与 EGDS 关系概述</h4><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726949.png"></p><p>如果基于 EGDS 自顶向下的关系而言：</p><ul><li><p>[[intrinsic feeling - 探索 exploration]] 对于实现以下 [[Emotional Experiences]] 有帮助</p><ul><li>[[兴趣 interest]]</li><li>[[期待 anticipation]]</li><li>[[惊喜 surprise]]</li></ul></li><li><p>[[intrinsic feeling - 探索 exploration]] 和其他 [[感受 feelings]] 的关系是：</p><ul><li>Driven by<ul><li>[[intrinsic feeling - 好奇 curiosity]] <ul><li>Caused by <ul><li>[[extrinsic feeling - 未知 unknown]] </li></ul></li><li>Enhanced by<ul><li>[[extrinsic feeling - 有意义的选择 meaningful choice]]<ul><li>Contributes to<ul><li>[[extrinsic feeling - Positive feedback loop]]</li></ul></li><li>Opposite<ul><li>[[extrinsic feeling - 无意义选择 meaningless choice]]<ul><li>Contributes to<ul><li>[[extrinsic feeling - negative feedback loop]]</li></ul></li></ul></li></ul></li><li>Supported by <ul><li>[[extrinsic feeling - 合理的世界 reasonable world]]<ul><li>Supported by <ul><li>[[extrinsic feeling - suspension of disbelieve]] <ul><li>Against<ul><li>[[extrinsic feeling - 叙事失调 Ludonarrative dissonance]]</li></ul></li></ul></li></ul></li></ul></li></ul></li><li>Enhanced by<ul><li>[[extrinsic feeling - 可重玩性 Replayability]]<ul><li>Contributes to<ul><li>[[extrinsic feeling - Positive feedback loop]]</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li><li><p>[[intrinsic feeling - 探索 exploration]] 自身及其实现方式是：</p><ul><li>包括 <ul><li>[[exploration - narrative content]]</li><li>[[exploration - gameplay &amp; mechanics]]<br>  即我们所谈及的任何探索内容其实都可以被归于以上两类</li></ul></li><li>Achieved with<ul><li>[[gameplay &amp; mechanics]]<ul><li>包括但不限于<ul><li>[[gameplay &amp; mechanics - skill]]</li><li>[[gameplay &amp; mechanics - resource management]]</li><li>[[gameplay &amp; mechanics - collection]]</li><li>[[gameplay &amp; mechanics - simple interaction feedback]]</li><li>[[gameplay &amp; mechanics - progression validation]]</li><li>[[gameplay &amp; mechanics - crafting]]</li><li>[[gameplay &amp; mechanics - puzzle]]</li><li>[[gameplay &amp; mechanics - environmental challenge]]</li><li>[[gameplay &amp; mechanics - objective-based mission]]</li><li>[[gameplay &amp; mechanics - map reveling]]</li><li>[[gameplay &amp; mechanics - discovery-based mission]]</li><li>[[gameplay &amp; mechanics - dynamic story branching]]</li><li>[[gameplay &amp; mechanics - interactive storytelling]]</li></ul></li></ul></li><li>[[storytelling]] <ul><li>包括但不限于<ul><li>[[storytelling - CG]]</li><li>[[storytelling - environmental]]</li><li>[[storytelling - npc-dialogue]]</li></ul></li></ul></li></ul></li></ul></li></ul><h4 id="Exploration-与-EGDS-关系解释"><a href="#Exploration-与-EGDS-关系解释" class="headerlink" title="Exploration 与 EGDS 关系解释"></a>Exploration 与 EGDS 关系解释</h4><h5 id="Exploration-contributes-to-emotional-experiences"><a href="#Exploration-contributes-to-emotional-experiences" class="headerlink" title="Exploration contributes to emotional experiences"></a>Exploration contributes to emotional experiences</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281727658.png"></p><blockquote><p>如果基于 EGDS 自顶向下的关系而言：</p><ul><li>[[intrinsic feeling - 探索 exploration]] 对于实现以下 [[Emotional Experiences]] 有帮助<ul><li>[[兴趣 interest]]</li><li>[[期待 anticipation]]</li><li>[[惊喜 surprise]]</li></ul></li></ul></blockquote><p>[[探索 Exploration]] 是一种 Intrinsic feeling，即由情绪和想象引发的体验。<br>个人认为，如果一款游戏的探索感塑造出色，能够引发玩家的兴趣、期待、惊喜等情绪体验。</p><h5 id="Exploration-as-part-of-feelings"><a href="#Exploration-as-part-of-feelings" class="headerlink" title="Exploration as part of feelings"></a>Exploration as part of feelings</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281728717.png"></p><blockquote><ul><li>[[intrinsic feeling - 探索 exploration]] 和其他 [[感受 feelings]] 的关系是：<ul><li>Driven by<ul><li>[[intrinsic feeling - 好奇 curiosity]] <ul><li>Caused by <ul><li>[[extrinsic feeling - 未知 unknown]] </li></ul></li><li>Enhanced by<ul><li>[[extrinsic feeling - 有意义的选择 meaningful choice]]<ul><li>Contributes to<ul><li>[[extrinsic feeling - Positive feedback loop]]</li></ul></li><li>Opposite<ul><li>[[extrinsic feeling - 无意义选择 meaningless choice]]<ul><li>contributes to<ul><li>[[extrinsic feeling - negative feedback loop]]</li></ul></li></ul></li></ul></li><li>Supported by <ul><li>[[extrinsic feeling - 合理的世界 reasonable world]]<ul><li>Supported by <ul><li>[[extrinsic feeling - suspension of disbelieve]] <ul><li>Against<ul><li>[[extrinsic feeling - 叙事失调 Ludonarrative dissonance]]</li></ul></li></ul></li></ul></li></ul></li></ul></li><li>Enhanced by<ul><li>[[extrinsic feeling - 可重玩性 Replayability]]<ul><li>Contributes to<ul><li>[[extrinsic feeling - Positive feedback loop]]</li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></blockquote><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281725294.png"></p><ul><li>Exploration is driven by curiosity, which is caused by unknown<ul><li>即探索感是被好奇心所驱动的一种感受，而好奇心的来源是未知</li></ul></li></ul><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726327.png"></p><ul><li>Curiosity is enhanced by meaningful choice<ul><li>玩家的好奇心会被有意义的选择而加强<ul><li>有意义的选择的意思系统会回应玩家所做出的行为<ul><li>比较常见的例子是游戏中的善恶值系统，比如你杀死了 NPC 之后，罪恶值就会增加，系统会有一系列相应的反馈</li></ul></li></ul></li></ul></li></ul><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281724471.png"></p><ul><li>Meaningful choice contributes to positive feedback loop<ul><li>有意义的选择会促进正反馈循环的生成，即玩家的输入行为受到系统输出的鼓励，从而被强化——行为有了结果，所以更想做了，即常说的滚雪球（需要提出的是，只要系统给出反馈都可以算作 meaningful choice）<ul><li>Positive feedback loop opposes negative feedback loop<ul><li>即正反馈循环和负反馈循环相反，前者是滚雪球，强化玩家输入行为，后者是踩刹车，即弱化玩家输入行为</li></ul></li></ul></li></ul></li><li>Meaningful choice opposes meaningless choice<ul><li>即与有意义的选择相对的是无意义的选择，即玩家做了某个交互行为，但系统没有对应的反馈</li><li>Meaningless choice contributes to negative feedback loop<ul><li>即无意义的选择会促成消极反馈循环的形成，玩家因为得不到反馈，或得到负面的反馈，使得玩家不再愿意继续进行原行为</li><li>比如陈星汉曾分享在 journey 制作过程中，因为玩家总是喜欢将别人推下悬崖，最终选择去掉了物理碰撞，从而使得玩家的推动别人这一行为变得“无意义”</li></ul></li></ul></li><li>Meaningful choice enhanced by replayability<ul><li>如果我们将有意义的选择算作系统对于玩家的一种输入行为有一种输出反馈，那么 replayability 这里可以理解为扩充系统的输出反馈的类别</li><li>Replayability contributes to positive feedback loop<ul><li>即因为可重玩性的提升，使得玩家“停不下来”（关于 replayability 的详细讨论可以看<a href="https://medill-east.github.io/2024/03/01/20240301-thinking-on-game-replayability/">这篇</a>）</li><li>比如黑道圣徒中单是对敌人的处决动画都有非常多种，玩家很有可能会不断尝试对敌人进行处决</li></ul></li></ul></li><li>Meaningful choice is supported by reasonable world<ul><li>即合理的世界可以支持玩家进行有意义的选择</li><li>合理的世界指的是玩家可以通过游戏中所呈现的信息自行进行逻辑推理，从而能够自主进行决策<ul><li>比如对马岛之魂的设计师的<a href="https://www.youtube.com/embed/b5rUPBWgwuw">分享</a>中将其称为 player safari<blockquote><pre><code>        - Player safari            - 让玩家能够追根溯源            - 例子                - 想要买苹果                    - 不能去杂货店                    - 那么就找苹果树                        - 苹果树在哪呢                            - 在果园                                - 那就去果园找苹果</code></pre></blockquote></li></ul></li></ul></li></ul><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723113.png"></p><ul><li>Reasonable world is supported by suspension of disbelieve<ul><li>即怀疑悬置可以帮助设计者构建合理的世界<ul><li>比如游戏中的时间流逝时间很快，受伤角色不需要十天半个月才能恢复，而是在旅馆中睡一觉就能完全恢复。玩家也不必真的对武器进行淬火才能锻造，而可能只是简单地按一个键就能锻造成功。</li><li>可以说怀疑悬置是在游戏世界中对真实世界的合理简化和加强</li></ul></li></ul></li></ul><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723363.png"></p><ul><li>Suspension of disbelieve against ludonarrative dissonance<ul><li>即怀疑悬置与叙事失调对立<ul><li>叙事失调换个说法就是出戏<ul><li>例如在紧张刺激的战斗中，本来与你一同作战的 NPC 突然通过语音系统给你说他正在海边度假，邀请你一起去玩，这样会让玩家感觉不知所措（除非原本的设计是与你一同作战的 NPC 是假冒的之类的…）</li></ul></li></ul></li></ul></li></ul><h5 id="Exploration-itself-and-how-it-is-achieved"><a href="#Exploration-itself-and-how-it-is-achieved" class="headerlink" title="Exploration itself and how it is achieved"></a>Exploration itself and how it is achieved</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281730276.png"></p><blockquote><ul><li>[[intrinsic feeling - 探索 exploration]] 自身及其实现方式是：<ul><li>包括 <ul><li>[[exploration - narrative content]]</li><li>[[exploration - gameplay &amp; mechanics]]<br>  即我们所谈及的任何探索内容其实都可以被归于以上两类</li></ul></li><li>Achieved with<ul><li>[[gameplay &amp; mechanics]]<ul><li>包括但不限于<ul><li>[[gameplay &amp; mechanics - skill]]</li><li>[[gameplay &amp; mechanics - resource management]]</li><li>[[gameplay &amp; mechanics - collection]]</li><li>[[gameplay &amp; mechanics - simple interaction feedback]]</li><li>[[gameplay &amp; mechanics - progression validation]]</li><li>[[gameplay &amp; mechanics - crafting]]</li><li>[[gameplay &amp; mechanics - puzzle]]</li><li>[[gameplay &amp; mechanics - environmental challenge]]</li><li>[[gameplay &amp; mechanics - objective-based mission]]</li><li>[[gameplay &amp; mechanics - map reveling]]</li><li>[[gameplay &amp; mechanics - discovery-based mission]]</li><li>[[gameplay &amp; mechanics - dynamic story branching]]</li><li>[[gameplay &amp; mechanics - interactive storytelling]]</li></ul></li></ul></li><li>[[storytelling]] <ul><li>包括但不限于<ul><li>[[storytelling - CG]]</li><li>[[storytelling - environmental]]</li><li>[[storytelling - npc-dialogue]]</li></ul></li></ul></li></ul></li></ul></li></ul></blockquote><h6 id="Exploration-itself"><a href="#Exploration-itself" class="headerlink" title="Exploration itself"></a>Exploration itself</h6><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281731886.png"></p><p>之前在做 <a href="https://medill-east.github.io/2023/09/24/20230924-cfgd-chap2-challenge3-exploration/">Challenges for Game Designers - Chap 2 - Callenge3</a> 时对探索进行过分析：</p><blockquote><p>最开始在寻找以探索为核心的游戏过程中受到朋友提醒，去看了看火人（firewatch）和见证者（witness）的通关视频（见最后部分的 reference），然后有了以下思考：</p><p>设计以探索（exploration）作为核心玩法的游戏，需要考虑探索（Exploration）和下面两个概念之间的关系：移动（move）和尝试（attempt）。</p><ul><li>探索 vs. 移动<br>  移动是一种操作，可以视为玩家能够探索的前提；而探索是移动之后的行为，可以看做移动的后续结果。<br>  是否存在不依赖于移动操作的探索行为？<br>  存在，即解密/探案游戏，如《Clue》、《Her Story》等。</li><li>探索 vs. 尝试<br>  二者都是对未知结果的某种所求。探索可能没有很强的结果预设性，但尝试可能有。</li></ul><p>基于以上思考，对以探索元素为主或和探索相关的游戏大概可以分为下面这些类别：</p><ul><li>对于非实体答案的逼近探索<ul><li>故事的揭示（发生过什么）<ul><li>叙事推进<ul><li>MMO/AVG/RPG/走路模拟器</li><li>密室逃脱（其实也可以视为一种 RPG/AVG）</li><li>谜题游戏<ul><li>如海龟汤（不断逼近答案的一种边界条件探索）</li><li>如侦探游戏（不断接近真相）</li></ul></li></ul></li></ul></li><li>可能性的揭示（行为有什么结果）<ul><li>不同配装思路的结果<ul><li>MMO/RPG</li></ul></li><li>PUZZLE<ul><li>即解开谜题的结果</li></ul></li></ul></li></ul></li><li>对于实体内容的揭示<ul><li>元素/内容的揭示（一个地方有什么东西）<ul><li>如恐怖游戏转角处的内容</li><li>可交互物的内容</li></ul></li></ul></li><li>对于实体空间的揭示探索<ul><li>地图探索（有什么地方/前方是什么）<ul><li>密室逃脱/MAZE</li><li>MMO/AVG/RPG</li><li>战争迷雾的驱散（RTS）</li></ul></li></ul></li></ul></blockquote><p>当时还没有提出 EGDS，现在反观，其实当时所提出的类别其实都是对探索目标的分类，且这些分类都可以被视作系统中的 [[gameplay &amp; mechanics]] 或是 [[narrative content]] 的子集。</p><p>如：</p><ul><li>非实体答案 - 故事的揭示 - narrative content</li><li>非实体答案 - 可能性揭示 - gameplay &amp; mechanics</li><li>实体内容 - narrative content / [[gameplay &amp; mechanics]] </li><li>实体空间 - 地图探索 - [[narrative content]] </li></ul><p>由此，可以说，探索的目标可被分为下面两类：</p><ul><li>[[exploration - narrative content]] </li><li>[[exploration - gameplay &amp; mechanics]] </li></ul><h6 id="How-exploration-is-achieved"><a href="#How-exploration-is-achieved" class="headerlink" title="How exploration is achieved"></a>How exploration is achieved</h6><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281732077.png"></p><p>如果我们以上面两类探索的目标分别作为横轴的两方，以实现/揭示这些目标的方式/手段作为纵轴，那么我们大概会得到下面这样一张图（基于主观感受，可能并不准确）：</p><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271801766.png"></p><p>这里只进行部分举例：比如，使用 [[storytelling - CG]] 方法，随机找到的例子有：</p><ul><li><p>[[2024-0423-0035 小鳄鱼爱洗澡 CG 教程 展现叙事和玩法]] </p><ul><li>个人认为这段开场 CG 既展现了叙事，也展现了玩法，但因为偏重叙事，所以放在了 [[exploration - narrative content]] 一方的 7 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/YN_T9LUeTao?si=E0G6EzhgDKhlULrH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li></ul></li><li><p>[[2024-0422-0053 战神4技能树使用 CG 进行展示]]</p><ul><li>个人认为技能树中的 CG 主要展现的是玩法，只有较少的叙事呈现，所以放在了 [[exploration - gameplay &amp; mechanics]] 一方的 5 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/M_DWzzKBaRU?si=eTL5idytgAde_eX5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li></ul></li><li><p>[[2024-0425-0051 怪猎崛起 点击式教程]]</p><ul><li>个人认为这段点击式教程的重点可能都是机制教学，几乎没有叙事呈现，所以放在了 [[exploration - gameplay &amp; mechanics]] 一方的 1 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/TmlnWlvkCpY?si=RZTO4yumgjMRrupA&amp;start=2674" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li></ul></li></ul><h3 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h3><p>在讨论过程中其实很多部分还不甚明晰，特别是 exploration 如何被纳入系统中进行分析这一部分。</p><p>经过梳理之后</p><ul><li>明晰了它对于兴趣、期待、惊喜等情绪体验的贡献</li><li>厘清了 exploration 作为 intrinsic feeling 与其他感性/理性感受的关系</li><li>总结了探索的目标分为对叙事内容的探索和玩法机制的探索</li><li>列举了探索感是基于 [[gameplay &amp; mechanics]] 或是 [[storytelling]]，甚至是二者结合的方式实现的</li></ul><p>有此框架之后，就可以继续对其他常见感受进行分析，不断对系统进行完善。</p><p>感谢您的阅读，欢迎大家批评指正！ </p><h3 id="相关链接"><a href="#相关链接" class="headerlink" title="相关链接"></a>相关链接</h3><ul><li><a href="https://medill-east.github.io/2024/04/13/20240413-emotional-game-design-system-0-narrative-structure/">20240413 - 情感化游戏设计系统 - 0 - 从叙事结构出发</a></li><li><a href="https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/">20240414 - 情感化游戏设计框系统 - 1 - 构建系统</a></li></ul>]]></content>
+        <content type="html"><![CDATA[<h1 id="English"><a href="#English" class="headerlink" title="English"></a>English</h1>
+<p><em>English version added in December 2026 based on the original Chinese post published on 2024-04-28. Note on terminology: in 2024 the framework was originally titled "Emotional Game Design System (EGDS)" and referred to the causal layer as "objective reasons"; it has since been renamed <strong>Experiential Game Design System (EGDS)</strong>, using <strong>possible eliciting factors</strong> and <strong>design levers</strong> (gameplay and challenges, narrative, and aesthetics).</em></p>
+<h2 id="background"><a href="#background" class="headerlink" title="Background"></a>Background</h2>
+<p>After re-listening to a GCORES interview with Jenova Chen (<em>Journey</em>), an idea took shape: film has relatively mature methodologies for shaping and evoking audience emotion, whereas the game industry still seems to lack such a methodology—could one be constructed?</p>
+<blockquote>
+<p><a target="_blank" rel="noopener" href="https://www.gcores.com/radios/14599">Interview with Jenova Chen I (The Path of Games)</a> <a target="_blank" rel="noopener" href="https://www.gcores.com/radios/14601">Interview with Jenova Chen II – Journey</a></p>
+</blockquote>
+<p>Following the previous post, <a href="https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/">Emotional Game Design System – 1 – Creating the System</a>, this essay takes <strong>exploration</strong> as a concrete subjective feeling and examines how it can be incorporated into EGDS for structured analysis. <em>(Original note: parts of this analysis were developed in discussion with LLMs such as ChatGPT/Claude/Kimi; despite careful review, imperfections may remain and feedback is welcome.)</em></p>
+<h2 id="overview"><a href="#overview" class="headerlink" title="Overview"></a>Overview</h2>
+<ul>
+<li>Recap of the Game Design System (EGDS)</li>
+<li>Incorporating Exploration into EGDS
+<ul>
+<li>Structural overview of Exploration in EGDS</li>
+<li>Detailed breakdown:
+<ul>
+<li>How Exploration contributes to emotional experiences</li>
+<li>How Exploration relates to Curiosity and other feelings</li>
+<li>What Exploration targets and how design levers achieve it</li>
+</ul></li>
+</ul></li>
+<li>Summary</li>
+</ul>
+<h2 id="recap-of-egds-2024-structure"><a href="#recap-of-egds-2024-structure" class="headerlink" title="Recap of EGDS (2024 Structure)"></a>Recap of EGDS (2024 Structure)</h2>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271604414.png" /></p>
+<ul>
+<li>The overarching experiential goal of a game is to build an <strong>emotional curve</strong> <em>(later generalized to experience forms)</em>.</li>
+<li>The curve is composed of multiple <strong>emotional experiences</strong>.</li>
+<li>Emotional experiences are built on <strong>subjective feelings</strong>.</li>
+<li>Subjective feelings are triggered by <strong>gameplay and challenges</strong> and <strong>aesthetics</strong> <em>(design levers)</em>, both of which also express <strong>narrative</strong>.</li>
+</ul>
+<h2 id="incorporating-exploration-into-egds"><a href="#incorporating-exploration-into-egds" class="headerlink" title="Incorporating Exploration into EGDS"></a>Incorporating Exploration into EGDS</h2>
+<p>Initially I wanted to discuss all mechanics that create distinct emotional resonance in games, but that question proved too broad to ground cleanly. <strong>Exploration</strong> is a recurring, tangible feeling in play and therefore a suitable starting point.</p>
+<h3 id="structural-overview-of-exploration-in-egds"><a href="#structural-overview-of-exploration-in-egds" class="headerlink" title="Structural Overview of Exploration in EGDS"></a>Structural Overview of Exploration in EGDS</h3>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726949.png" /></p>
+<p>From a top-down EGDS perspective:</p>
+<ul>
+<li><strong>Exploration</strong> contributes to emotional experiences such as <strong>Interest</strong>, <strong>Anticipation</strong>, and <strong>Surprise</strong>.</li>
+<li><strong>Exploration</strong> connects to other subjective feelings and eliciting factors <em>(originally labeled "objective reasons")</em> as follows:
+<ul>
+<li>Driven by <strong>Curiosity</strong>
+<ul>
+<li>Caused by the <strong>Unknown</strong></li>
+<li>Enhanced by <strong>Meaningful Choice</strong>
+<ul>
+<li>Contributes to a <strong>Positive Feedback Loop</strong></li>
+<li>Opposes <strong>Meaningless Choice</strong> (which contributes to a <strong>Negative Feedback Loop</strong>)</li>
+<li>Supported by an <strong>Organic and Diegetic (Reasonable) World</strong>, which is supported by <strong>Suspension of Disbelief</strong> and stands against <strong>Ludonarrative Dissonance</strong></li>
+<li>Enhanced by <strong>Replayability</strong> (which also contributes to a <strong>Positive Feedback Loop</strong>)</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><strong>Exploration itself</strong> divides into two domains—<strong>narrative content</strong> and <strong>gameplay &amp; mechanics</strong>—and is realized through design levers across <strong>gameplay and challenges</strong> and <strong>aesthetics</strong>.</li>
+</ul>
+<h3 id="how-exploration-contributes-to-emotional-experiences"><a href="#how-exploration-contributes-to-emotional-experiences" class="headerlink" title="How Exploration Contributes to Emotional Experiences"></a>How Exploration Contributes to Emotional Experiences</h3>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281727658.png" /></p>
+<p>Exploration acts as an intrinsic feeling driven by emotion and imagination. When well-crafted, a sense of exploration fosters emotional experiences including <strong>interest</strong>, <strong>anticipation</strong>, and <strong>surprise</strong>.</p>
+<h3 id="how-exploration-relates-to-curiosity-and-other-feelings"><a href="#how-exploration-relates-to-curiosity-and-other-feelings" class="headerlink" title="How Exploration Relates to Curiosity and Other Feelings"></a>How Exploration Relates to Curiosity and Other Feelings</h3>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281728717.png" /></p>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281725294.png" /></p>
+<ul>
+<li><strong>Exploration is driven by curiosity, which is caused by the unknown.</strong> Exploration is motivated by curiosity, and curiosity arises from what is unknown.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726327.png" /></p>
+<ul>
+<li><strong>Curiosity is enhanced by meaningful choice.</strong> Here, meaningful choice means the game system perceptibly responds to player actions (for example, a morality or reputation system responding when a player harms an NPC).</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281724471.png" /></p>
+<ul>
+<li><strong>Meaningful choice contributes to a positive feedback loop</strong> (and opposes <strong>meaningless choice</strong>, which leads to a <strong>negative feedback loop</strong>). When a player's input receives perceptible output from the system, that action is reinforced ("snowballing"). Conversely, when an interaction receives no response—or a discouraging response—players stop repeating it. For example, Jenova Chen shared that during <em>Journey</em>'s development, removing collision between players rendered pushing others off cliffs "meaningless," stopping the behavior.</li>
+<li><strong>Meaningful choice is enhanced by replayability</strong>, which also strengthens the positive feedback loop. If meaningful choice means a player action produces a system response, replayability expands the variety of possible system responses so players keep experimenting (see <a href="https://medill-east.github.io/2024/03/01/20240301-thinking-on-game-replayability/">Why Players "Can't Stop Playing" – Replayability</a>). For instance, having many distinct finisher animations in <em>Saints Row</em> invites players to keep triggering them.</li>
+<li><strong>Meaningful choice is supported by a reasonable (organic and diegetic) world.</strong> A coherent world allows players to reason logically from presented details and make autonomous choices—what <em>Ghost of Tsushima</em>'s designers called a <strong>"player safari"</strong> (e.g., if you want an apple and cannot buy one at a store, you look for an apple tree in an orchard).</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723113.png" /></p>
+<ul>
+<li><strong>A reasonable world is supported by suspension of disbelief.</strong> Suspension of disbelief allows coherent simplification and heightening of reality inside game worlds (such as sleeping at an inn to heal, or forging a weapon with a single press).</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723363.png" /></p>
+<ul>
+<li><strong>Suspension of disbelief stands against ludonarrative dissonance.</strong> Ludonarrative dissonance breaks immersion—for instance, if an ally fighting alongside you suddenly chats over comms about being on a beach vacation (unless narratively justified).</li>
+</ul>
+<h3 id="what-exploration-targets-and-how-design-levers-achieve-it"><a href="#what-exploration-targets-and-how-design-levers-achieve-it" class="headerlink" title="What Exploration Targets and How Design Levers Achieve It"></a>What Exploration Targets and How Design Levers Achieve It</h3>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281730276.png" /></p>
+<h4 id="exploration-itself"><a href="#exploration-itself" class="headerlink" title="Exploration Itself"></a>Exploration Itself</h4>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281731886.png" /></p>
+<p>Building on an earlier exercise from <a href="https://medill-east.github.io/2023/09/24/20230924-cfgd-chap2-challenge3-exploration/">Challenges for Game Designers – Ch. 2, Challenge 3</a> and playthroughs of <em>Firewatch</em> and <em>The Witness</em>, exploration can be distinguished from two neighboring concepts:</p>
+<ul>
+<li><strong>Exploration vs. Movement</strong>: Movement is an action that often enables exploration, whereas exploration is the discovery that follows—and non-spatial exploration exists without movement (e.g., deduction games such as <em>Clue</em> or <em>Her Story</em>).</li>
+<li><strong>Exploration vs. Attempt</strong>: Both seek an unknown outcome, but an attempt usually carries a stronger preset expectation of the target result than open-ended exploration.</li>
+</ul>
+<p>Earlier I had grouped exploration targets into four categories (story discovery, possibility/rule discovery, object/content discovery, and spatial/map discovery). Seen through EGDS, all of these map cleanly onto <strong>two core domains of exploration</strong>:</p>
+<ul>
+<li><strong>Exploration of narrative content</strong> — uncovering what happened before, what is happening now, what will happen next, and spatial world story.</li>
+<li><strong>Exploration of gameplay &amp; mechanics</strong> — discovering how system rules work and what interactions or combinations are possible.</li>
+</ul>
+<h4 id="how-exploration-is-achieved-through-design-levers"><a href="#how-exploration-is-achieved-through-design-levers" class="headerlink" title="How Exploration Is Achieved Through Design Levers"></a>How Exploration Is Achieved Through Design Levers</h4>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281732077.png" /></p>
+<p>These two forms of exploration are achieved via concrete <strong>design levers</strong> across:</p>
+<ul>
+<li><strong>Gameplay and Challenges</strong>: skill systems, resource management, collecting, simple interaction feedback, progression validation, crafting, puzzles, environmental challenges, objective-based missions, map revealing, discovery-based missions, global world-state changes, interactive storytelling.</li>
+<li><strong>Aesthetics</strong>: cinematics/CG, environmental storytelling, NPCs.</li>
+</ul>
+<p>Individual design levers do not map strictly to only narrative or only mechanics; they sit along a spectrum between <strong>narrative content</strong> and <strong>gameplay &amp; mechanics</strong>:</p>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271801766.png" /></p>
+<p>For example, using cinematics/tutorials:</p>
+<ul>
+<li><em>Where's My Water?</em> opening cinematic tutorial conveys both narrative context and gameplay interaction, leaning toward narrative content:</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YN_T9LUeTao?si=E0G6EzhgDKhlULrH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<ul>
+<li><em>God of War</em> (2018) skill-tree preview clips primarily demonstrate combat mechanics with lighter narrative presentation:</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/M_DWzzKBaRU?si=eTL5idytgAde_eX5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<ul>
+<li><em>Monster Hunter Rise</em> click-through tutorial popups focus almost purely on mechanics instruction with minimal narrative presentation:</li>
+</ul>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/TmlnWlvkCpY?si=RZTO4yumgjMRrupA&amp;start=2674" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h2 id="summary"><a href="#summary" class="headerlink" title="Summary"></a>Summary</h2>
+<p>Mapping exploration into EGDS clarified four points:</p>
+<ul>
+<li>How exploration contributes to emotional experiences such as interest, anticipation, and surprise.</li>
+<li>How exploration relates to curiosity, unknowns, meaningful choice, feedback loops, and a coherent world.</li>
+<li>That exploration targets fall into two main domains: narrative content and gameplay &amp; mechanics.</li>
+<li>How exploration is realized through concrete design levers across gameplay and challenges and aesthetics (and their combination).</li>
+</ul>
+<p>With this template in place, other recurring subjective feelings can be analyzed in the same way to iteratively expand the system.</p>
+<hr>
+<h1 id="中文"><a href="#中文" class="headerlink" title="中文"></a>中文</h1>
+
+                <h3 id="起因"><a href="#起因" class="headerlink" title="起因"></a>起因</h3><p>前段时间再次听了一遍机核在多年前对陈星汉的专访，有了一个想法——“电影工业中，对于观众的情绪塑造和引发有着相对成熟的方法论，但游戏工业中目前好像还没有这样的方法论，能否构建？”</p>
+<blockquote>
+<p><a target="_blank" rel="noopener" href="https://www.gcores.com/radios/14599">专访陈星汉 I （游戏之路） - Jenova Chen</a><br><a target="_blank" rel="noopener" href="https://www.gcores.com/radios/14601">专访陈星汉 II - 《Journey》 - Jenova Chen</a></p>
+</blockquote>
+<p>在上一篇文章 <a href="https://medill-east.github.io/2024/04/13/20240413-emotional-game-design-system-1-create-the-system/">情感化游戏设计系统 - 1 - 构建系统</a> 中对情感化游戏设计系统进行了构建，此篇中将从我们常说的探索感 Exploration 出发，尝试将其纳入系统中进行分析，在此记录。</p>
+<p>需要指出的是文中很多内容都是和大语言模型（ChatGPT/Claude/Kimi）讨论后得到，尽管我极力避免，但仍有可能会受到 AI 幻觉的影响。如有错误，欢迎批评指正！</p>
+<h3 id="内容概览"><a href="#内容概览" class="headerlink" title="内容概览"></a>内容概览</h3><ul>
+<li>情感化游戏设计系统（Emotional Game Design System, EGDS）回顾</li>
+<li>[[探索 Exploration]] 如何被纳入系统中进行分析<ul>
+<li>Exploration 与 EGDS 关系概述</li>
+<li>Exploration 与 EGDS 关系解释<ul>
+<li>Exploration contributes to emotional experiences</li>
+<li>Exploration as part of feelings</li>
+<li>Exploration itself and how it is achieved</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>总结</li>
+<li>相关链接</li>
+</ul>
+<h3 id="情感化游戏设计系统（Emotional-Game-Design-System-EGDS）回顾"><a href="#情感化游戏设计系统（Emotional-Game-Design-System-EGDS）回顾" class="headerlink" title="情感化游戏设计系统（Emotional Game Design System, EGDS）回顾"></a>情感化游戏设计系统（Emotional Game Design System, EGDS）回顾</h3><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271604414.png"></p>
+<ul>
+<li>整个游戏最终的目标是为了构建情绪曲线 [[emotional curve]] </li>
+<li>情绪曲线由多个情绪体验 [[Emotional Experiences.excalidraw]] 构成</li>
+<li>情绪体验由 [[感受 feelings]] 铺垫而来</li>
+<li>感受由 [[gameplay &amp; mechanics]] 和 [[storytelling]] 触发</li>
+<li>以上两者又都对 [[narrative]] 进行表达</li>
+</ul>
+<h3 id="探索-Exploration-如何被纳入系统中进行分析"><a href="#探索-Exploration-如何被纳入系统中进行分析" class="headerlink" title="探索 Exploration 如何被纳入系统中进行分析"></a>探索 Exploration 如何被纳入系统中进行分析</h3><blockquote>
+<blockquote>
+<p>最开始其实想讨论的是游戏中那些为你带来不同触动的机制有哪些，思考了一段时间后发现这个题目太大了，并且最终不容易找到落脚点，所以才打算转向稍微具体一些的题目。</p>
+<p>[[探索 Exploration]] 作为游玩体验中经常被提到的一种，很适合作为讨论的起点。</p>
+</blockquote>
+</blockquote>
+<h4 id="Exploration-与-EGDS-关系概述"><a href="#Exploration-与-EGDS-关系概述" class="headerlink" title="Exploration 与 EGDS 关系概述"></a>Exploration 与 EGDS 关系概述</h4><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726949.png"></p>
+<p>如果基于 EGDS 自顶向下的关系而言：</p>
+<ul>
+<li><p>[[intrinsic feeling - 探索 exploration]] 对于实现以下 [[Emotional Experiences]] 有帮助</p>
+<ul>
+<li>[[兴趣 interest]]</li>
+<li>[[期待 anticipation]]</li>
+<li>[[惊喜 surprise]]</li>
+</ul>
+</li>
+<li><p>[[intrinsic feeling - 探索 exploration]] 和其他 [[感受 feelings]] 的关系是：</p>
+<ul>
+<li>Driven by<ul>
+<li>[[intrinsic feeling - 好奇 curiosity]] <ul>
+<li>Caused by <ul>
+<li>[[extrinsic feeling - 未知 unknown]] </li>
+</ul>
+</li>
+<li>Enhanced by<ul>
+<li>[[extrinsic feeling - 有意义的选择 meaningful choice]]<ul>
+<li>Contributes to<ul>
+<li>[[extrinsic feeling - Positive feedback loop]]</li>
+</ul>
+</li>
+<li>Opposite<ul>
+<li>[[extrinsic feeling - 无意义选择 meaningless choice]]<ul>
+<li>Contributes to<ul>
+<li>[[extrinsic feeling - negative feedback loop]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Supported by <ul>
+<li>[[extrinsic feeling - 合理的世界 reasonable world]]<ul>
+<li>Supported by <ul>
+<li>[[extrinsic feeling - suspension of disbelieve]] <ul>
+<li>Against<ul>
+<li>[[extrinsic feeling - 叙事失调 Ludonarrative dissonance]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Enhanced by<ul>
+<li>[[extrinsic feeling - 可重玩性 Replayability]]<ul>
+<li>Contributes to<ul>
+<li>[[extrinsic feeling - Positive feedback loop]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>[[intrinsic feeling - 探索 exploration]] 自身及其实现方式是：</p>
+<ul>
+<li>包括 <ul>
+<li>[[exploration - narrative content]]</li>
+<li>[[exploration - gameplay &amp; mechanics]]<br>  即我们所谈及的任何探索内容其实都可以被归于以上两类</li>
+</ul>
+</li>
+<li>Achieved with<ul>
+<li>[[gameplay &amp; mechanics]]<ul>
+<li>包括但不限于<ul>
+<li>[[gameplay &amp; mechanics - skill]]</li>
+<li>[[gameplay &amp; mechanics - resource management]]</li>
+<li>[[gameplay &amp; mechanics - collection]]</li>
+<li>[[gameplay &amp; mechanics - simple interaction feedback]]</li>
+<li>[[gameplay &amp; mechanics - progression validation]]</li>
+<li>[[gameplay &amp; mechanics - crafting]]</li>
+<li>[[gameplay &amp; mechanics - puzzle]]</li>
+<li>[[gameplay &amp; mechanics - environmental challenge]]</li>
+<li>[[gameplay &amp; mechanics - objective-based mission]]</li>
+<li>[[gameplay &amp; mechanics - map reveling]]</li>
+<li>[[gameplay &amp; mechanics - discovery-based mission]]</li>
+<li>[[gameplay &amp; mechanics - dynamic story branching]]</li>
+<li>[[gameplay &amp; mechanics - interactive storytelling]]</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>[[storytelling]] <ul>
+<li>包括但不限于<ul>
+<li>[[storytelling - CG]]</li>
+<li>[[storytelling - environmental]]</li>
+<li>[[storytelling - npc-dialogue]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h4 id="Exploration-与-EGDS-关系解释"><a href="#Exploration-与-EGDS-关系解释" class="headerlink" title="Exploration 与 EGDS 关系解释"></a>Exploration 与 EGDS 关系解释</h4><h5 id="Exploration-contributes-to-emotional-experiences"><a href="#Exploration-contributes-to-emotional-experiences" class="headerlink" title="Exploration contributes to emotional experiences"></a>Exploration contributes to emotional experiences</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281727658.png"></p>
+<blockquote>
+<p>如果基于 EGDS 自顶向下的关系而言：</p>
+<ul>
+<li>[[intrinsic feeling - 探索 exploration]] 对于实现以下 [[Emotional Experiences]] 有帮助<ul>
+<li>[[兴趣 interest]]</li>
+<li>[[期待 anticipation]]</li>
+<li>[[惊喜 surprise]]</li>
+</ul>
+</li>
+</ul>
+</blockquote>
+<p>[[探索 Exploration]] 是一种 Intrinsic feeling，即由情绪和想象引发的体验。<br>个人认为，如果一款游戏的探索感塑造出色，能够引发玩家的兴趣、期待、惊喜等情绪体验。</p>
+<h5 id="Exploration-as-part-of-feelings"><a href="#Exploration-as-part-of-feelings" class="headerlink" title="Exploration as part of feelings"></a>Exploration as part of feelings</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281728717.png"></p>
+<blockquote>
+<ul>
+<li>[[intrinsic feeling - 探索 exploration]] 和其他 [[感受 feelings]] 的关系是：<ul>
+<li>Driven by<ul>
+<li>[[intrinsic feeling - 好奇 curiosity]] <ul>
+<li>Caused by <ul>
+<li>[[extrinsic feeling - 未知 unknown]] </li>
+</ul>
+</li>
+<li>Enhanced by<ul>
+<li>[[extrinsic feeling - 有意义的选择 meaningful choice]]<ul>
+<li>Contributes to<ul>
+<li>[[extrinsic feeling - Positive feedback loop]]</li>
+</ul>
+</li>
+<li>Opposite<ul>
+<li>[[extrinsic feeling - 无意义选择 meaningless choice]]<ul>
+<li>contributes to<ul>
+<li>[[extrinsic feeling - negative feedback loop]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Supported by <ul>
+<li>[[extrinsic feeling - 合理的世界 reasonable world]]<ul>
+<li>Supported by <ul>
+<li>[[extrinsic feeling - suspension of disbelieve]] <ul>
+<li>Against<ul>
+<li>[[extrinsic feeling - 叙事失调 Ludonarrative dissonance]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Enhanced by<ul>
+<li>[[extrinsic feeling - 可重玩性 Replayability]]<ul>
+<li>Contributes to<ul>
+<li>[[extrinsic feeling - Positive feedback loop]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</blockquote>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281725294.png"></p>
+<ul>
+<li>Exploration is driven by curiosity, which is caused by unknown<ul>
+<li>即探索感是被好奇心所驱动的一种感受，而好奇心的来源是未知</li>
+</ul>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726327.png"></p>
+<ul>
+<li>Curiosity is enhanced by meaningful choice<ul>
+<li>玩家的好奇心会被有意义的选择而加强<ul>
+<li>有意义的选择的意思系统会回应玩家所做出的行为<ul>
+<li>比较常见的例子是游戏中的善恶值系统，比如你杀死了 NPC 之后，罪恶值就会增加，系统会有一系列相应的反馈</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281724471.png"></p>
+<ul>
+<li>Meaningful choice contributes to positive feedback loop<ul>
+<li>有意义的选择会促进正反馈循环的生成，即玩家的输入行为受到系统输出的鼓励，从而被强化——行为有了结果，所以更想做了，即常说的滚雪球（需要提出的是，只要系统给出反馈都可以算作 meaningful choice）<ul>
+<li>Positive feedback loop opposes negative feedback loop<ul>
+<li>即正反馈循环和负反馈循环相反，前者是滚雪球，强化玩家输入行为，后者是踩刹车，即弱化玩家输入行为</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Meaningful choice opposes meaningless choice<ul>
+<li>即与有意义的选择相对的是无意义的选择，即玩家做了某个交互行为，但系统没有对应的反馈</li>
+<li>Meaningless choice contributes to negative feedback loop<ul>
+<li>即无意义的选择会促成消极反馈循环的形成，玩家因为得不到反馈，或得到负面的反馈，使得玩家不再愿意继续进行原行为</li>
+<li>比如陈星汉曾分享在 journey 制作过程中，因为玩家总是喜欢将别人推下悬崖，最终选择去掉了物理碰撞，从而使得玩家的推动别人这一行为变得“无意义”</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Meaningful choice enhanced by replayability<ul>
+<li>如果我们将有意义的选择算作系统对于玩家的一种输入行为有一种输出反馈，那么 replayability 这里可以理解为扩充系统的输出反馈的类别</li>
+<li>Replayability contributes to positive feedback loop<ul>
+<li>即因为可重玩性的提升，使得玩家“停不下来”（关于 replayability 的详细讨论可以看<a href="https://medill-east.github.io/2024/03/01/20240301-thinking-on-game-replayability/">这篇</a>）</li>
+<li>比如黑道圣徒中单是对敌人的处决动画都有非常多种，玩家很有可能会不断尝试对敌人进行处决</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Meaningful choice is supported by reasonable world<ul>
+<li>即合理的世界可以支持玩家进行有意义的选择</li>
+<li>合理的世界指的是玩家可以通过游戏中所呈现的信息自行进行逻辑推理，从而能够自主进行决策<ul>
+<li>比如对马岛之魂的设计师的<a target="_blank" rel="noopener" href="https://www.youtube.com/embed/b5rUPBWgwuw">分享</a>中将其称为 player safari<blockquote>
+<pre><code>        - Player safari
+            - 让玩家能够追根溯源
+            - 例子
+                - 想要买苹果
+                    - 不能去杂货店
+                    - 那么就找苹果树
+                        - 苹果树在哪呢
+                            - 在果园
+                                - 那就去果园找苹果
+</code></pre>
+</blockquote>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723113.png"></p>
+<ul>
+<li>Reasonable world is supported by suspension of disbelieve<ul>
+<li>即怀疑悬置可以帮助设计者构建合理的世界<ul>
+<li>比如游戏中的时间流逝时间很快，受伤角色不需要十天半个月才能恢复，而是在旅馆中睡一觉就能完全恢复。玩家也不必真的对武器进行淬火才能锻造，而可能只是简单地按一个键就能锻造成功。</li>
+<li>可以说怀疑悬置是在游戏世界中对真实世界的合理简化和加强</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723363.png"></p>
+<ul>
+<li>Suspension of disbelieve against ludonarrative dissonance<ul>
+<li>即怀疑悬置与叙事失调对立<ul>
+<li>叙事失调换个说法就是出戏<ul>
+<li>例如在紧张刺激的战斗中，本来与你一同作战的 NPC 突然通过语音系统给你说他正在海边度假，邀请你一起去玩，这样会让玩家感觉不知所措（除非原本的设计是与你一同作战的 NPC 是假冒的之类的…）</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h5 id="Exploration-itself-and-how-it-is-achieved"><a href="#Exploration-itself-and-how-it-is-achieved" class="headerlink" title="Exploration itself and how it is achieved"></a>Exploration itself and how it is achieved</h5><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281730276.png"></p>
+<blockquote>
+<ul>
+<li>[[intrinsic feeling - 探索 exploration]] 自身及其实现方式是：<ul>
+<li>包括 <ul>
+<li>[[exploration - narrative content]]</li>
+<li>[[exploration - gameplay &amp; mechanics]]<br>  即我们所谈及的任何探索内容其实都可以被归于以上两类</li>
+</ul>
+</li>
+<li>Achieved with<ul>
+<li>[[gameplay &amp; mechanics]]<ul>
+<li>包括但不限于<ul>
+<li>[[gameplay &amp; mechanics - skill]]</li>
+<li>[[gameplay &amp; mechanics - resource management]]</li>
+<li>[[gameplay &amp; mechanics - collection]]</li>
+<li>[[gameplay &amp; mechanics - simple interaction feedback]]</li>
+<li>[[gameplay &amp; mechanics - progression validation]]</li>
+<li>[[gameplay &amp; mechanics - crafting]]</li>
+<li>[[gameplay &amp; mechanics - puzzle]]</li>
+<li>[[gameplay &amp; mechanics - environmental challenge]]</li>
+<li>[[gameplay &amp; mechanics - objective-based mission]]</li>
+<li>[[gameplay &amp; mechanics - map reveling]]</li>
+<li>[[gameplay &amp; mechanics - discovery-based mission]]</li>
+<li>[[gameplay &amp; mechanics - dynamic story branching]]</li>
+<li>[[gameplay &amp; mechanics - interactive storytelling]]</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>[[storytelling]] <ul>
+<li>包括但不限于<ul>
+<li>[[storytelling - CG]]</li>
+<li>[[storytelling - environmental]]</li>
+<li>[[storytelling - npc-dialogue]]</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</blockquote>
+<h6 id="Exploration-itself"><a href="#Exploration-itself" class="headerlink" title="Exploration itself"></a>Exploration itself</h6><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281731886.png"></p>
+<p>之前在做 <a href="https://medill-east.github.io/2023/09/24/20230924-cfgd-chap2-challenge3-exploration/">Challenges for Game Designers - Chap 2 - Callenge3</a> 时对探索进行过分析：</p>
+<blockquote>
+<p>最开始在寻找以探索为核心的游戏过程中受到朋友提醒，去看了看火人（firewatch）和见证者（witness）的通关视频（见最后部分的 reference），然后有了以下思考：</p>
+<p>设计以探索（exploration）作为核心玩法的游戏，需要考虑探索（Exploration）和下面两个概念之间的关系：移动（move）和尝试（attempt）。</p>
+<ul>
+<li>探索 vs. 移动<br>  移动是一种操作，可以视为玩家能够探索的前提；而探索是移动之后的行为，可以看做移动的后续结果。<br>  是否存在不依赖于移动操作的探索行为？<br>  存在，即解密/探案游戏，如《Clue》、《Her Story》等。</li>
+<li>探索 vs. 尝试<br>  二者都是对未知结果的某种所求。探索可能没有很强的结果预设性，但尝试可能有。</li>
+</ul>
+<p>基于以上思考，对以探索元素为主或和探索相关的游戏大概可以分为下面这些类别：</p>
+<ul>
+<li>对于非实体答案的逼近探索<ul>
+<li>故事的揭示（发生过什么）<ul>
+<li>叙事推进<ul>
+<li>MMO/AVG/RPG/走路模拟器</li>
+<li>密室逃脱（其实也可以视为一种 RPG/AVG）</li>
+<li>谜题游戏<ul>
+<li>如海龟汤（不断逼近答案的一种边界条件探索）</li>
+<li>如侦探游戏（不断接近真相）</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>可能性的揭示（行为有什么结果）<ul>
+<li>不同配装思路的结果<ul>
+<li>MMO/RPG</li>
+</ul>
+</li>
+<li>PUZZLE<ul>
+<li>即解开谜题的结果</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>对于实体内容的揭示<ul>
+<li>元素/内容的揭示（一个地方有什么东西）<ul>
+<li>如恐怖游戏转角处的内容</li>
+<li>可交互物的内容</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>对于实体空间的揭示探索<ul>
+<li>地图探索（有什么地方/前方是什么）<ul>
+<li>密室逃脱/MAZE</li>
+<li>MMO/AVG/RPG</li>
+<li>战争迷雾的驱散（RTS）</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</blockquote>
+<p>当时还没有提出 EGDS，现在反观，其实当时所提出的类别其实都是对探索目标的分类，且这些分类都可以被视作系统中的 [[gameplay &amp; mechanics]] 或是 [[narrative content]] 的子集。</p>
+<p>如：</p>
+<ul>
+<li>非实体答案 - 故事的揭示 - narrative content</li>
+<li>非实体答案 - 可能性揭示 - gameplay &amp; mechanics</li>
+<li>实体内容 - narrative content / [[gameplay &amp; mechanics]] </li>
+<li>实体空间 - 地图探索 - [[narrative content]] </li>
+</ul>
+<p>由此，可以说，探索的目标可被分为下面两类：</p>
+<ul>
+<li>[[exploration - narrative content]] </li>
+<li>[[exploration - gameplay &amp; mechanics]] </li>
+</ul>
+<h6 id="How-exploration-is-achieved"><a href="#How-exploration-is-achieved" class="headerlink" title="How exploration is achieved"></a>How exploration is achieved</h6><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281732077.png"></p>
+<p>如果我们以上面两类探索的目标分别作为横轴的两方，以实现/揭示这些目标的方式/手段作为纵轴，那么我们大概会得到下面这样一张图（基于主观感受，可能并不准确）：</p>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271801766.png"></p>
+<p>这里只进行部分举例：比如，使用 [[storytelling - CG]] 方法，随机找到的例子有：</p>
+<ul>
+<li><p>[[2024-0423-0035 小鳄鱼爱洗澡 CG 教程 展现叙事和玩法]] </p>
+<ul>
+<li>个人认为这段开场 CG 既展现了叙事，也展现了玩法，但因为偏重叙事，所以放在了 [[exploration - narrative content]] 一方的 7 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/YN_T9LUeTao?si=E0G6EzhgDKhlULrH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+</ul>
+</li>
+<li><p>[[2024-0422-0053 战神4技能树使用 CG 进行展示]]</p>
+<ul>
+<li>个人认为技能树中的 CG 主要展现的是玩法，只有较少的叙事呈现，所以放在了 [[exploration - gameplay &amp; mechanics]] 一方的 5 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/M_DWzzKBaRU?si=eTL5idytgAde_eX5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+</ul>
+</li>
+<li><p>[[2024-0425-0051 怪猎崛起 点击式教程]]</p>
+<ul>
+<li>个人认为这段点击式教程的重点可能都是机制教学，几乎没有叙事呈现，所以放在了 [[exploration - gameplay &amp; mechanics]] 一方的 1 分位置<iframe width="560" height="315" src="https://www.youtube.com/embed/TmlnWlvkCpY?si=RZTO4yumgjMRrupA&amp;start=2674" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+</ul>
+</li>
+</ul>
+<h3 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h3><p>在讨论过程中其实很多部分还不甚明晰，特别是 exploration 如何被纳入系统中进行分析这一部分。</p>
+<p>经过梳理之后</p>
+<ul>
+<li>明晰了它对于兴趣、期待、惊喜等情绪体验的贡献</li>
+<li>厘清了 exploration 作为 intrinsic feeling 与其他感性/理性感受的关系</li>
+<li>总结了探索的目标分为对叙事内容的探索和玩法机制的探索</li>
+<li>列举了探索感是基于 [[gameplay &amp; mechanics]] 或是 [[storytelling]]，甚至是二者结合的方式实现的</li>
+</ul>
+<p>有此框架之后，就可以继续对其他常见感受进行分析，不断对系统进行完善。</p>
+<p>感谢您的阅读，欢迎大家批评指正！ </p>
+<h3 id="相关链接"><a href="#相关链接" class="headerlink" title="相关链接"></a>相关链接</h3><ul>
+<li><a href="https://medill-east.github.io/2024/04/13/20240413-emotional-game-design-system-0-narrative-structure/">20240413 - 情感化游戏设计系统 - 0 - 从叙事结构出发</a></li>
+<li><a href="https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/">20240414 - 情感化游戏设计框系统 - 1 - 构建系统</a></li>
+</ul>]]></content>
       
       
       <categories>
@@ -3617,7 +4216,121 @@
       <link href="2024/03/01/20240301-thinking-on-game-replayability/"/>
       <url>2024/03/01/20240301-thinking-on-game-replayability/</url>
       
-        <content type="html"><![CDATA[<h2 id="什么是可重玩性"><a href="#什么是可重玩性" class="headerlink" title="什么是可重玩性"></a>什么是可重玩性</h2><p>狭义地说，[[可重玩性 Replayability]]，指的是游戏具有被<strong>反复</strong>游玩的价值和乐趣。</p><p>宽泛地讲，当我们说一个游戏具备可重玩性，也可以当做对“为什么玩家愿意<strong>一次又一次</strong>打开这个游戏？”这一问题的一种回答，换言之，指的是游戏具有被<strong>持续</strong>游玩的价值和乐趣。</p><h2 id="为什么讨论可重玩性"><a href="#为什么讨论可重玩性" class="headerlink" title="为什么讨论可重玩性"></a>为什么讨论可重玩性</h2><ul><li>更好地理解“什么是好游戏”/“游戏的乐趣从哪里来”</li></ul><p>如果玩家乐意重复/持续游玩一个游戏，一定程度上可以视作玩家觉得这款游戏好玩/有乐趣，认可游玩所获得的体验价值。通过对可重玩性讨论，也许可以帮助我们更好地理解游戏乐趣的来源。</p><ul><li>提供设计工具集</li></ul><p>“在资源有限/有限制的情况下，如何设计更加‘耐玩’的内容？”<br>“能否在不堆砌内容量的前提下实现可重玩性？”<br>希望对可重玩性的实现方式进行讨论，从而为未来的设计提供思路。</p><h2 id="如何实现可重玩性-可重玩性的来源（变化的来源）"><a href="#如何实现可重玩性-可重玩性的来源（变化的来源）" class="headerlink" title="如何实现可重玩性/可重玩性的来源（变化的来源）"></a>如何实现可重玩性/可重玩性的来源（变化的来源）</h2><p>讨论的思路是 “为什么玩家愿意一次又一次打开这个游戏？” - “因为玩家在每次重新游玩时都有新体验” - “为什么会有新体验？” - “因为有变化” - “变化从哪里来？”</p><p>下面是讨论的结果，即如何实现可重玩性/可重玩性的来源（变化的来源）</p><p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202403021658999.png"></p><h3 id="玩家自身"><a href="#玩家自身" class="headerlink" title="玩家自身"></a>玩家自身</h3><ul><li><p>自身条件的改变（不同的心情/主观经验/经历/共情/代入感）<br>  即因为自身条件的改变，使得原本玩不下去的游戏能继续玩下去了。<br>  例子之一是刺客信条奥德赛，一个朋友原本对其无感，但在去了一趟希腊之后，回来再看原本的一些设定，代入感极强，从此一发不可收拾。</p></li><li><p>情感/体验需求的满足（帮助别人/社交满足/身份认同/刺激/猎奇/期待感）<br>  以死亡搁浅为例，一个朋友的描述是因为在其中体会到了“帮助他人的快乐”，从而愿意不断玩下去。</p></li></ul><h3 id="其他玩家"><a href="#其他玩家" class="headerlink" title="其他玩家"></a>其他玩家</h3><ul><li><p>增加可消耗内容 - UGC - User Generated Content<br>  以 Roblex 为代表的这类为玩家开放了编辑器功能的游戏，其可重玩性的来源是玩家创造的内容成为了新的可消耗内容。<br>  Mod 是另一类 UGC 的代表，使得原本的游戏“焕然一新”，让人能持续/反复游玩。</p></li><li><p>引入社交关系（考验 Player Skill - Physical/Mental/Social）<br>  社交关系在这里被简单分类为竞争和合作关系。<br>  其实任何偏重 PvP 元素的游戏都可以被纳入该分类下。即其都是在有其他玩家参与语境下，对玩家自身的 Physical（比如反应）、Mental（比如策略）、Social（比如沟通）能力的考验。</p></li><li><p>引入（人的）不可预测性<br>  讨论时提到有一类玩家对“共同创作型游戏”乐此不疲，比如弹幕回复型游戏。私以为玩家们“停不下来”的原因是对（人的）不可预测性的期待。</p></li></ul><h3 id="游戏本身的内容（设计师引入）"><a href="#游戏本身的内容（设计师引入）" class="headerlink" title="游戏本身的内容（设计师引入）"></a>游戏本身的内容（设计师引入）</h3><ul><li><p>增加广度</p><ul><li>增加可消耗内容 - DGC - Developer Generated Content<ul><li>增加装备/Build/职业的种类<br>  以马里奥赛车/无主之地/Risk of Rain 等游戏为例，新的装备/角色/职业就是新的可消耗内容，这些新内容就可以成为“重开”的契机。</li><li>增加地图/事件的数量<br>  以 RimWorld 为例，只要没见过的地图/事件的数量足够多，就意味着游戏还有着能够被继续游玩的潜力。</li><li>增加叙事分支的数量<br>  每一种没见过的叙事分支，对于特定类型的玩家而言都是重开的动力。</li><li>增加可收集物/成就<br>  对于“仓鼠症”玩家而言，只有达成了完全收集，一款游戏才算是“玩完了”，在此之前，游戏不会结束。</li><li>增加（系统间低耦合的）Gameplay<br>  以潜水员戴夫为例，游戏中的各系统玩法其实可以独立运行。对于一部分玩家而言，“还有很多没玩过”本身已经可以成为游戏能够被反复/持续游玩的理由。</li></ul></li><li>Emergent Game 涌现型游戏 - 规则简单但可能性空间巨大<ul><li>本身的可能性空间巨大<br>  以围棋为例，“把对方围起来吃掉”其实并不能算得上非常复杂的规则，但 19X19 的棋盘空间具有足够的“可行动范围”，使得可能性空间巨大且难以被人预测，使得每次重开都有新体验。</li><li>机制之间互相影响从而创建了巨大的可能性空间<br>  以塞尔达传说旷野之息的三角法则（物理 X 化学 X 环境）、塞尔达传说王国之泪的生成法则（材料 X 组合方式）或是元胞自动机为例。这些例子中，本身的规则足够简单，但因为各机制之间存在相互影响，使得可能性空间巨大。</li></ul></li><li>引入（非人的）随机性 - AIGC - AI Generated Content<br>  其实算法引入的随机性应该也属于此类，但是在 LLM 大火的今天，AIGC 本身更多更多指的是和类似 ChatGPT 等大语言模型对话的“无限”可能性。</li></ul></li><li><p>增加深度/复杂度（维度）</p><ul><li>增加规则深度<br>  以宝可梦对战为例，在对战时需要考虑属性、种族、优先度等多种概念，组合之下使得规则深度带来了非常多的变化，从而让每一局都有新体验。</li><li>增加变化深度<br>  以仁王的战斗系统为例，对战时需要考虑资源（精力/妖力）、动作（攻击/闪避/防御/弹反）、武技（攻击/防御/消耗）等多种变化和应对方式，使得玩家选择足够丰富，有足够的理由反复/持续游玩。</li><li>增加系统耦合度（系统之间会互相影响）<br>  以 P 社游戏为例，“蝴蝶效应”会使得单一系统的变化影响被放大，与该系统相关的系统也会产生联动影响，这使得玩家在进行决策时需要考虑的因素和维度变多。每个变化都足够“有意义”，使得每一局的体验都不相同。</li></ul></li><li><p>增加难度（增加对 Player Skill 的考验难度 - 主要指的是对 Physical/Mental Skill 的考验）<br>  合理的难度产生的不仅是挫败感，也会激起玩家的挑战欲，从而让玩家“打过之前根本停不下来”。</p></li></ul>]]></content>
+        <content type="html"><![CDATA[<h1 id="English"><a href="#English" class="headerlink" title="English"></a>English</h1>
+<p><em>English version added in December 2026 based on the original Chinese post published on 2024-03-01.</em></p>
+<h2 id="what-is-replayability"><a href="#what-is-replayability" class="headerlink" title="What Is Replayability?"></a>What Is Replayability?</h2>
+<p>In a narrow sense, <strong>replayability</strong> refers to a game having the value and appeal to be played <strong>repeatedly</strong>.</p>
+<p>In a broader sense, saying that a game has replayability is also one way of answering the question: <em>"Why are players willing to open this game again and again?"</em> In other words, it refers to a game's capacity to sustain <strong>continued</strong> play over time.</p>
+<h2 id="why-discuss-replayability"><a href="#why-discuss-replayability" class="headerlink" title="Why Discuss Replayability?"></a>Why Discuss Replayability?</h2>
+<ul>
+<li><strong>To better understand "what makes a good game" and "where game enjoyment comes from"</strong></li>
+</ul>
+<p>If players willingly replay or continue playing a game, that suggests to some extent that they find the experience worthwhile and engaging. Examining replayability can help us better understand the sources of enjoyment in games.</p>
+<ul>
+<li><strong>To build a practical design toolkit</strong></li>
+</ul>
+<p><em>"Under limited resources and constraints, how can we design more durable, lasting experiences?"</em> <em>"Can replayability be achieved without simply piling up more content?"</em> The goal of examining how replayability works is to inform future game design practice.</p>
+<h2 id="how-replayability-is-achieved-sources-of-variation"><a href="#how-replayability-is-achieved-sources-of-variation" class="headerlink" title="How Replayability Is Achieved: Sources of Variation"></a>How Replayability Is Achieved: Sources of Variation</h2>
+<p>The reasoning follows a simple chain: <em>"Why are players willing to open a game again and again?"</em> — <em>"Because they get a new experience each time they play."</em> — <em>"Why is there a new experience?"</em> — <em>"Because something changes."</em> — <em>"Where does that variation come from?"</em></p>
+<p>Below is a breakdown of how replayability is achieved—that is, the sources of variation:</p>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202403021658999.png" /></p>
+<h3 id="the-player-themselves"><a href="#the-player-themselves" class="headerlink" title="The Player Themselves"></a>The Player Themselves</h3>
+<ul>
+<li><p><strong>Changes in the player's own state or context (mood, subjective experience, life events, empathy, immersion)</strong> A shift in the player's own state or life context can make a game they previously bounced off suddenly compelling. For example, a friend who initially felt nothing for <em>Assassin's Creed Odyssey</em> visited Greece in real life, returned to the game with strong personal resonance, and became completely hooked.</p></li>
+<li><p><strong>Fulfillment of emotional or experiential needs (helping others, social connection, identity, stimulation, novelty-seeking, anticipation)</strong> In <em>Death Stranding</em>, for instance, a friend described the simple joy of "helping other players" as what kept them coming back.</p></li>
+</ul>
+<h3 id="other-players"><a href="#other-players" class="headerlink" title="Other Players"></a>Other Players</h3>
+<ul>
+<li><p><strong>Expanding consumable content — UGC (User-Generated Content)</strong> Games such as <em>Roblox</em> give players creation tools so that player-made content becomes an ongoing stream of new consumable experiences. Mods are another form of UGC that refresh an existing game and encourage repeated or continued play.</p></li>
+<li><p><strong>Introducing social relationships (testing physical, mental, and social player skills)</strong> Social relationships here can be broadly grouped into competition and cooperation. Almost any PvP-oriented game falls into this category: in the presence of other players, the game continually tests the player's physical skill (e.g., reaction), mental skill (e.g., strategy), and social skill (e.g., communication).</p></li>
+<li><p><strong>Introducing human unpredictability</strong> Some players are endlessly drawn to co-creative or crowd-driven games, such as livestream/danmaku-interactive games. In my view, what keeps them unable to stop is anticipation of <em>human unpredictability</em>.</p></li>
+</ul>
+<h3 id="game-content-itself-designer-introduced"><a href="#game-content-itself-designer-introduced" class="headerlink" title="Game Content Itself (Designer-Introduced)"></a>Game Content Itself (Designer-Introduced)</h3>
+<ul>
+<li><p><strong>Increasing breadth</strong></p>
+<ul>
+<li><strong>Increasing consumable content — DGC (Developer-Generated Content)</strong>
+<ul>
+<li><em>More gear, builds, and classes</em>: In games like <em>Mario Kart</em>, <em>Borderlands</em>, or <em>Risk of Rain</em>, new equipment, characters, or classes act as fresh consumable content that gives players a reason to start another run.</li>
+<li><em>More maps and events</em>: In <em>RimWorld</em>, as long as there are plenty of unseen maps and events, the game retains potential for further play.</li>
+<li><em>More narrative branches</em>: Each unexplored story branch can motivate certain players to replay.</li>
+<li><em>More collectibles and achievements</em>: For completionist players, the game is not truly "finished" until everything has been collected.</li>
+<li><em>More loosely coupled gameplay systems</em>: In <em>Dave the Diver</em>, distinct gameplay subsystems can operate independently; for some players, simply knowing "there is still a lot I haven't tried yet" is reason enough to keep playing.</li>
+</ul></li>
+<li><strong>Emergent games — simple rules generating a vast possibility space</strong>
+<ul>
+<li><em>Inherent combinatorial space</em>: In Go, the basic capturing rule is simple, yet the 19×19 board offers an enormous, hard-to-predict action space so every match feels new.</li>
+<li><em>Interactions between mechanics</em>: Examples include the chemistry/physics/environment triangle in <em>The Legend of Zelda: Breath of the Wild</em>, the material-combination rules in <em>Tears of the Kingdom</em>, or cellular automata. The base rules are simple, yet interactions among mechanics produce a vast space of possibilities.</li>
+</ul></li>
+<li><strong>Introducing non-human randomness / generative variation — AIGC (AI-Generated Content)</strong> Algorithmic randomness belongs here as well, and with the rise of large language models, generative AI adds another form of open-ended conversational or systemic variation.</li>
+</ul></li>
+<li><p><strong>Increasing depth and complexity (dimensions)</strong></p>
+<ul>
+<li><strong>Rule depth</strong>: In competitive <em>Pokémon</em> battles, players weigh types, base stats, move priority, and more; their combinations create rich variation from match to match.</li>
+<li><strong>Behavioral / tactical depth</strong>: In <em>Nioh</em>'s combat system, players manage resources (Ki / Anima), core actions (attack, dodge, block, parry), and weapon skills, giving players rich options and responses that sustain continued play.</li>
+<li><strong>Systemic coupling (systems affecting one another)</strong>: In Paradox grand-strategy games, a "butterfly effect" amplifies changes in one subsystem across connected systems, expanding the factors a player must weigh in every decision. Each choice feels consequential, making every playthrough distinct.</li>
+</ul></li>
+<li><p><strong>Increasing difficulty (demands on physical and mental player skill)</strong> Well-calibrated difficulty does not merely create frustration; it provokes a drive to overcome the challenge, keeping players engaged until they succeed.</p></li>
+</ul>
+<hr>
+<h1 id="中文"><a href="#中文" class="headerlink" title="中文"></a>中文</h1>
+
+                <h2 id="什么是可重玩性"><a href="#什么是可重玩性" class="headerlink" title="什么是可重玩性"></a>什么是可重玩性</h2><p>狭义地说，[[可重玩性 Replayability]]，指的是游戏具有被<strong>反复</strong>游玩的价值和乐趣。</p>
+<p>宽泛地讲，当我们说一个游戏具备可重玩性，也可以当做对“为什么玩家愿意<strong>一次又一次</strong>打开这个游戏？”这一问题的一种回答，换言之，指的是游戏具有被<strong>持续</strong>游玩的价值和乐趣。</p>
+<h2 id="为什么讨论可重玩性"><a href="#为什么讨论可重玩性" class="headerlink" title="为什么讨论可重玩性"></a>为什么讨论可重玩性</h2><ul>
+<li>更好地理解“什么是好游戏”/“游戏的乐趣从哪里来”</li>
+</ul>
+<p>如果玩家乐意重复/持续游玩一个游戏，一定程度上可以视作玩家觉得这款游戏好玩/有乐趣，认可游玩所获得的体验价值。通过对可重玩性讨论，也许可以帮助我们更好地理解游戏乐趣的来源。</p>
+<ul>
+<li>提供设计工具集</li>
+</ul>
+<p>“在资源有限/有限制的情况下，如何设计更加‘耐玩’的内容？”<br>“能否在不堆砌内容量的前提下实现可重玩性？”<br>希望对可重玩性的实现方式进行讨论，从而为未来的设计提供思路。</p>
+<h2 id="如何实现可重玩性-可重玩性的来源（变化的来源）"><a href="#如何实现可重玩性-可重玩性的来源（变化的来源）" class="headerlink" title="如何实现可重玩性/可重玩性的来源（变化的来源）"></a>如何实现可重玩性/可重玩性的来源（变化的来源）</h2><p>讨论的思路是 “为什么玩家愿意一次又一次打开这个游戏？” - “因为玩家在每次重新游玩时都有新体验” - “为什么会有新体验？” - “因为有变化” - “变化从哪里来？”</p>
+<p>下面是讨论的结果，即如何实现可重玩性/可重玩性的来源（变化的来源）</p>
+<p><img src="https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202403021658999.png"></p>
+<h3 id="玩家自身"><a href="#玩家自身" class="headerlink" title="玩家自身"></a>玩家自身</h3><ul>
+<li><p>自身条件的改变（不同的心情/主观经验/经历/共情/代入感）<br>  即因为自身条件的改变，使得原本玩不下去的游戏能继续玩下去了。<br>  例子之一是刺客信条奥德赛，一个朋友原本对其无感，但在去了一趟希腊之后，回来再看原本的一些设定，代入感极强，从此一发不可收拾。</p>
+</li>
+<li><p>情感/体验需求的满足（帮助别人/社交满足/身份认同/刺激/猎奇/期待感）<br>  以死亡搁浅为例，一个朋友的描述是因为在其中体会到了“帮助他人的快乐”，从而愿意不断玩下去。</p>
+</li>
+</ul>
+<h3 id="其他玩家"><a href="#其他玩家" class="headerlink" title="其他玩家"></a>其他玩家</h3><ul>
+<li><p>增加可消耗内容 - UGC - User Generated Content<br>  以 Roblex 为代表的这类为玩家开放了编辑器功能的游戏，其可重玩性的来源是玩家创造的内容成为了新的可消耗内容。<br>  Mod 是另一类 UGC 的代表，使得原本的游戏“焕然一新”，让人能持续/反复游玩。</p>
+</li>
+<li><p>引入社交关系（考验 Player Skill - Physical/Mental/Social）<br>  社交关系在这里被简单分类为竞争和合作关系。<br>  其实任何偏重 PvP 元素的游戏都可以被纳入该分类下。即其都是在有其他玩家参与语境下，对玩家自身的 Physical（比如反应）、Mental（比如策略）、Social（比如沟通）能力的考验。</p>
+</li>
+<li><p>引入（人的）不可预测性<br>  讨论时提到有一类玩家对“共同创作型游戏”乐此不疲，比如弹幕回复型游戏。私以为玩家们“停不下来”的原因是对（人的）不可预测性的期待。</p>
+</li>
+</ul>
+<h3 id="游戏本身的内容（设计师引入）"><a href="#游戏本身的内容（设计师引入）" class="headerlink" title="游戏本身的内容（设计师引入）"></a>游戏本身的内容（设计师引入）</h3><ul>
+<li><p>增加广度</p>
+<ul>
+<li>增加可消耗内容 - DGC - Developer Generated Content<ul>
+<li>增加装备/Build/职业的种类<br>  以马里奥赛车/无主之地/Risk of Rain 等游戏为例，新的装备/角色/职业就是新的可消耗内容，这些新内容就可以成为“重开”的契机。</li>
+<li>增加地图/事件的数量<br>  以 RimWorld 为例，只要没见过的地图/事件的数量足够多，就意味着游戏还有着能够被继续游玩的潜力。</li>
+<li>增加叙事分支的数量<br>  每一种没见过的叙事分支，对于特定类型的玩家而言都是重开的动力。</li>
+<li>增加可收集物/成就<br>  对于“仓鼠症”玩家而言，只有达成了完全收集，一款游戏才算是“玩完了”，在此之前，游戏不会结束。</li>
+<li>增加（系统间低耦合的）Gameplay<br>  以潜水员戴夫为例，游戏中的各系统玩法其实可以独立运行。对于一部分玩家而言，“还有很多没玩过”本身已经可以成为游戏能够被反复/持续游玩的理由。</li>
+</ul>
+</li>
+<li>Emergent Game 涌现型游戏 - 规则简单但可能性空间巨大<ul>
+<li>本身的可能性空间巨大<br>  以围棋为例，“把对方围起来吃掉”其实并不能算得上非常复杂的规则，但 19X19 的棋盘空间具有足够的“可行动范围”，使得可能性空间巨大且难以被人预测，使得每次重开都有新体验。</li>
+<li>机制之间互相影响从而创建了巨大的可能性空间<br>  以塞尔达传说旷野之息的三角法则（物理 X 化学 X 环境）、塞尔达传说王国之泪的生成法则（材料 X 组合方式）或是元胞自动机为例。这些例子中，本身的规则足够简单，但因为各机制之间存在相互影响，使得可能性空间巨大。</li>
+</ul>
+</li>
+<li>引入（非人的）随机性 - AIGC - AI Generated Content<br>  其实算法引入的随机性应该也属于此类，但是在 LLM 大火的今天，AIGC 本身更多更多指的是和类似 ChatGPT 等大语言模型对话的“无限”可能性。</li>
+</ul>
+</li>
+<li><p>增加深度/复杂度（维度）</p>
+<ul>
+<li>增加规则深度<br>  以宝可梦对战为例，在对战时需要考虑属性、种族、优先度等多种概念，组合之下使得规则深度带来了非常多的变化，从而让每一局都有新体验。</li>
+<li>增加变化深度<br>  以仁王的战斗系统为例，对战时需要考虑资源（精力/妖力）、动作（攻击/闪避/防御/弹反）、武技（攻击/防御/消耗）等多种变化和应对方式，使得玩家选择足够丰富，有足够的理由反复/持续游玩。</li>
+<li>增加系统耦合度（系统之间会互相影响）<br>  以 P 社游戏为例，“蝴蝶效应”会使得单一系统的变化影响被放大，与该系统相关的系统也会产生联动影响，这使得玩家在进行决策时需要考虑的因素和维度变多。每个变化都足够“有意义”，使得每一局的体验都不相同。</li>
+</ul>
+</li>
+<li><p>增加难度（增加对 Player Skill 的考验难度 - 主要指的是对 Physical/Mental Skill 的考验）<br>  合理的难度产生的不仅是挫败感，也会激起玩家的挑战欲，从而让玩家“打过之前根本停不下来”。</p>
+</li>
+</ul>]]></content>
       
       
       <categories>
