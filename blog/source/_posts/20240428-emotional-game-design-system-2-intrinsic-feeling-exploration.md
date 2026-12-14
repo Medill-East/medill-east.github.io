@@ -14,7 +14,7 @@ categories: Thinking
 ---
 # English
 
-*English version added in December 2026 based on the original Chinese post published on 2024-04-28. Note on terminology: in 2024 the framework was originally titled "Emotional Game Design System (EGDS)" and referred to the causal layer as "objective reasons"; it has since been renamed **Experiential Game Design System (EGDS)**, using **possible eliciting factors** and **design levers** (gameplay and challenges, narrative, and aesthetics).*
+*English version added in December 2026 based on the original Chinese post published on 2024-04-28. Note on terminology: in 2024 the framework was originally titled "Emotional Game Design System (EGDS)" and referred to the causal layer as "objective reasons"; it has since been renamed **Experiential Game Design System (EGDS)**, using **eliciting factors** and **design levers** (gameplay and challenges, narrative, and aesthetics).*
 
 ## Background
 
