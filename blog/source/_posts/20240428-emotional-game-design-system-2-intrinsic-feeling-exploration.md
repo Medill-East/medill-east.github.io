@@ -12,6 +12,152 @@ tags:
   - Thinking
 categories: Thinking
 ---
+# English
+
+*English version added in December 2026 based on the original Chinese post published on 2024-04-28. Note on terminology: in 2024 the framework was originally titled "Emotional Game Design System (EGDS)" and referred to the causal layer as "objective reasons"; it has since been renamed **Experiential Game Design System (EGDS)**, using **possible eliciting factors** and **design levers** (gameplay and challenges, narrative, and aesthetics).*
+
+## Background
+
+After re-listening to a GCORES interview with Jenova Chen (*Journey*), an idea took shape: film has relatively mature methodologies for shaping and evoking audience emotion, whereas the game industry still seems to lack such a methodology—could one be constructed?
+
+> [Interview with Jenova Chen I (The Path of Games)](https://www.gcores.com/radios/14599)
+> [Interview with Jenova Chen II – Journey](https://www.gcores.com/radios/14601)
+
+Following the previous post, [Emotional Game Design System – 1 – Creating the System](https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/), this essay takes **exploration** as a concrete subjective feeling and examines how it can be incorporated into EGDS for structured analysis. *(Original note: parts of this analysis were developed in discussion with LLMs such as ChatGPT/Claude/Kimi; despite careful review, imperfections may remain and feedback is welcome.)*
+
+## Overview
+
+- Recap of the Game Design System (EGDS)
+- Incorporating Exploration into EGDS
+  - Structural overview of Exploration in EGDS
+  - Detailed breakdown:
+    - How Exploration contributes to emotional experiences
+    - How Exploration relates to Curiosity and other feelings
+    - What Exploration targets and how design levers achieve it
+- Summary
+
+## Recap of EGDS (2024 Structure)
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271604414.png)
+
+- The overarching experiential goal of a game is to build an **emotional curve** *(later generalized to experience forms)*.
+- The curve is composed of multiple **emotional experiences**.
+- Emotional experiences are built on **subjective feelings**.
+- Subjective feelings are triggered by **gameplay and challenges** and **aesthetics** *(design levers)*, both of which also express **narrative**.
+
+## Incorporating Exploration into EGDS
+
+Initially I wanted to discuss all mechanics that create distinct emotional resonance in games, but that question proved too broad to ground cleanly. **Exploration** is a recurring, tangible feeling in play and therefore a suitable starting point.
+
+### Structural Overview of Exploration in EGDS
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726949.png)
+
+From a top-down EGDS perspective:
+- **Exploration** contributes to emotional experiences such as **Interest**, **Anticipation**, and **Surprise**.
+- **Exploration** connects to other subjective feelings and eliciting factors *(originally labeled "objective reasons")* as follows:
+  - Driven by **Curiosity**
+    - Caused by the **Unknown**
+    - Enhanced by **Meaningful Choice**
+      - Contributes to a **Positive Feedback Loop**
+      - Opposes **Meaningless Choice** (which contributes to a **Negative Feedback Loop**)
+      - Supported by an **Organic and Diegetic (Reasonable) World**, which is supported by **Suspension of Disbelief** and stands against **Ludonarrative Dissonance**
+      - Enhanced by **Replayability** (which also contributes to a **Positive Feedback Loop**)
+- **Exploration itself** divides into two domains—**narrative content** and **gameplay & mechanics**—and is realized through design levers across **gameplay and challenges** and **aesthetics**.
+
+### How Exploration Contributes to Emotional Experiences
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281727658.png)
+
+Exploration acts as an intrinsic feeling driven by emotion and imagination. When well-crafted, a sense of exploration fosters emotional experiences including **interest**, **anticipation**, and **surprise**.
+
+### How Exploration Relates to Curiosity and Other Feelings
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281728717.png)
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281725294.png)
+
+- **Exploration is driven by curiosity, which is caused by the unknown.**
+  Exploration is motivated by curiosity, and curiosity arises from what is unknown.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281726327.png)
+
+- **Curiosity is enhanced by meaningful choice.**
+  Here, meaningful choice means the game system perceptibly responds to player actions (for example, a morality or reputation system responding when a player harms an NPC).
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281724471.png)
+
+- **Meaningful choice contributes to a positive feedback loop** (and opposes **meaningless choice**, which leads to a **negative feedback loop**).
+  When a player's input receives perceptible output from the system, that action is reinforced ("snowballing"). Conversely, when an interaction receives no response—or a discouraging response—players stop repeating it. For example, Jenova Chen shared that during *Journey*'s development, removing collision between players rendered pushing others off cliffs "meaningless," stopping the behavior.
+- **Meaningful choice is enhanced by replayability**, which also strengthens the positive feedback loop.
+  If meaningful choice means a player action produces a system response, replayability expands the variety of possible system responses so players keep experimenting (see [Why Players "Can't Stop Playing" – Replayability](https://medill-east.github.io/2024/03/01/20240301-thinking-on-game-replayability/)). For instance, having many distinct finisher animations in *Saints Row* invites players to keep triggering them.
+- **Meaningful choice is supported by a reasonable (organic and diegetic) world.**
+  A coherent world allows players to reason logically from presented details and make autonomous choices—what *Ghost of Tsushima*'s designers called a **"player safari"** (e.g., if you want an apple and cannot buy one at a store, you look for an apple tree in an orchard).
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723113.png)
+
+- **A reasonable world is supported by suspension of disbelief.**
+  Suspension of disbelief allows coherent simplification and heightening of reality inside game worlds (such as sleeping at an inn to heal, or forging a weapon with a single press).
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281723363.png)
+
+- **Suspension of disbelief stands against ludonarrative dissonance.**
+  Ludonarrative dissonance breaks immersion—for instance, if an ally fighting alongside you suddenly chats over comms about being on a beach vacation (unless narratively justified).
+
+### What Exploration Targets and How Design Levers Achieve It
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281730276.png)
+
+#### Exploration Itself
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281731886.png)
+
+Building on an earlier exercise from [Challenges for Game Designers – Ch. 2, Challenge 3](https://medill-east.github.io/2023/09/24/20230924-cfgd-chap2-challenge3-exploration/) and playthroughs of *Firewatch* and *The Witness*, exploration can be distinguished from two neighboring concepts:
+- **Exploration vs. Movement**: Movement is an action that often enables exploration, whereas exploration is the discovery that follows—and non-spatial exploration exists without movement (e.g., deduction games such as *Clue* or *Her Story*).
+- **Exploration vs. Attempt**: Both seek an unknown outcome, but an attempt usually carries a stronger preset expectation of the target result than open-ended exploration.
+
+Earlier I had grouped exploration targets into four categories (story discovery, possibility/rule discovery, object/content discovery, and spatial/map discovery). Seen through EGDS, all of these map cleanly onto **two core domains of exploration**:
+- **Exploration of narrative content** — uncovering what happened before, what is happening now, what will happen next, and spatial world story.
+- **Exploration of gameplay & mechanics** — discovering how system rules work and what interactions or combinations are possible.
+
+#### How Exploration Is Achieved Through Design Levers
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404281732077.png)
+
+These two forms of exploration are achieved via concrete **design levers** across:
+- **Gameplay and Challenges**: skill systems, resource management, collecting, simple interaction feedback, progression validation, crafting, puzzles, environmental challenges, objective-based missions, map revealing, discovery-based missions, global world-state changes, interactive storytelling.
+- **Aesthetics**: cinematics/CG, environmental storytelling, NPCs.
+
+Individual design levers do not map strictly to only narrative or only mechanics; they sit along a spectrum between **narrative content** and **gameplay & mechanics**:
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202404271801766.png)
+
+For example, using cinematics/tutorials:
+- *Where's My Water?* opening cinematic tutorial conveys both narrative context and gameplay interaction, leaning toward narrative content:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YN_T9LUeTao?si=E0G6EzhgDKhlULrH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+- *God of War* (2018) skill-tree preview clips primarily demonstrate combat mechanics with lighter narrative presentation:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/M_DWzzKBaRU?si=eTL5idytgAde_eX5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+- *Monster Hunter Rise* click-through tutorial popups focus almost purely on mechanics instruction with minimal narrative presentation:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/TmlnWlvkCpY?si=RZTO4yumgjMRrupA&amp;start=2674" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+## Summary
+
+Mapping exploration into EGDS clarified four points:
+- How exploration contributes to emotional experiences such as interest, anticipation, and surprise.
+- How exploration relates to curiosity, unknowns, meaningful choice, feedback loops, and a coherent world.
+- That exploration targets fall into two main domains: narrative content and gameplay & mechanics.
+- How exploration is realized through concrete design levers across gameplay and challenges and aesthetics (and their combination).
+
+With this template in place, other recurring subjective feelings can be analyzed in the same way to iteratively expand the system.
+
+---
+
+# 中文
 
 ### 起因
 

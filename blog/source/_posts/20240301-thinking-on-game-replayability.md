@@ -12,6 +12,82 @@ tags:
   - Thinking
 categories: Thinking
 ---
+# English
+
+*English version added in December 2026 based on the original Chinese post published on 2024-03-01.*
+
+## What Is Replayability?
+
+In a narrow sense, **replayability** refers to a game having the value and appeal to be played **repeatedly**.
+
+In a broader sense, saying that a game has replayability is also one way of answering the question: *"Why are players willing to open this game again and again?"* In other words, it refers to a game's capacity to sustain **continued** play over time.
+
+## Why Discuss Replayability?
+
+- **To better understand "what makes a good game" and "where game enjoyment comes from"**
+
+If players willingly replay or continue playing a game, that suggests to some extent that they find the experience worthwhile and engaging. Examining replayability can help us better understand the sources of enjoyment in games.
+
+- **To build a practical design toolkit**
+
+*"Under limited resources and constraints, how can we design more durable, lasting experiences?"*
+*"Can replayability be achieved without simply piling up more content?"*
+The goal of examining how replayability works is to inform future game design practice.
+
+## How Replayability Is Achieved: Sources of Variation
+
+The reasoning follows a simple chain: *"Why are players willing to open a game again and again?"* — *"Because they get a new experience each time they play."* — *"Why is there a new experience?"* — *"Because something changes."* — *"Where does that variation come from?"*
+
+Below is a breakdown of how replayability is achieved—that is, the sources of variation:
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202403021658999.png)
+
+### The Player Themselves
+
+- **Changes in the player's own state or context (mood, subjective experience, life events, empathy, immersion)**
+  A shift in the player's own state or life context can make a game they previously bounced off suddenly compelling. For example, a friend who initially felt nothing for *Assassin's Creed Odyssey* visited Greece in real life, returned to the game with strong personal resonance, and became completely hooked.
+
+- **Fulfillment of emotional or experiential needs (helping others, social connection, identity, stimulation, novelty-seeking, anticipation)**
+  In *Death Stranding*, for instance, a friend described the simple joy of "helping other players" as what kept them coming back.
+
+### Other Players
+
+- **Expanding consumable content — UGC (User-Generated Content)**
+  Games such as *Roblox* give players creation tools so that player-made content becomes an ongoing stream of new consumable experiences. Mods are another form of UGC that refresh an existing game and encourage repeated or continued play.
+
+- **Introducing social relationships (testing physical, mental, and social player skills)**
+  Social relationships here can be broadly grouped into competition and cooperation. Almost any PvP-oriented game falls into this category: in the presence of other players, the game continually tests the player's physical skill (e.g., reaction), mental skill (e.g., strategy), and social skill (e.g., communication).
+
+- **Introducing human unpredictability**
+  Some players are endlessly drawn to co-creative or crowd-driven games, such as livestream/danmaku-interactive games. In my view, what keeps them unable to stop is anticipation of *human unpredictability*.
+
+### Game Content Itself (Designer-Introduced)
+
+- **Increasing breadth**
+  - **Increasing consumable content — DGC (Developer-Generated Content)**
+    - *More gear, builds, and classes*: In games like *Mario Kart*, *Borderlands*, or *Risk of Rain*, new equipment, characters, or classes act as fresh consumable content that gives players a reason to start another run.
+    - *More maps and events*: In *RimWorld*, as long as there are plenty of unseen maps and events, the game retains potential for further play.
+    - *More narrative branches*: Each unexplored story branch can motivate certain players to replay.
+    - *More collectibles and achievements*: For completionist players, the game is not truly "finished" until everything has been collected.
+    - *More loosely coupled gameplay systems*: In *Dave the Diver*, distinct gameplay subsystems can operate independently; for some players, simply knowing "there is still a lot I haven't tried yet" is reason enough to keep playing.
+  - **Emergent games — simple rules generating a vast possibility space**
+    - *Inherent combinatorial space*: In Go, the basic capturing rule is simple, yet the 19×19 board offers an enormous, hard-to-predict action space so every match feels new.
+    - *Interactions between mechanics*: Examples include the chemistry/physics/environment triangle in *The Legend of Zelda: Breath of the Wild*, the material-combination rules in *Tears of the Kingdom*, or cellular automata. The base rules are simple, yet interactions among mechanics produce a vast space of possibilities.
+  - **Introducing non-human randomness / generative variation — AIGC (AI-Generated Content)**
+    Algorithmic randomness belongs here as well, and with the rise of large language models, generative AI adds another form of open-ended conversational or systemic variation.
+
+- **Increasing depth and complexity (dimensions)**
+  - **Rule depth**: In competitive *Pokémon* battles, players weigh types, base stats, move priority, and more; their combinations create rich variation from match to match.
+  - **Behavioral / tactical depth**: In *Nioh*'s combat system, players manage resources (Ki / Anima), core actions (attack, dodge, block, parry), and weapon skills, giving players rich options and responses that sustain continued play.
+  - **Systemic coupling (systems affecting one another)**: In Paradox grand-strategy games, a "butterfly effect" amplifies changes in one subsystem across connected systems, expanding the factors a player must weigh in every decision. Each choice feels consequential, making every playthrough distinct.
+
+- **Increasing difficulty (demands on physical and mental player skill)**
+  Well-calibrated difficulty does not merely create frustration; it provokes a drive to overcome the challenge, keeping players engaged until they succeed.
+
+---
+
+# 中文
+
 ## 什么是可重玩性
 
 狭义地说，[[可重玩性 Replayability]]，指的是游戏具有被**反复**游玩的价值和乐趣。
