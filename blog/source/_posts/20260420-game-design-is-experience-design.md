@@ -13,6 +13,197 @@ tags:
 categories: Thinking
 ---
 
+# English
+
+*English version added in December 2026 based on the original Chinese write-up published on 2026-04-20 (accompanying the English lecture slides). Terminology note: the original April 2026 slides referred to Step 3 as "deconstruction"; within my ongoing Experiential Game Design System (EGDS), this step has since been renamed **attribution** (identifying possible eliciting factors).*
+
+## Background
+
+On Monday, April 13, 2026, I had the opportunity to give a guest lecture on game design to first-year university students. This post is a written version organized from the lecture recording.
+
+The core content is drawn from an earlier talk, [How to Become a Better Designer – Three Years of Shifting Perspectives](https://medill-east.github.io/2026/02/01/20260201-how-to-become-a-better-designer/), presenting a four-step thinking framework: **Perception – Understanding – Attribution (originally "Deconstruction") – Reconstruction**.
+
+- Recordings (spoken in Chinese, English slides)
+  - [Bilibili: Game Design Is Experience Design](https://www.bilibili.com/video/BV1pLdfBkE97/?vd_source=2a7309dd68e8e66352cd01e962ce7993)
+  - [YouTube: Game Design Is Experience Design](https://youtu.be/fHCsD7Re7iw)
+- [Lecture Slides (PDF, English)](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604200050075.pdf)
+
+## Main Lecture
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419163703009.jpeg)
+
+The topic of this talk is: **Game Design Is Experience Design**.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192327764.png)
+
+Before we begin, a few ground rules as usual.
+
+Please treat this session as an open discussion rather than a one-way lecture. Every viewpoint shared here is simply my personal perspective—not a standard answer, and certainly not the only answer.
+
+If anything raises a question along the way, please jump in. Your question is very likely someone else's question too, and it may spark new ideas for others.
+
+The goal is not to leave with a ready-made set of conclusions, but to gradually build your own way of thinking. All views expressed here are strictly my own and do not represent any company I currently work for or have worked for in the past.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419164403325.jpeg)
+
+You can think of today's topic as a thinking framework. It is neither a fixed recipe nor a universal formula, but a way of observing and understanding game design. Through this lens, we can trace how design decisions take shape during production and how designers work step by step to invite particular player experiences.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419164418955.jpeg)
+
+Let us start with a basic question: **What is a game?**
+
+There is no single canonical answer. You can share any definition that comes to mind, or quote one you have encountered before. What matters is not rushing to a verdict, but using the question to open up your thinking.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419164434029.jpeg)
+
+If we map content emphasis along the horizontal axis and design starting point along the vertical axis, we see how differently experienced designers answer "what is a game?":
+
+- **Sid Meier** defines a game as "a series of interesting choices."
+- **Will Wright** describes a game as a mental model constructed by the designer and handed over to the player.
+- **Raph Koster**, in *A Theory of Fun for Game Design*, proposes that "fun" comes from learning and mastering patterns—making a game a machine that helps players learn patterns.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419164447235.jpeg)
+
+My own working definition is: **Games are predefined media allowing meaningful engagement.**
+
+The point here is not which definition is "most correct." Rather, how you understand the medium of games shapes what kind of designer you become and what kinds of games you end up making. It is a question worth asking yourself repeatedly.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192336700.png)
+
+From that vantage point, **game design is fundamentally experience design**.
+
+As **Jesse Schell** reminds us in *The Art of Game Design*, the heart of design is not mechanics, rules, or systems in isolation, but what the player ultimately goes through, feels, and remembers. In other words, the primary question is not "what elements did I put in?" but "what experience did the player actually have?"
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/20260419164526828.jpeg)
+
+To ground this concretely, let us look at an example: the **Tomb of the Giants** in *Dark Souls*. The clip below runs about five minutes. While watching, set analysis aside for a moment and simply pay attention to what the moment feels like.
+
+<iframe width="720" height="480" src="https://www.youtube.com/embed/C7Er5wgPlp8?si=dRiWL3dbSG6LEEM5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+This clip is actually my own footage recorded years ago during my very first trip into the Tomb of the Giants. I later tried searching online for other walkthroughs, yet none of them recreated the intensity of how that first playthrough felt.
+
+Here is a small practical tip: if you want to work in game design, build a habit of recording as you play. Clips and notes captured in the moment stay much closer to lived experience than retrospective memory, and make far better design references later.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192327626.png)
+
+Returning to the clip, start with three questions:
+
+1. Putting yourself in that situation, what did you feel?
+2. How did those feelings shift over time as an emotional arc?
+3. Why did those feelings arise?
+
+Again, there are no standard answers—what matters is putting your own feelings into words.
+
+Walking through those three questions, most viewers notice a clear emotional arc in just five minutes: cautious steps in the dark; sudden panic and frustration upon encountering enemies; brief relief after narrowly escaping; a spike of excitement and hope on spotting a collectible item; and then an immediate plunge into the abyss—a full emotional roller coaster in five minutes.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192327907.png)
+
+None of this happens by accident.
+
+First is **disorientation**. Darkness strips away vision and reduces your agency in judging and acting. Today, players often rely on prism stones left by others or online guides, yet you can still imagine how harrowing it is to navigate blind on a first offline playthrough.
+
+Second is **atmosphere**. Rather than using loud jump-scare music, the area relies on hollow, cavernous ambient audio to build a quiet, lingering unease—you sense that something is waiting in the dark.
+
+Third is **player vulnerability**. In my own run I played a fragile mage who could lose most of his health in a single hit. That fragility amplified the tension and dread throughout the sequence.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192328379.png)
+
+Why do these feelings happen at all?
+
+Because emotions never appear out of thin air. They resonate with your existing life experience, bodily memory, and imagination. A pitch-black space may awaken memories of walking home in the dark as a child, visiting a haunted house, or losing your bearings in an unfamiliar place. Even when nothing is ahead, your own imagination fills in the threat and generates fear.
+
+A game supplies content and structure, yet it is ultimately the player's own mind that weaves those pieces into a lived experience. Designers craft conditions, settings, and structures; the experience itself is completed within the player.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192328117.png)
+
+The next question is: **how do designers actually do this?**
+
+I usually use the term **design levers** for the adjustable elements designers can work with. Broadly, I group them into three pillars: **narrative**, **gameplay and challenges**, and **aesthetics**.
+
+Push narrative to its extreme and you approach literature; push aesthetics and you approach visual art; combine narrative and aesthetics and you get film; add gameplay and challenges, and you arrive at the distinctive medium of games. These three pillars are not isolated silos—they reinforce one another in service of player experience.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192328674.png)
+
+Designers cannot directly force a player to feel a specific emotion, but they can **set the stage** for that emotion to emerge. Once the stage is set, the player's imagination, memories, and associations take over.
+
+This echoes **Will Wright's** idea of mental models: the designer builds a mental model and hands it to the player, who reconstructs a version of it in their own mind. In a sense, experience design is about helping that reconstruction stay close to what the designer hoped to invite.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192328311.png)
+
+Returning to the Tomb of the Giants, **light** is a decisive design element. With or without light, the experience transforms completely. In a hostile world, losing light strips away a large share of your initiative and forces tentative probing step by step.
+
+Watching guides later, I saw many players bring a lantern, torch, or glowing helm—smarter and more efficient, certainly, yet likely a very different experience. Had I played that way, the moment might never have left such a lasting memory.
+
+**Enemy placement** matters just as much. Enemies here are not necessarily numerous, yet darkness makes each encounter abrupt. You spot two glowing eyes in the distance and assume you can handle it, only to discover in combat that your damage is low and positioning is hard—flipping confidence into panic in seconds.
+
+**Spatial layout** is another powerful emotional tool: narrow ledges, unseen drop-offs, and terrain where one misstep means falling keep the pressure relentless.
+
+Most details that move players are not accidents; they are deliberate arrangements working together as a stage that invites the intended experience.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192328241.png)
+
+The analysis above maps directly onto a four-step path for experience design: **Perception – Understanding – Attribution (originally "Deconstruction") – Reconstruction**.
+
+1. **Perception (Noticing a feeling)**: If you cannot sense an experience yourself, you have no starting point for designing it.
+2. **Understanding (Describing it clearly)**: We need to put vague impressions into precise words. When we say "fun," what kind of fun? When we say "fear," what kind of fear? Only once you describe a feeling clearly can you examine it further.
+3. **Attribution (Identifying possible eliciting factors)**: Different players respond differently to the same situation, so we look for the most stable, central factors behind the feeling. In the Tomb of the Giants, fear does not come from "darkness" alone, but from the interaction of lost visibility, hollow space, unseen threats, character fragility, and lethal terrain.
+4. **Reconstruction (Recombining design levers)**: Take those core factors and recombine the corresponding **design levers** in your own way inside a new game to invite fresh experiences for new players.
+
+Another metaphor I like: level designers are somewhat like musicians arranging notes into a melody, while game designers more broadly help decide where those notes come from and how they are written into the piece—working alongside concept art, audio, music, narrative, and other disciplines to form a complete work.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192329659.png)
+
+In everyday talk, what we call "game design" often refers only to that fourth layer—**reconstruction** (arranging gameplay, narrative, and aesthetics). Yet a great deal of essential work happens before it: perceiving, describing clearly, tracing possible eliciting factors, and only then translating and recombining them in your own voice.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192329312.png)
+
+Of course, game design extends well beyond design craft alone, connecting with psychology, architecture, narratology, systems thinking, and many other fields. We did not unpack those today, but they are all part of the same chain.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192329303.png)
+
+I want to leave you with one guiding question: whenever you design, step back and ask what you hope players will feel, what experiences they will remember, and what moments they might want to share with others. Every design decision should return to that question—and over a longer career, you will keep returning to an even deeper one: *why am I making this?*
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192329144.png)
+
+To summarize the four steps:
+
+- **Cultivate perception**: Sensitivity to experience comes not only from playing games, but from life itself—reading, music, theater, travel, study, love, and everyday relationships. As **Neil Gaiman** notes in his MasterClass, ideas do not drop out of nowhere; they grow from lived impressions saved up like seeds until they germinate. The same holds for game design.
+- **Practice understanding (naming)**: Search for exact words to articulate what you felt. Naming is what builds a shared vocabulary—and, as Gaiman also observes of writing, style comes not merely from correctness, but from your distinctive syntax, rhythm, and word choice.
+- **Trace core factors (attribution / originally "deconstruction")**: Because designers cannot stand beside every player explaining their intent, we need a way to identify what reliably matters across varied personal reactions and shrink the gap between the designer's mental model and the player's mental model.
+- **Reconstruct—do it your way**: Recombine those elements with your own stamp so the work communicates not only an experience, but your own design perspective.
+
+![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604192329457.png)
+
+That wraps up the lecture. Thank you all for joining the discussion. Feel free to reach out with questions or feedback—the QR codes on the slide link to a feedback form and my personal site, where I keep sharing notes and essays.
+
+## Postscript
+
+- **What is a game?**
+
+In an earlier post, [What Games Mean to Me (2024-06-13)](https://medill-east.github.io/2024/06/13/20240613-thinking-on-game/), I wrote:
+
+> A game is a way of expressing ideas that should not be restricted by the medium itself. Playing a game is an act of contemplating and exploring a corner of the creator's thought.
+
+My current answer is shorter: **Games are predefined media allowing meaningful engagement.** The underlying direction has not changed—I still care deeply about the ideas a creator projects into a work and the experiences it opens for players.
+
+- **What is a good game to me?**
+
+Back in 2024, I wrote that a good game expresses its creator's ideas naturally and cohesively across the pillars of [EGDS](https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/), and—as I noted in my [Simulator of the Meaning of Life postmortem](https://medill-east.github.io/2024/02/25/20240225-simulator-of-the-meaning-of-life/)—that my ideal game acts like a jazz band and stage where players can play their own music and encounter aspects of their Jungian shadow.
+
+Today I would take one step further: echoing Will Wright's mental model, a designer needs both the freedom to express what they want to convey and the discipline to narrow the gap between the designer's model and the player's. Allowing meaningful engagement also means creating opportunities for reflection and resonance—ultimately creating opportunities for myself and people like me to notice our shadows and know ourselves better.
+
+- **What am I looking for in games?**
+
+Earlier I had listed satisfying curiosity (autonomous exploration), non-jumpscare visceral excitement (game feel, impact, beauty), and the urge to keep playing or return (explored in [Why Players "Can't Stop Playing" – Replayability](https://medill-east.github.io/2024/03/01/20240301-thinking-on-game-replayability/)). Later I realized those described what attracted me in games I enjoyed, whereas what I was truly searching for was an opportunity to notice my own shadow—which is also why I was so moved by [*The Alters*](https://medill-east.github.io/2025/11/29/2025-1129-after-playing-the-alters/).
+
+- **What games do I want to make?**
+
+My answer is clearer now: I want to make games that create opportunities for reflection and self-understanding.
+
+---
+
+# 中文
+
 ##### 起因
 
 这周一（2026-04-13），我有机会给大一学生讲一堂和游戏设计相关的课。本文是在视频内容基础上整理出的文字版。
