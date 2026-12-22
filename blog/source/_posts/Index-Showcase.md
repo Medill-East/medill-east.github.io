@@ -18,9 +18,10 @@ categories: Blog-Index
 
 ### Demo
 
+- [Revive 制作复盘](https://medill-east.github.io/2026/11/14/20261114-after-finishing-thatgamejam02/)
 - [Piece Work 展示及制作复盘分析](https://medill-east.github.io/2026/08/02/20260802-after-finishing-gmtk-game-jam-2026/)
 - [20 Years 制作复盘](https://medill-east.github.io/2026/01/11/2026-0111-after-finishing-thatgamejam01/)
-- [Eric the Office Breaker & Slices of Shadow 制作复盘](https://medill-east.github.io/2025/08/09/2025-0809-after-finishing-gmtk-game-jam-2025/)
+- [Eric the Office Breaker & Slices of Shadows 制作复盘](https://medill-east.github.io/2025/08/09/2025-0809-after-finishing-gmtk-game-jam-2025/)
 - [人生意义模拟器 Demo 展示及制作复盘分析](https://medill-east.github.io/2024/02/25/20240225-simulator-of-the-meaning-of-life/)
 - [悬灯与玄灯 Demo 展示及制作复盘分析](https://medill-east.github.io/2022/08/29/20220829-earnthenamebackforshadowpuppets-demo-showcase-analysis/)
 - [Yin Yang Messenger Game Demo 展示及分析](https://medill-east.github.io/2022/05/29/20220529-yinyangmeseenger-demo-showcase-analysis/)

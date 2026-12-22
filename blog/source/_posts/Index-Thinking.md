@@ -29,9 +29,9 @@ categories: Blog-Index
 	- [如何和所有的成员一起从无到有推进功能落地](https://medill-east.github.io/2024/07/07/20240707-thinking-on-game-production-workflow/)
 - [如何进行好的游戏测试](https://medill-east.github.io/2025/08/24/20250824-how-to-run-a-good-playtest/)
 - [如何成为更好的设计师](https://medill-east.github.io/2026/02/01/20260201-how-to-become-a-better-designer/)
-- [游戏设计就是体验设计](https://medill-east.github.io/2026/02/01/20260420-game-design-is-experience-design/)
+- [游戏设计就是体验设计](https://medill-east.github.io/2026/04/20/20260420-game-design-is-experience-design/)
 
-### Emotional Game Design System
+### Experiential Game Design System (EGDS)
 
 - [情感化游戏设计系统 - 0 - 从叙事结构出发](https://medill-east.github.io/2024/04/13/20240413-emotional-game-design-system-0-narrative-structure/)
 - [情感化游戏设计系统 - 1 - 构建系统](https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/)
@@ -42,7 +42,7 @@ categories: Blog-Index
 
 - [The Beginner's Guide](https://medill-east.github.io/2025/09/07/2025-0907-after-playing-the-beginner-guide/)
 - [33 Expedition & JRPG](https://medill-east.github.io/2025/05/11/20250511-after-playing-33-expedition/)
-- [[game - 2025 - the alters 多重人生]]
+- 《多重人生》（*The Alters*）
 	- [你能活出怎样的人生](https://medill-east.github.io/2025/11/29/2025-1129-after-playing-the-alters/)
 
 ## PKM
@@ -60,7 +60,7 @@ categories: Blog-Index
 - 《荒谬之外——加缪思想研究》
 	- [西西弗斯下山](https://medill-east.github.io/2025/10/17/20251017-after-reading-the-philosophy-of-albert-camus)
 - 《献给阿尔吉侬的花束》
-	- [樊笼](https://medill-east.github.io/2025/10/17/20260509-after-reading-flowers-for-algernon)
+	- [樊笼](https://medill-east.github.io/2026/05/09/20260509-after-reading-flowers-for-algernon/)
 
 ## 观影感
 
