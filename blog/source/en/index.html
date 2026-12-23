@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haodong Liao · Selected Design Essays, Lectures &amp; Playable Works</title>
+  <meta name="description" content="Curated English essays, university lecture slides, studio design discussions, EGDS framework resources, and interactive works by Haodong Liao." />
+  <style>
+:root {
+  --pwe-bg: #0F1420;
+  --pwe-surface: #161D2E;
+  --pwe-sunk: #0A0E17;
+  --pwe-surface-2: #1D263B;
+  --pwe-ink: #E4E7EE;
+  --pwe-ink-2: #A9B1C3;
+  --pwe-ink-3: #8791A6;
+  --pwe-line: #263049;
+  --pwe-line-subtle: #1E273D;
+  --pwe-star: #F0C96A;
+  --pwe-on-star: #0F1420;
+  --link-teal: #7FB3AE;
+  --font-serif: "Charter", "Georgia", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+}
+html[data-theme="light"] {
+  --pwe-bg: #EEF0F4;
+  --pwe-surface: #F9FAFC;
+  --pwe-sunk: #E3E7EE;
+  --pwe-surface-2: #EBF0F6;
+  --pwe-ink: #141A28;
+  --pwe-ink-2: #3F4860;
+  --pwe-ink-3: #5B6479;
+  --pwe-line: #CDD3DE;
+  --pwe-line-subtle: #DCE1EA;
+  --pwe-star: #80600F;
+  --pwe-on-star: #FFFFFF;
+  --link-teal: #226B66;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--pwe-bg);
+  color: var(--pwe-ink);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--link-teal); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s ease, color 0.15s ease; }
+a:hover { border-bottom-color: var(--link-teal); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 36px 22px 72px; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--pwe-line);
+  margin-bottom: 30px; font-size: 0.88rem; color: var(--pwe-ink-3);
+}
+.topbar-nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.topbar-nav a { color: var(--pwe-ink-2); }
+.topbar-nav a:hover { color: var(--pwe-ink); }
+.theme-btn {
+  background: var(--pwe-surface-2); color: var(--pwe-ink-2);
+  border: 1px solid var(--pwe-line); border-radius: 6px;
+  padding: 5px 11px; font-size: 0.82rem; cursor: pointer; font-family: inherit;
+}
+.theme-btn:hover { color: var(--pwe-ink); border-color: var(--pwe-ink-3); }
+.eyebrow {
+  font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--pwe-star); font-weight: 600; margin-bottom: 8px;
+}
+h1 {
+  font-family: var(--font-serif); font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  font-weight: 600; line-height: 1.22; margin: 0 0 12px; color: var(--pwe-ink);
+}
+h2 {
+  font-family: var(--font-serif); font-size: 1.28rem; font-weight: 600;
+  margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--pwe-line);
+  color: var(--pwe-ink);
+}
+h3 {
+  font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600;
+  margin: 0 0 6px; color: var(--pwe-ink);
+}
+.lead { color: var(--pwe-ink-2); font-size: 1.02rem; margin: 0 0 18px; max-width: 72ch; }
+.vision-quote {
+  background: var(--pwe-surface); border-left: 3px solid var(--pwe-star);
+  padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 18px 0 24px;
+  font-family: var(--font-serif); font-style: italic; color: var(--pwe-ink);
+}
+.pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--pwe-star); color: var(--pwe-on-star);
+  border: 1px solid var(--pwe-star); border-radius: 7px;
+  padding: 9px 16px; font-weight: 600; font-size: 0.9rem; cursor: pointer;
+}
+.btn-primary:hover { opacity: 0.92; border-bottom-color: var(--pwe-star); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--pwe-surface-2); color: var(--pwe-ink);
+  border: 1px solid var(--pwe-line); border-radius: 7px;
+  padding: 8px 14px; font-weight: 500; font-size: 0.88rem; cursor: pointer;
+}
+.btn-secondary:hover { border-color: var(--pwe-ink-3); border-bottom-color: var(--pwe-ink-3); }
+.card-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--pwe-surface); border: 1px solid var(--pwe-line);
+  border-radius: 10px; padding: 18px 20px;
+}
+.card-meta {
+  font-size: 0.8rem; color: var(--pwe-ink-3); margin-bottom: 6px;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.badge {
+  display: inline-block; font-size: 0.74rem; padding: 2px 8px; border-radius: 999px;
+  background: var(--pwe-surface-2); color: var(--pwe-ink-2); border: 1px solid var(--pwe-line);
+}
+.card p { margin: 6px 0 10px; color: var(--pwe-ink-2); font-size: 0.94rem; }
+.card-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.88rem; font-weight: 500; }
+footer {
+  margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--pwe-line);
+  font-size: 0.84rem; color: var(--pwe-ink-3);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <nav class="topbar-nav" aria-label="Primary links">
+        <strong style="color:var(--pwe-ink);">Haodong Liao</strong>
+        <a href="https://lhd-gamedesign.figma.site/?section=overview&amp;lang=en" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en" target="_blank" rel="noopener">EGDS Framework</a>
+        <a href="/simulator-of-the-meaning-of-life/">Simulator Preview</a>
+        <a href="https://playwithexperiences.itch.io/" target="_blank" rel="noopener">itch.io</a>
+        <a href="https://www.linkedin.com/in/haodongliao/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button">Light Mode</button>
+    </header>
+
+    <main>
+      <div class="eyebrow">Selected English &amp; Bilingual Materials</div>
+      <h1>Design Essays, Teaching Slides &amp; Playable Works</h1>
+      <p class="lead">
+        A curated English entry point to my lectures, studio design discussions, experience-design analyses, and independent prototypes.
+        Every link below opens directly in English (or English-first bilingual format), with inline-viewable PDF slides and login-free interactive previews.
+      </p>
+      <div class="vision-quote">
+        “Create opportunities for myself and people like me to know ourselves better through games.”
+      </div>
+      <div class="pill-row">
+        <a class="btn-primary" href="/simulator-of-the-meaning-of-life/">Try Simulator of the Meaning of Life (No Login)</a>
+        <a class="btn-secondary" href="/files/2026-04-Game-Design-Is-Experience-Design-Slides.pdf" target="_blank" rel="noopener">View UESTC Lecture Slides (PDF)</a>
+        <a class="btn-secondary" href="https://lhd-gamedesign.figma.site/?section=overview&amp;lang=en" target="_blank" rel="noopener">Open Game Design Portfolio</a>
+      </div>
+
+      <h2>1. University Guest Lecture &amp; Studio Design Discussions</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-meta"><span>April 2026</span><span class="badge">UESTC Guest Lecture</span><span class="badge">English Slides · Bilingual Notes</span></div>
+          <h3>Game Design Is Experience Design</h3>
+          <p>A 60-minute guest lecture for a first-year undergraduate game design course at UESTC (invited by Dr. Ning Xie), introducing the four-step cycle of Perception, Understanding, Attribution (originally “Deconstruction”), and Reconstruction through everyday perception and <em>Dark Souls</em>.</p>
+          <div class="card-links">
+            <a href="/2026/04/20/20260420-game-design-is-experience-design/">Read Bilingual Notes</a>
+            <a href="/files/2026-04-Game-Design-Is-Experience-Design-Slides.pdf" target="_blank" rel="noopener">Open English Slides (PDF)</a>
+            <a href="https://www.youtube.com/watch?v=fHCsD7Re7iw" target="_blank" rel="noopener">YouTube Recording (Chinese Audio, English Slides)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>February 2026</span><span class="badge">Ubisoft Shanghai Discussion</span><span class="badge">English Slides · Bilingual Notes</span></div>
+          <h3>How to Become a Better Designer — Three Years of Shifting Perspectives</h3>
+          <p>Small-group peer discussion reflecting on moving from mechanics-only prototyping to holistic experience design, capability mapping, and EGDS across three years of AAA production.</p>
+          <div class="card-links">
+            <a href="/2026/02/01/20260201-how-to-become-a-better-designer/">Read Bilingual Notes</a>
+            <a href="/files/2026-02-How-to-Become-a-Better-Designer-Slides.pdf" target="_blank" rel="noopener">Open Slides (PDF)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>August 2025</span><span class="badge">Ubisoft Shanghai Discussion</span><span class="badge">English Slides · Bilingual Notes</span></div>
+          <h3>How to Run a Good Playtest</h3>
+          <p>Structured peer session synthesizing playtest goal-setting, unbiased observation, Kleenex testing, and iterative hypothesis testing drawn from Valve, Will Wright, and studio practice.</p>
+          <div class="card-links">
+            <a href="/2025/08/24/20250824-how-to-run-a-good-playtest/">Read Bilingual Notes</a>
+            <a href="/files/2025-08-How-to-Run-a-Good-Playtest-Slides.pdf" target="_blank" rel="noopener">Open English Slides (PDF)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>July 2024</span><span class="badge">Ubisoft Shanghai Discussion</span><span class="badge">Bilingual Notes</span></div>
+          <h3>How to Implement a Feature From A to Z Together With All Job Families</h3>
+          <p>Problem-driven studio discussion on One-Page Design, roundtable playtests, logical flow charts, and LoQ-by-job-family alignment across design, art, animation, audio, programming, and QC.</p>
+          <div class="card-links">
+            <a href="/2024/07/07/20240707-thinking-on-game-production-workflow/">Read Bilingual Notes</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>March 2024</span><span class="badge">Ubisoft Shanghai Discussion</span><span class="badge">Bilingual Notes</span></div>
+          <h3>Thinking on Game Replayability</h3>
+          <p>Analytical breakdown of why players return to games across three lenses—the self, others, and the game system itself—and how designers build durable experiences under scope constraints.</p>
+          <div class="card-links">
+            <a href="/2024/03/01/20240301-thinking-on-game-replayability/">Read Bilingual Notes</a>
+          </div>
+        </article>
+      </div>
+
+      <h2>2. Experiential Game Design System (EGDS) &amp; Case Analyses</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-meta"><span>2024 – Present · v0.3</span><span class="badge">Interactive English Site</span></div>
+          <h3>Experiential Game Design System (EGDS)</h3>
+          <p>An ongoing experience-led framework linking Experience Forms, Subjective Feelings, Eliciting Factors, and Design Levers (gameplay &amp; challenges, narrative, aesthetics), accompanied by interactive English case studies.</p>
+          <div class="card-links">
+            <a href="https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en" target="_blank" rel="noopener">Explore EGDS Site (EN)</a>
+            <a href="https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en#/case/exploration" target="_blank" rel="noopener">English Case Study: Exploration</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>November 2025</span><span class="badge">Full Playthrough Teardown</span><span class="badge">Bilingual Notes</span></div>
+          <h3>After Playing <em>The Alters</em></h3>
+          <p>A 30-hour experience-curve teardown examining how resource management, branching choices, irreversible consequences, and grounded sci-fi aesthetics embody responsibility, guilt, and the Jungian Shadow.</p>
+          <div class="card-links">
+            <a href="/2025/11/29/2025-1129-after-playing-the-alters/">Read Bilingual Analysis</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>April 2024</span><span class="badge">EGDS Case Study</span><span class="badge">Bilingual Notes</span></div>
+          <h3>EGDS 2: Incorporating “Exploration” as an Intrinsic Subjective Feeling</h3>
+          <p>Detailed analysis tracing how exploration connects to curiosity, spatial uncertainty, affordances, and agency across interactive media.</p>
+          <div class="card-links">
+            <a href="/2024/04/28/20240428-emotional-game-design-system-2-intrinsic-feeling-exploration/">Read Bilingual Essay</a>
+          </div>
+        </article>
+      </div>
+
+      <h2>3. Interactive AI &amp; Independent Playable Works</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-meta"><span>2024 – Present · Solo</span><span class="badge">Interactive Web Preview</span><span class="badge">No Login · Accessible Worldwide</span></div>
+          <h3>Simulator of the Meaning of Life</h3>
+          <p>An 11-question reflective experience treating conversational AI as a mirror rather than an answer engine, connecting personal life choices to philosophical and psychological perspectives.</p>
+          <div class="card-links">
+            <a href="/simulator-of-the-meaning-of-life/">Launch Interactive Preview &amp; Sample Reading</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-meta"><span>2022 – 2026</span><span class="badge">Playable Prototypes on itch.io</span></div>
+          <h3>Selected Independent Games</h3>
+          <p>Small-team and independent prototypes built with Godot, Unity, and AI-assisted workflows: <strong>Revive</strong> (Nov 2026, Godot/Terrain3D; selected mechanics &amp; ending), <strong>Piece Work</strong> (Jul 2026, GMTK rhythm game), <strong>20 Years</strong> (Jan 2026, audio/tactile narrative puzzler), and <strong>Slices of Shadows</strong> (Aug 2025, independently designed &amp; built using shared assets from a prior jam).</p>
+          <div class="card-links">
+            <a href="https://playwithexperiences.itch.io/revive" target="_blank" rel="noopener">Revive (Play)</a>
+            <a href="https://www.youtube.com/watch?v=cVQtJx8JsTk" target="_blank" rel="noopener">Revive Gameplay Video</a>
+            <a href="https://playwithexperiences.itch.io/piece-work" target="_blank" rel="noopener">Piece Work</a>
+            <a href="https://playwithexperiences.itch.io/20-years" target="_blank" rel="noopener">20 Years</a>
+            <a href="https://playwithexperiences.itch.io/slices-of-shadows" target="_blank" rel="noopener">Slices of Shadows</a>
+          </div>
+        </article>
+      </div>
+
+      <h2>4. Open Educational Resources</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-meta"><span>2026 · Open Web Projects</span><span class="badge">Chinese UI · Bilingual Data</span></div>
+          <h3>Learn About Games &amp; Game Program Atlas</h3>
+          <p><strong>Learn About Games</strong> maps 42 game-design capabilities across 28 EGDS v0.3 method nodes and three career lenses, paired with a 195-node Game Innovation Atlas (currently Chinese UI with bilingual taxonomy data). <strong>Game Program Atlas</strong> compiles 281 global game-related graduate degree programmes with linked primary official sources.</p>
+          <div class="card-links">
+            <a href="https://playwithexperiences.github.io/Learn-About-Games/" target="_blank" rel="noopener">Learn About Games (Chinese UI)</a>
+            <a href="https://playwithexperiences.github.io/Game-Program-Atlas/" target="_blank" rel="noopener">Game Program Atlas (Chinese UI)</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <span>Haodong Liao · <a href="mailto:haodong.liao@outlook.com">haodong.liao@outlook.com</a></span>
+      <span><a href="/">Full Chinese &amp; Bilingual Archive</a> · <a href="https://lhd-gamedesign.figma.site/?section=overview&amp;lang=en" target="_blank" rel="noopener">Portfolio</a></span>
+    </footer>
+  </div>
+  
+<script>
+(function(){
+  const btn = document.getElementById('themeToggle');
+  const saved = localStorage.getItem('pwe_en_theme');
+  if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+  function syncLabel(){
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    btn.textContent = isLight ? 'Night Mode' : 'Light Mode';
+  }
+  syncLabel();
+  btn.addEventListener('click', function(){
+    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    if (next === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else document.documentElement.removeAttribute('data-theme');
+    localStorage.setItem('pwe_en_theme', next);
+    syncLabel();
+  });
+})();
+</script>
+
+</body>
+</html>

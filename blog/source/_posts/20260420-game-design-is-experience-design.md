@@ -26,7 +26,7 @@ The core content is drawn from an earlier talk, [How to Become a Better Designer
 - Recordings (spoken in Chinese, English slides)
   - [Bilibili: Game Design Is Experience Design](https://www.bilibili.com/video/BV1pLdfBkE97/?vd_source=2a7309dd68e8e66352cd01e962ce7993)
   - [YouTube: Game Design Is Experience Design](https://youtu.be/fHCsD7Re7iw)
-- [Lecture Slides (PDF, English)](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604200050075.pdf)
+- [Lecture Slides (PDF, English)](https://medill-east.github.io/files/2026-04-Game-Design-Is-Experience-Design-Slides.pdf)
 
 ## Main Lecture
 
@@ -213,7 +213,7 @@ My answer is clearer now: I want to make games that create opportunities for ref
 - 视频
 	- [【Play With Experiences】游戏设计就是体验设计 - Game Design Is Experience Design](https://www.bilibili.com/video/BV1pLdfBkE97/?vd_source=2a7309dd68e8e66352cd01e962ce7993)
 	- [Game Design Is Experience Design](https://youtu.be/fHCsD7Re7iw)
-- [PDF](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202604200050075.pdf)
+- [PDF](https://medill-east.github.io/files/2026-04-Game-Design-Is-Experience-Design-Slides.pdf)
 
 ##### 主体内容
 

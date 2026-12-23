@@ -14,6 +14,8 @@ categories: Thinking
 ---
 # English
 
+*Terminology note (updated 2026): This February 2026 discussion reflects an earlier stage of EGDS, then titled "Emotional Game Design System" and using "Deconstruction / Objective Reasons". In August 2026, the framework was updated to the **[Experiential Game Design System (EGDS)](https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en)**, using **Attribution** and **Eliciting Factors**.*
+
 
 ## WHY
 
@@ -23,7 +25,7 @@ categories: Thinking
 
 ### PDF
 
-- [PDF](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011711345.pdf)
+- [PDF](https://medill-east.github.io/files/2026-02-How-to-Become-a-Better-Designer-Slides.pdf)
 
 ### CONTENT
 
@@ -59,7 +61,7 @@ I dove headfirst into making a large number of prototypes.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011739514.png)
 
-At that time, I came across a book titled _[[book - Challenges For Game Designers]]_. This book provided numerous "exercises" for designers to practice based on specific themes. Consequently, between August 2023 and January 2024, I created many [prototypes](https://medill-east.github.io/2022/04/28/index-showcase/), including both paper prototypes and playable ones.
+At that time, I came across a book titled _Challenges for Game Designers_. This book provided numerous "exercises" for designers to practice based on specific themes. Consequently, between August 2023 and January 2024, I created many [prototypes](https://medill-east.github.io/2022/04/28/index-showcase/), including both paper prototypes and playable ones.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011744776.png)
 
@@ -74,18 +76,18 @@ However, after a while, I started to think: It seems I'm just endlessly designin
 So, during my annual talk with my lead, I raised my doubts. He introduced two concepts to me:
 
 1. **Game design is about experience design.** 
-   Try approaching the same topic from different directions. For example, if you used mechanic design to realize _[[subjective feeling - 害怕 fear]]_ this time, try using Level Art next time, and Audio Design the time after. Using different design tools helps you understand the characteristics and limitations of different tools, viewing the experience from a more holistic perspective.
+   Try approaching the same topic from different directions. For example, if you used mechanic design to realize _fear_ this time, try using Level Art next time, and Audio Design the time after. Using different design tools helps you understand the characteristics and limitations of different tools, viewing the experience from a more holistic perspective.
 2. **From wall (feature), to house (system), to the whole city (game), you need to think from a higher perspective.** 
    Designing a game is like architecture. At first (Junior), you are just laying bricks (responsible for a small feature). Later (Mid-level), you need to consider a whole house (responsible for a system). Further on (Senior), you need to consider the entire city (the whole game). You have to consider more things, and your perspective needs to be broader.
 
-Additionally, at that time, I happened to listen to an interview with [[陈星汉 Jenova Chen]] from years ago on G-Cores. Coming from an Interactive Media Arts background, he raised a question: If the film industry already has relatively mature methods to influence audience emotions, but the game industry seems to lack such methods, can we do something about it?
+Additionally, at that time, I happened to listen to an interview with Jenova Chen from years ago on G-Cores. Coming from an Interactive Media Arts background, he raised a question: If the film industry already has relatively mature methods to influence audience emotions, but the game industry seems to lack such methods, can we do something about it?
 
 > [Interview with Jenova Chen I (The Path of Games)](https://www.gcores.com/radios/14599) 
 > [Interview with Jenova Chen II - "Journey"](https://www.gcores.com/radios/14601)
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011756000.png)
 
-With this question in mind, [[陈星汉 Jenova Chen]] proposed a method called the **Emotional Curve**: If a player's entire playthrough journey is viewed as a line of emotional fluctuation, every moment of joy or sadness is a peak or valley within it. Thus, the entire journey can be abstracted as a curve representing emotional ups and downs. If we can attempt to influence every point within it, we can influence the psychological feeling of the entire playthrough in the way the designer intends. To this end, the methods they adopted include:
+With this question in mind, Jenova Chen proposed a method called the **Emotional Curve**: If a player's entire playthrough journey is viewed as a line of emotional fluctuation, every moment of joy or sadness is a peak or valley within it. Thus, the entire journey can be abstracted as a curve representing emotional ups and downs. If we can attempt to influence every point within it, we can influence the psychological feeling of the entire playthrough in the way the designer intends. To this end, the methods they adopted include:
 - **Universal Language** (Visual/auditory elements that transcend race, age, and gender)
 - **Universal Actions** (Using actions everyone understands, restricted to appropriate contexts)
 - **Space and Environment** (Using environmental storytelling to convey information implicitly)
@@ -98,9 +100,9 @@ In today's discussion, I will use another set of examples to illustrate this.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011812463.png)
 
-Inspired by them, I began to conceive the [[情感化游戏设计系统 emotional game design system - EGDS]].
+Inspired by them, I began to conceive the EGDS (formerly Emotional Game Design System).
 
-The philosophy behind [EGDS](https://play-with-experiences-digital-garden.vercel.app/) is as follows:
+The philosophy behind [EGDS](https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en) is as follows:
 
 - WHY
     - I believe the world is explainable. Genius, though remarkable, leaves traces. I believe that by deeply understanding underlying laws and logic, we can not only understand ourselves better but also engineer expected experiences in a controllable manner.
@@ -130,16 +132,16 @@ Each of these points represents a different capability.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011818537.png)
 
-- [[感受 perception]] corresponds to [[情绪体验 Emotional Experiences]]
-- [[理解 rationalize]] corresponds to defining what the [[主观感受 subjective feelings]] are
-- [[解构 deconstruction]] corresponds to finding what the [[客观原因 objective reasons]] are
-- [[重构 reconstruction]] corresponds to identifying what the [[设计杠杆 design levers]] are
+- perception corresponds to Emotional Experiences
+- rationalize corresponds to defining what the subjective feelings are
+- deconstruction corresponds to finding what the objective reasons are
+- reconstruction corresponds to identifying what the design levers are
 
 Emotions are perceived as feelings; subjective feelings are caused by objective reasons; objective reasons are triggered by design levers.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602011820262.png)
 
-Next, I will use the classic [Giraffe Scene](https://www.youtube.com/watch?v=gYoDyvV_1PY) from [[game - the last of us 1 最后生还者 1]] as an example to explain this construction method:
+Next, I will use the classic [Giraffe Scene](https://www.youtube.com/watch?v=gYoDyvV_1PY) from The Last of Us as an example to explain this construction method:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/gYoDyvV_1PY?si=y0ekKqf6UdZZVsD4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -177,19 +179,19 @@ In my understanding, Emotional Experience, Subjective Feelings, and Objective Re
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012042457.png)
 
-In EGDS, [[设计杠杆 design levers]] are divided into three main modules: [[玩法和挑战 gameplay & challenges]], [[叙事 narrative]], and [[美学 aesthetics]]. These three reinforce each other. 
+In EGDS, design levers are divided into three main modules: gameplay & challenges, narrative, and aesthetics. These three reinforce each other. 
 
-If [[叙事 narrative]] is pushed to the extreme, it exists in pure text form, becoming novels or literature; combining [[叙事 narrative]] and [[美学 aesthetics]] is essentially film; while the medium of games adds the dimension of [[玩法和挑战 gameplay & challenges]] on top of this. The combination of all three is, in my view, the ideal game form. 
+If narrative is pushed to the extreme, it exists in pure text form, becoming novels or literature; combining narrative and aesthetics is essentially film; while the medium of games adds the dimension of gameplay & challenges on top of this. The combination of all three is, in my view, the ideal game form. 
 
 Designing these three corresponds to different capabilities. What might they be?
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012049229.png)
 
-[[叙事 narrative]] mainly requires two capabilities: [[叙事建构 narrative architecture]] (What is the story) and [[叙事呈现 narrative exposition]] (How to tell the story). [[美学 aesthetics]] requires similar skills: [[美学指导 artistic direction]] (What to present) and [[美学表达 artistic presentation]] (How to present it). [[玩法和挑战 gameplay & challenges]] involve a more dynamic process:
+narrative mainly requires two capabilities: narrative architecture (What is the story) and narrative exposition (How to tell the story). aesthetics requires similar skills: artistic direction (What to present) and artistic presentation (How to present it). gameplay & challenges involve a more dynamic process:
 
-- [[构建核心循环 core loop construction]] ability: What the player actually plays. When I was revolving around mechanics in my first year, this was the primary capability I trained.
-- [[打磨手感 game feel tuning]] ability: The so-called "Moment to moment" experience. This is the main part of the objective reasons causing subjective feelings.
-- [[节奏把控 pacing control]] ability: This relates more to pacing in level design, such as the classic "Introduction, Development, Twist, Conclusion" (Ki-Sho-Ten-Ketsu) theory adopted by Nintendo.
+- core loop construction ability: What the player actually plays. When I was revolving around mechanics in my first year, this was the primary capability I trained.
+- game feel tuning ability: The so-called "Moment to moment" experience. This is the main part of the objective reasons causing subjective feelings.
+- pacing control ability: This relates more to pacing in level design, such as the classic "Introduction, Development, Twist, Conclusion" (Ki-Sho-Ten-Ketsu) theory adopted by Nintendo.
 
 Each of these parts could be expanded into a separate article, but since the purpose of this discussion is "mapping," I will stop here.
 
@@ -197,35 +199,35 @@ Each of these parts could be expanded into a separate article, but since the pur
 
 This introduces the complete framework of the current version of EGDS:
 
-- The ultimate goal of [[情感化游戏设计系统 emotional game design system - EGDS]] is to construct the [[情绪曲线 emotional curve]].
-    - The [[情绪曲线 emotional curve]] is composed of individual [[情绪体验 Emotional Experiences]].
-        - [[情绪体验 Emotional Experiences]] are perceived as [[主观感受 subjective feelings]].
-            - [[主观感受 subjective feelings]] can be explained by [[客观原因 objective reasons]].
-                - [[客观原因 objective reasons]] can be triggered by [[设计杠杆 design levers]] (these elements can also reinforce each other).
-                    - [[设计杠杆 design levers]]
-                        - [[玩法和挑战 gameplay & challenges]]
-                        - [[叙事 narrative]]
-                        - [[美学 aesthetics]]
+- The ultimate goal of EGDS (formerly Emotional Game Design System) is to construct the emotional curve.
+    - The emotional curve is composed of individual Emotional Experiences.
+        - Emotional Experiences are perceived as subjective feelings.
+            - subjective feelings can be explained by objective reasons.
+                - objective reasons can be triggered by design levers (these elements can also reinforce each other).
+                    - design levers
+                        - gameplay & challenges
+                        - narrative
+                        - aesthetics
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012100521.png)
 
 Thus, the loop of experience design is complete:
 - Game Design is Experience Design.
 - The process of Experience Design includes:
-    - [[感受 perception]]
+    - perception
         - First, knowing the experience exists.
-    - [[理解 rationalize]]
+    - rationalize
         - Then, being able to identify exactly what experience it is.
-    - [[解构 deconstruction]]
+    - deconstruction
         - After that, understanding the core of the experience and its objective reasons.
-    - [[重构 reconstruction]]
+    - reconstruction
         - Finally, utilizing all design levers to reconstruct it based on the core experience.
         - Reconstruction is a process of finding the _relative optimal solution_ in a _possibility space_.
-            - Sims designer [[Will Wright]] describes design as a process of continuous pruning.
+            - Sims designer Will Wright describes design as a process of continuous pruning.
         - Reconstruction requires utilizing multiple different design levers:
-            - [[叙事 narrative]]
-            - [[美学 aesthetics]]
-            - [[玩法和挑战 gameplay & challenges]]]]
+            - narrative
+            - aesthetics
+            - gameplay & challenges
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012108153.png)
 
@@ -234,27 +236,27 @@ Everything mentioned above could be considered theoretical ("paper design"). Nex
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012109225.png)
 
 From planning to landing, broadly speaking, covers two major aspects:
-- [[生产 production]]
-    - Primarily requires [[解决问题 problem-solving]] ability.
+- production
+    - Primarily requires problem-solving ability.
         - Because game production is a complex engineering feat covering multi-disciplinary knowledge, often there are no ready-made solutions, requiring flexibility and actively seeking potential solutions.
-    - Secondly, basic [[工具使用 tool-usage]] ability.
+    - Secondly, basic tool-usage ability.
         - Such as game engine-related skills, or project management tools related to efficiency.
-- [[迭代 iteration]]
-    - [[Playtest]] is an important tool for iteration.
+- iteration
+    - Playtest is an important tool for iteration.
         - A key point is to trust the tester's feedback, but be selective about the suggestions they offer.
         - For specific content, refer to the previous discussion: [How to run a good Playtest](https://medill-east.github.io/2025/08/24/20250824-how-to-run-a-good-playtest/).
-    - [[数据分析 data analysis]]
+    - data analysis
         - After testing, results need to be analyzed and summarized as a basis for iteration.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012120133.png)
 
 Often, making games involves more than one person, bringing in teamwork-related capabilities:
-- First is [[领导力 leadership]].
+- First is leadership.
     - The ability to guide the team to do the _right thing_. This applies even to a one-person team.
     - Regardless of team size, a distinct **Vision Holder** is needed. Only with a clear vision and continuous movement towards it can the final goal be reached.
-    - The core of [[领导力 leadership]] is ensuring team alignment.
-        - The role corresponding to this ability is usually the [[创意导演 creative director]]. The CD needs to possess a clear vision and convey it accurately to team members.
-- Second is [[管理 management]].
+    - The core of leadership is ensuring team alignment.
+        - The role corresponding to this ability is usually the creative director. The CD needs to possess a clear vision and convey it accurately to team members.
+- Second is management.
     - This corresponds to the ability to ensure the team _does things right_—ensuring delivery.
 - Finally, **Teamplay** (Collaboration).
     - For designers, this usually involves:
@@ -264,7 +266,7 @@ Often, making games involves more than one person, bringing in teamwork-related 
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012130275.png)
 
-If we also consider profitability, we need the so-called [[产品思维 product mindset]].
+If we also consider profitability, we need the so-called product mindset.
 - Consider **Target Players**.
     - I don't like the term "target user," as it sounds like a group unrelated to oneself.
     - I tend to understand our target players from the perspective of experience: the group of players who can perceive the experience we want to convey and resonate with it.
@@ -275,7 +277,7 @@ If we also consider profitability, we need the so-called [[产品思维 product 
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012136144.png)
 
-Finally, a more open capability: [[创新 innovation]]. Here I want to contrast it with the [[重构 reconstruction]] capability. 
+Finally, a more open capability: innovation. Here I want to contrast it with the reconstruction capability. 
 If reconstruction is the ability to find the relative optimal solution within a possibility space, then I believe innovation is the ability to open up _new_ possibility spaces - for example, introducing new media, or presenting an experience in a way that has never been done before.
 
 ![|1200x675](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202602012138249.png)

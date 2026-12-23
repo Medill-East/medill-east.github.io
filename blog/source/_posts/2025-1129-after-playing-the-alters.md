@@ -16,15 +16,17 @@ categories: Thinking
 # Before You Read
 
 The Chinese version follows below.  
-Texts with a background (e.g., [[game - 2025 - the alters 多重人生]]) are special tags from my personal note-taking system.
+This essay is available in English below, followed by the Chinese version.
 
 中文版本见后文。  
-带背景的文字（如 [[game - 2025 - the alters 多重人生]]）是我笔记系统中的专用标签。
+带背景的文字（如 The Alters）是我笔记系统中的专用标签。
 
 
 ![|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511152304791.jpg)
 
 # ENGLISH
+
+*Terminology note (updated 2026): This November 2025 playthrough analysis uses earlier EGDS terminology ("Emotional Game Design System" and "objective reasons"). In August 2026, the framework was renamed **[Experiential Game Design System (EGDS)](https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en)** with **Eliciting Factors** and **Attribution**.*
 
 ## TL; DR
 
@@ -40,7 +42,7 @@ Texts with a background (e.g., [[game - 2025 - the alters 多重人生]]) are sp
 
 ## Why
 
-[[game - 2025 - the alters 多重人生]] was a game I picked up by chance on a friend’s recommendation. At first glance I thought it looked somewhat similar to [[game - 2019 - death stranding 死亡搁浅]], but after reading the description I realized all the characters on the cover are actually “you”. After finishing it, it became one of my “life games”, so I had to write this.
+The Alters was a game I picked up by chance on a friend’s recommendation. At first glance I thought it looked somewhat similar to Death Stranding, but after reading the description I realized all the characters on the cover are actually “you”. After finishing it, it became one of my “life games”, so I had to write this.
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511152315424.png)
 
@@ -48,11 +50,11 @@ Texts with a background (e.g., [[game - 2025 - the alters 多重人生]]) are sp
 
 ## What - Analyze
 
-Throughout this article I’ll be using [[情感化游戏设计系统 emotional game design system - EGDS]] as the core analytical framework. Everyone experiences games differently; my analysis is primarily based on my own playthrough and the events I personally encountered.
+Throughout this article I’ll be using EGDS (formerly Emotional Game Design System) as the core analytical framework. Everyone experiences games differently; my analysis is primarily based on my own playthrough and the events I personally encountered.
 
 ![EGDS | 900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511291243553.png)
 
-> EGDS (Emotional Game Design System) is an emotional game design framework I am trying to build, inspired by [[陈星汉 Jenova Chen]].
+> EGDS (Emotional Game Design System) is an emotional game design framework I am trying to build, inspired by Jenova Chen.
 > 
 > The core belief behind EGDS is: **every feeling a player experienced has its root.** Those root can be traced, analyzed, and broken down; once clarified and named, they can become tools for designers to craft emotional experiences.
 > 
@@ -71,52 +73,52 @@ My total playtime at completion was around thirty hours. Just from this emotiona
 #### Subjective Feelings & Objective Reasons
 
 If I had to pick some keywords for my subjective feelings:
-- [[subjective feeling - 探索 exploration]]
-- [[subjective feeling - 有意义的选择 meaningful choice]]
-- [[subjective feeling - 代入感 共情 empathy 成为或理解TA - 同情 compassion]]
-- [[subjective feeling - 纠结 in a dilemma]]
+- exploration
+- meaningful choice
+- empathy & compassion
+- in a dilemma
 
-And the most crucial objective reason would be: [[objective reason - 取舍 trade-offs]]
+And the most crucial objective reason would be: trade-offs
 
 #### Design Levers
 
-##### [[玩法和挑战 gameplay & challenges]]
+##### gameplay & challenges
 
 On the gameplay & challenges side, there are two main cores:
 
-- [[gameplay & challenge - 资源管理 resource management]]
-- [[gameplay & challenge - 基于选择的叙事 choice-based narrative]]
+- resource management
+- choice-based narrative
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511272332006.png)
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511272333387.png)
 
-##### [[叙事 narrative]]
+##### narrative
 
 In terms of narrative structure, it’s roughly:
-- [[narrative structure - 三幕结构 Three-Act Structure - Syd Field - 1979]]
-- [[narrative structure - 群像叙事 ensemble storytelling]]
+- Three-Act Structure (Syd Field, 1979)
+- ensemble storytelling
 
 In terms of narrative themes:
-- [[narrative theme - 身份认同 identity]]
-- [[narrative theme - 多重自我 multiplicity of self]]
-- [[narrative theme - 生存困境 survival under scarcity]]
-- [[narrative theme - 道德困境 moral dilemma]]
-- [[narrative theme - 责任与亏欠 responsibility & guilt]]
-- [[narrative theme - 控制与失控 control vs powerlessness]]
+- identity
+- multiplicity of self
+- survival under scarcity
+- moral dilemma
+- responsibility & guilt
+- control vs powerlessness
 
 Narrative tone:
-- [[narrative tone - 冷静 calm]]
-- [[narrative tone - 理性 rational]]
-- [[narrative tone - 沉郁 somber]]
+- calm
+- rational
+- somber
 
-Narrative perspective: [[narrative voice - 第一人称 first-person]]
+Narrative perspective: first-person
 
-##### [[美学 aesthetics]]
+##### aesthetics
 
-- [[visual style - 写实科幻 grounded sci-fi]]
-- [[atmosphere - 异星 alien-world]]
-- [[atmosphere - 敌意环境 hostile environment]]
+- grounded sci-fi
+- alien-world
+- hostile environment
 
 ---
 
@@ -133,7 +135,7 @@ From an EGDS perspective, what moved me most is how the game uses concrete desig
 
 ![Emotional Curve - PROLOGUE | 900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511162230340.png)
 
-In the PROLOGUE, everything is fresh. [[叙事 narrative]] and [[美学 aesthetics]] kept pushing me forward to explore, while on the [[玩法和挑战 gameplay & challenges]] side, the main system introduced is [[gameplay & challenge - 资源管理 resource management]]. Everything went smoothly at first, emotions steadily climbed — but the part that impressed me most ended up being the closing section.
+In the PROLOGUE, everything is fresh. narrative and aesthetics kept pushing me forward to explore, while on the gameplay & challenges side, the main system introduced is resource management. Everything went smoothly at first, emotions steadily climbed — but the part that impressed me most ended up being the closing section.
 
 Because I overbuilt, I found myself short on metal right at the final step (18/40). Even after running and searching all over the map, I still didn’t have enough (27/40).
 
@@ -163,62 +165,62 @@ Once I created the Alter, I had what I needed to leave, so the PROLOGUE ended th
 
 #### Subjective Feelings & Objective Reasons
 
-Although all these “twists” were entirely caused by my own decision-making mistakes, they nonetheless reinforced the [[gameplay & challenge - 资源管理 resource management]] -driven [[subjective feeling - 紧张 tension & nervous]] and [[subjective feeling - 有意义的选择 meaningful choice]] that the design aimed for.
+Although all these “twists” were entirely caused by my own decision-making mistakes, they nonetheless reinforced the resource management -driven tension & nervous and meaningful choice that the design aimed for.
 
-The main objective driver behind [[subjective feeling - 有意义的选择 meaningful choice]] is [[objective reason - 资源有限 limited resources]], which demands that the player plan various resources carefully.
+The main objective driver behind meaningful choice is limited resources, which demands that the player plan various resources carefully.
 
 #### Design Levers
 
-In the PROLOGUE, [[叙事 narrative]] is still in setup mode, while [[美学 aesthetics]] establishes the desolate alien world and a sufficiently believable layer of sci-fi tech. [[玩法和挑战 gameplay & challenges]] already unfolds its core: [[gameplay & challenge - 资源管理 resource management]].
+In the PROLOGUE, narrative is still in setup mode, while aesthetics establishes the desolate alien world and a sufficiently believable layer of sci-fi tech. gameplay & challenges already unfolds its core: resource management.
 
 ![Gameplay & Challenges |900x563](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161752865.png)
 
-Because it’s 3D spatial exploration, it’s built on [[game mechanic - 移动 locomotion]]:
+Because it’s 3D spatial exploration, it’s built on locomotion:
 
 ![Locomotion |900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161641732.png)
 
-The map contains areas that are not directly traversable, i.e. [[game mechanic - 环境机制 environment]], which constrain [[game mechanic - 移动 locomotion]] to some extent:
+The map contains areas that are not directly traversable, i.e. environment, which constrain locomotion to some extent:
 
 ![environment limitation|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161722882.png)
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511221209027.png)
 
-And all of this ultimately serves [[game mechanic - 游戏经济 game economics]].
+And all of this ultimately serves game economics.
 
-- Step one is [[game mechanic - 开图 map revealing]], which itself has two parts:
-    - [[map revealing - 战争迷雾 fog of war]], i.e. the common approach where unexplored areas on the map remain hidden:  
+- Step one is map revealing, which itself has two parts:
+    - fog of war, i.e. the common approach where unexplored areas on the map remain hidden:  
         ![Unrevealed part marked with double arrow |900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161643663.png)
-    - [[map revealing - 扫描 scan]], i.e. if you find a deep deposit, you have to use a “triangulation” mechanic to find the exact location:  
+    - scan, i.e. if you find a deep deposit, you have to use a “triangulation” mechanic to find the exact location:  
         ![scan |841x477](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161657664.png)  
         ![Scan |870x489](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161647131.png)
 - Once you locate the deposit, there are different ways to gather it:
-    - For SHALLOW RESOURCES, you can harvest them directly via [[game mechanic - 简单交互 simple interaction feedback]], but the quantity is limited:  
+    - For SHALLOW RESOURCES, you can harvest them directly via simple interaction feedback, but the quantity is limited:  
         ![Simple Interaction|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161645775.png)
-    - For DEEP DEPOSIT, you first triangulate the location, then use [[game mechanic - 制作机制 crafting]] to build a MINING OUTPOST to gather resources:  
+    - For DEEP DEPOSIT, you first triangulate the location, then use crafting to build a MINING OUTPOST to gather resources:  
         ![|841x473](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161655644.png)  
         ![MINING OUTPOST|845x475](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161649406.png)  
         All mining outposts also need to be powered by the base, which requires building PYLON:  
         ![Crafting PYLON|845x475](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161652107.png)  
         ![|841x478](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161651776.png)  
-        Resource gathering is further constrained by things like [[soft currency - tiredness & exhaustion]]:  
+        Resource gathering is further constrained by things like soft currency - tiredness & exhaustion:  
         ![Tiredness & Exhaustion |841x635](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161740323.png)
-- All harvested resources are automatically stored in the base’s resource pool, which is bounded by [[soft currency - capacity]]: some resources have individual caps (100/300), and there’s also a total cap for everything (404/480):  
+- All harvested resources are automatically stored in the base’s resource pool, which is bounded by soft currency - capacity: some resources have individual caps (100/300), and there’s also a total cap for everything (404/480):  
     ![Storage |692x54](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161701281.png)
-- Then you can spend resources at the base on [[game mechanic - 建造 build]]:  
+- Then you can spend resources at the base on build:  
     ![Build |900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161747635.png)  
     ![Build |900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161747988.png)
 
 ---
 
-The other major pillar of [[玩法和挑战 gameplay & challenges]] is [[gameplay & challenge - 基于选择的叙事 choice-based narrative]], built on mechanics like [[game mechanic - 异步通讯 asynchronous communication]] and [[game mechanic - 分支对话 choice-based dialogue]]:
+The other major pillar of gameplay & challenges is choice-based narrative, built on mechanics like asynchronous communication and choice-based dialogue:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511162121638.png)
 
-[[game mechanic - 异步通讯 asynchronous communication]] mainly refers to the in-game phone system:
+asynchronous communication mainly refers to the in-game phone system:
 
 ![|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511161746626.png)
 
-And [[game mechanic - 分支对话 choice-based dialogue]] is self-explanatory:
+And choice-based dialogue is self-explanatory:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511162124044.png)
 
@@ -265,7 +267,7 @@ I didn’t label it this way in the moment, but thinking back, this is basically
 
 ![Emotional Curve - ACT 1 |900|900x455](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511172211582.png)
 
-With the arrival of multiple Alters, the influence of [[gameplay & challenge - 基于选择的叙事 choice-based narrative]] and [[叙事 narrative]] grows significantly.
+With the arrival of multiple Alters, the influence of choice-based narrative and narrative grows significantly.
 
 ---
 
@@ -279,7 +281,7 @@ Ironically, the game frequently puts you in situations like this: one moment an 
 
 ---
 
-In ACT 1 you also have a conversation with Maxwell about [[加缪 Albert Camus]] and [[英雄主义 heroism]]:
+In ACT 1 you also have a conversation with Maxwell about Albert Camus and heroism:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511162335905.png)
 
@@ -287,7 +289,7 @@ In ACT 1 you also have a conversation with Maxwell about [[加缪 Albert Camus]]
 
 ![|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511162336072.png)
 
-Coincidentally, I had just finished reading [[book - 荒谬之外 - 傅佩荣]], a work by [[傅佩荣]] on [[加缪 Albert Camus]] ’s philosophy, and had written my own thinking on [“Sisyphus' descent 西西弗斯下山”](https://medill-east.github.io/2025/10/17/20251017-after-reading-the-philosophy-of-albert-camus/). So seeing Camus show up here was a delightful surprise.
+Coincidentally, I had just finished reading Beyond the Absurd (Fu Pei-jung), a work by Fu Pei-jung on Albert Camus ’s philosophy, and had written my own thinking on [“Sisyphus' descent 西西弗斯下山”](https://medill-east.github.io/2025/10/17/20251017-after-reading-the-philosophy-of-albert-camus/). So seeing Camus show up here was a delightful surprise.
 
 ---
 
@@ -303,25 +305,25 @@ What really put me in a dilemma was the conversation with Lena. Since I had alre
 
 ---
 
-The drinking mini-game was pretty fun. As you drink more and more, the screen simulates drunkenness using [[camera - 运动模糊 motion blur]] and [[camera - 摇镜 tilt]].
+The drinking mini-game was pretty fun. As you drink more and more, the screen simulates drunkenness using motion blur and tilt.
 
 ![Beer Pong|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511172157682.png)
 
 ---
 
-Another memorable element is a common tool in [[gameplay & challenge - 基于选择的叙事 choice-based narrative]]: [[game mechanic - 基于条件的对话选项 gated dialogue]].
+Another memorable element is a common tool in choice-based narrative: gated dialogue.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511172159101.png)
 
 ---
 
-I was also pleasantly surprised that [[collectible - movie]] turns out to be actual short films that play for several minutes. Each clip is different, so I always looked forward to finding the next one.
+I was also pleasantly surprised that collectible - movie turns out to be actual short films that play for several minutes. Each clip is different, so I always looked forward to finding the next one.
 
 ![Movie Night|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511172209608.png)
 
 ---
 
-At the end of ACT 1, I managed to trip myself up again. I didn’t realize there was a mechanic called [[game mechanic - 资源软锁 resource soft reservation]], or rather I hadn’t fully understood it, so I spent several in-game days repeatedly gathering resources, rearranging my base modules, swapping resources and weight, even destroying some previously collected resources to free up capacity for organics — all just to barely make it out. When I finally figured out [[game mechanic - 资源软锁 resource soft reservation]], I could only slap my forehead.
+At the end of ACT 1, I managed to trip myself up again. I didn’t realize there was a mechanic called resource soft reservation, or rather I hadn’t fully understood it, so I spent several in-game days repeatedly gathering resources, rearranging my base modules, swapping resources and weight, even destroying some previously collected resources to free up capacity for organics — all just to barely make it out. When I finally figured out resource soft reservation, I could only slap my forehead.
 
 ![|500](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511172205700.png)
 
@@ -331,33 +333,33 @@ At the end of ACT 1, I managed to trip myself up again. I didn’t realize there
 
 #### Subjective Feelings & Objective Reasons
 
-With more Alters joining in ACT 1, [[叙事 narrative]] takes on a larger role, while the relative weight of [[玩法和挑战 gameplay & challenges]] and [[美学 aesthetics]] decreases somewhat.
+With more Alters joining in ACT 1, narrative takes on a larger role, while the relative weight of gameplay & challenges and aesthetics decreases somewhat.
 
-Notable [[主观感受 subjective feelings]] include:
-- [[subjective feeling - 有意义的选择 meaningful choice]]
-- [[subjective feeling - 代入感 共情 empathy 成为或理解TA - 同情 compassion]]
-- [[subjective feeling - 纠结 in a dilemma]]
+Notable subjective feelings include:
+- meaningful choice
+- empathy & compassion
+- in a dilemma
 
-The corresponding [[客观原因 objective reasons]] are mainly:
-- [[objective reason - 取舍 trade-offs]]
-- [[objective reason - 不可逆后果 irreversible outcomes]]
-- [[objective reason - 资源有限 limited resources]]
+The corresponding objective reasons are mainly:
+- trade-offs
+- irreversible outcomes
+- limited resources
 
-Strong [[gameplay & challenge - 基于选择的叙事 choice-based narrative]] and [[gameplay & challenge - 资源管理 resource management]] naturally imply [[objective reason - 取舍 trade-offs]] and [[objective reason - 不可逆后果 irreversible outcomes]]. Meanwhile, [[objective reason - 资源有限 limited resources]] makes each decision more critical — time only moves forward, so doing one thing means you don’t have time for another.
+Strong choice-based narrative and resource management naturally imply trade-offs and irreversible outcomes. Meanwhile, limited resources makes each decision more critical — time only moves forward, so doing one thing means you don’t have time for another.
 
-As mentioned, the narrative dilemmas are mostly centered around conversations with Lena. Once you’ve developed [[subjective feeling - 代入感 共情 empathy 成为或理解TA - 同情 compassion]] toward the player character and the Alters, you can’t help but weigh the pros and cons.
+As mentioned, the narrative dilemmas are mostly centered around conversations with Lena. Once you’ve developed empathy & compassion toward the player character and the Alters, you can’t help but weigh the pros and cons.
 
 #### Design Levers
 
 ![|900x392](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511202316328.png)
 
-- [[gameplay & challenge - 瞄准射击 aim & shoot]]  
+- aim & shoot  
     ACT 1 introduces a new type of “enemy”. After researching and unlocking “weapons”, you can see invisible entities in the level and “eliminate” them. At this stage, if I remember correctly, these enemies are static — they don’t move or chase you.
 
 ![Aim & Shoot | 900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511202259084.png)
 
-- [[game mechanic - 单位管理 unit management]] & [[soft currency - emotion]]  
-    Once the Alters join in, they can participate in [[game mechanic - 收集 collecting]], but you have to take care of their well-being.
+- unit management & soft currency - emotion  
+    Once the Alters join in, they can participate in collecting, but you have to take care of their well-being.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511202313305.png)
 
@@ -365,7 +367,7 @@ The drinking game is a standalone mini-game and doesn’t directly tie into the 
 
 ---
 
-On the [[叙事 narrative]] side, the story unfolds gradually as more [[narrative content - 人物 character]] are introduced. If we borrow terms from [[Five-Act Structure 五幕结构 - Gustav Freytag]], this is the Rising Action.
+On the narrative side, the story unfolds gradually as more character are introduced. If we borrow terms from Five-Act Structure (Gustav Freytag), this is the Rising Action.
 
 #### Summary
 
@@ -379,7 +381,7 @@ Overall, ACT 1 flows naturally from the PROLOGUE. The background has been laid o
 
 ![Emotional Curve - Journey 2|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511210008637.png)
 
-This section starts with another conversation with Maxwell, where he reveals a bit more of his goal — to search for patterns in chaos. It reminded me of the [[猴子打字机 Infinite monkey theorem]].
+This section starts with another conversation with Maxwell, where he reveals a bit more of his goal — to search for patterns in chaos. It reminded me of the Infinite monkey theorem.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511202348630.png)
 
@@ -429,7 +431,7 @@ Another memorable element is the bucket list. You can really feel how quickly th
 ---
 
 The choice between Brain Tissue Treatment and Neural Implants is the single most agonizing decision I faced in the entire game. The former means killing someone (especially when I saw Tabula struggles a bit), while the latter means living under surveillance for the rest of your life.  
-This decision perfectly embodies [[company - 11bitstudios]] ’ goal of Meaningful Entertainment — there are no easy right answers; every choice involves [[objective reason - 风险和回报 risk and reward]].
+This decision perfectly embodies 11 bit studios ’ goal of Meaningful Entertainment — there are no easy right answers; every choice involves risk and reward.
 
 I ultimately chose the first option — and I actually made that decision _before_ Tabula stood up, because I couldn’t bear the thought of all Alters living under constant surveillance. But even after choosing, I still wavered (and I’m someone who almost never regrets decisions). From the Alters’ point of view, they probably were mentally prepared from the moment they came into being; short of death, it’s hard to avoid becoming lab rats.
 
@@ -458,19 +460,19 @@ Unexpected, yet perfectly reasonable.
 
 #### Subjective Feelings & Objective Reasons
 
-As mentioned earlier, ACT 2 is where [[company - 11bitstudios]] ’ pursuit of Meaningful Entertainment truly shines.
+As mentioned earlier, ACT 2 is where 11 bit studios ’ pursuit of Meaningful Entertainment truly shines.
 
-Specifically, [[subjective feeling - 有意义的选择 meaningful choice]] is driven by [[objective reason - 风险和回报 risk and reward]]. Key decisions lead to [[objective reason - 不可逆后果 irreversible outcomes]], forcing players to think carefully before they choose.
+Specifically, meaningful choice is driven by risk and reward. Key decisions lead to irreversible outcomes, forcing players to think carefully before they choose.
 
-As I got to know the characters more deeply, my [[subjective feeling - 代入感 共情 empathy 成为或理解TA - 同情 compassion]] grew stronger. The objective reasons here include: [[objective reason - 取舍 trade-offs]] and [[objective reason - 理解对方动机 understand motivations behind]].  
+As I got to know the characters more deeply, my empathy & compassion grew stronger. The objective reasons here include: trade-offs and understand motivations behind.  
 Just like the protagonist, the Alters don’t want to kill, nor do they want to be monitored. They don’t want to sacrifice Tabula — just because he’s “not fully conscious” — to save themselves, but they also don’t want to live like criminals whose thoughts can be read at any time. All of these mental states and the motivations behind them are understandable — which naturally makes it easy to empathize.
 
-In ACT 2, [[subjective feeling - 责任感 responsibility]] is also reinforced. There _could_ have been a democratic solution where everyone votes and responsibility is shared, but that path is closed off — which underscores [[objective reason - 无法分摊责任 responsibility cannot be shared]] and [[objective reason - 玩家决定后果 player-decided outcomes]]. The sense of responsibility is strengthened on two fronts at once.
+In ACT 2, responsibility is also reinforced. There _could_ have been a democratic solution where everyone votes and responsibility is shared, but that path is closed off — which underscores responsibility cannot be shared and player-decided outcomes. The sense of responsibility is strengthened on two fronts at once.
 
-Later, when the Technician and Botanist refuse to talk to me, and finally rebel under the Technician’s lead, it confirms the feeling of [[subjective feeling - 山雨欲来 the calm before the storm]]. The objective reasons behind this include:
+Later, when the Technician and Botanist refuse to talk to me, and finally rebel under the Technician’s lead, it confirms the feeling of the calm before the storm. The objective reasons behind this include:
 
-- [[objective reason - 意料之外情理之中 surprising yet reasonable]]
-- [[objective reason - 可感知的改变 perceivable changes]]
+- surprising yet reasonable
+- perceivable changes
 
 It starts small: you find a broken vehicle outside the base, and the Technician periodically goes out to repair it, saying it helps him relax. After you make the key decision, the Technician and Botanist try multiple times to have secret conversations but get interrupted by you. Eventually, they choose to rebel. It’s surprising, but also fits everything that came before. The broken car, which initially seemed incidental, becomes the perfect condition for their escape. In hindsight, everything feels like it was always meant to be.
 
@@ -478,11 +480,11 @@ It starts small: you find a broken vehicle outside the base, and the Technician 
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232317136.png)
 
-On the [[玩法和挑战 gameplay & challenges]] layer, there are no structural changes, but the introduction of fully 3D levels makes [[game mechanic - 制作机制 crafting]] more complex:
+On the gameplay & challenges layer, there are no structural changes, but the introduction of fully 3D levels makes crafting more complex:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511231327444.png)
 
-For example, cables that could be connected in a straight line in ACT 1 now require you to find suitable paths in 3D space, which turns them into a kind of light [[gameplay & challenge - 解谜玩法 puzzle]]:
+For example, cables that could be connected in a straight line in ACT 1 now require you to find suitable paths in 3D space, which turns them into a kind of light puzzle:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511231326861.png)
 
@@ -490,7 +492,7 @@ For example, cables that could be connected in a straight line in ACT 1 now requ
 
 ---
 
-In addition, a new [[soft currency]] is introduced via a [[gameplay & challenge - 解谜玩法 puzzle]] mechanic. Reveal clues first, then you trace the trail to its actual location in order to claim the reward:
+In addition, a new soft currency is introduced via a puzzle mechanic. Reveal clues first, then you trace the trail to its actual location in order to claim the reward:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511221202690.png)
 
@@ -498,19 +500,19 @@ In addition, a new [[soft currency]] is introduced via a [[gameplay & challenge 
 
 ---
 
-[[gameplay & challenge - 瞄准射击 aim & shoot]] is further reinforced through the newly introduced [[game system - 非玩家角色 npc]] enemies. The multi-core enemy type is introduced:
+aim & shoot is further reinforced through the newly introduced NPC system enemies. The multi-core enemy type is introduced:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511231344230.png)
 
 ---
 
-On the [[game mechanic - 环境机制 environment]] side, a new mechanic is added: walking into a time dilation zone makes time pass much faster — so [[soft currency - time]] is rapidly consumed.
+On the environment side, a new mechanic is added: walking into a time dilation zone makes time pass much faster — so soft currency - time is rapidly consumed.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232305380.jpg)
 
 ---
 
-Not much new structure is added on the [[叙事 narrative]] and [[美学 aesthetics]] layers in this act, so I won’t elaborate further.
+Not much new structure is added on the narrative and aesthetics layers in this act, so I won’t elaborate further.
 
 #### Summary
 
@@ -545,7 +547,7 @@ In this sequence, I keep chasing an elusive shadow (which I read as a representa
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232348937.png)
 
-Talking with the Shadow is essentially Carl Jung’s process of individuation ([[荣格 - 个性化 Individualization]]) — discovering the parts of yourself that are hidden or obscured, accepting them, and transforming them into conscious awareness:
+Talking with the Shadow is essentially Carl Jung’s process of individuation (Jungian individuation) — discovering the parts of yourself that are hidden or obscured, accepting them, and transforming them into conscious awareness:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232353897.png)
 
@@ -557,7 +559,7 @@ Talking with the Shadow is essentially Carl Jung’s process of individuation ([
 
 ![|900|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232358181.png)
 
-The line “Mistakes can have good consequences too” immediately reminded me of a saying from the [[book - 道德经 Dao De Jing - 老子]]: “祸兮福之所倚，福兮祸之所伏” — disaster hides within fortune, and fortune grows from disaster. Good and bad give rise to each other; what we see as misfortune may be the seed of something good, and what we see as good may contain the seed of misfortune.
+The line “Mistakes can have good consequences too” immediately reminded me of a saying from the Dao De Jing: “祸兮福之所倚，福兮祸之所伏” — disaster hides within fortune, and fortune grows from disaster. Good and bad give rise to each other; what we see as misfortune may be the seed of something good, and what we see as good may contain the seed of misfortune.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232355798.png)
 
@@ -569,24 +571,24 @@ The word “light” here is also a double entendre — it refers both to an inn
 
 #### Subjective Feelings & Objective Reasons
 
-While playing this section, the two main feelings I had were [[subjective feeling - 超现实 surreal]] and [[subjective feeling - 神秘感 mysterious]].
+While playing this section, the two main feelings I had were surreal and mysterious.
 
-- [[subjective feeling - 超现实 surreal]]
-    - [[objective reason - 非真实构景 non-realistic staging]]  
+- surreal
+    - non-realistic staging  
         ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511240017610.jpg)
-    - [[objective reason - 宏大凸显渺小 grand scale with reference]]  
+    - grand scale with reference  
         ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511242155106.png)
-- [[subjective feeling - 神秘感 mysterious]]
-    - [[objective reason - 没有脸 no face]]  
+- mysterious
+    - no face  
         ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232348937.png)
-    - [[objective reason - 被刻意隐藏的信息 information withheld until reveal]]  
+    - information withheld until reveal  
         ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511232353576.png)
 
 ---
 
-During my post-play analysis, I also felt [[subjective feeling - 心有灵犀 on the same wavelength]], driven by [[objective reason - 意图可读 readable intention]].
+During my post-play analysis, I also felt on the same wavelength, driven by readable intention.
 
-Specifically, the [[narrative content - 对话 dialogue]] in this section made me naturally think of [[卡尔荣格 Carl Jung]] and some of his concepts. That resonance was very satisfying.
+Specifically, the dialogue in this section made me naturally think of Carl Jung and some of his concepts. That resonance was very satisfying.
 
 ### ACT 3
 
@@ -602,7 +604,7 @@ ACT 3 begins with a conversation with Maxwell about global optimization — he w
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511242306987.jpg)
 
-This reminded me of the “paths and timelines” consciousness collective in [[anime - 进击的巨人 Attack on Titan]], where you can see both past and future.
+This reminded me of the “paths and timelines” consciousness collective in Attack on Titan, where you can see both past and future.
 
 ![|900x473](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511250018034.png)
 
@@ -644,52 +646,52 @@ And just before the final moment, with every possible contingency prepared, I st
 
 #### Subjective Feelings & Objective Reasons
 
-- [[subjective feeling - 掌控感 sense of control]]
-    - [[objective reason - 对行为结果有预期 predictable outcomes]]
-    - [[objective reason - 正反馈循环 positive feedback loop]]
-    - [[objective reason - 按计划进行 things go as planned]]
+- sense of control
+    - predictable outcomes
+    - positive feedback loop
+    - things go as planned
 
 By ACT 3, everything is familiar. I know what to do and have roughly figured out efficient ways to gather resources — practice makes perfect.
 
 ---
 
-- [[subjective feeling - 满足 satisfying]]
-    - [[objective reason - 自愿 voluntary]]
-    - [[objective reason - 利他付出 慷慨赠与 altruistic giving]]
-    - [[objective reason - 符合自我价值观 aligned with personal value]]
+- satisfying
+    - voluntary
+    - altruistic giving
+    - aligned with personal value
 
 Even though the Technician and Botanist have left me, I know they’re short on resources, so whenever they ask for help, I naturally give it without hesitation.
 
 ---
 
-- [[subjective feeling - 不舍 reluctant to let go]]
-    - [[objective reason - 尝试改变但失败 failed attempt to change the outcome]]
-- [[subjective feeling - 代入感 共情 empathy 成为或理解TA - 同情 compassion]]
-    - [[objective reason - 不可逆后果 irreversible outcomes]]
-    - [[objective reason - 理解角色决策背后的动机 understand motivations behind the decisions]]
+- reluctant to let go
+    - failed attempt to change the outcome
+- empathy & compassion
+    - irreversible outcomes
+    - understand motivations behind the decisions
 
 In the end, I still couldn’t persuade the departing Alters to reunion. It’s a pity, but I understand their concerns — no one wants to become a lab rat, helpless on a table. I could only wave goodbye and hold them in my heart.
 
 ---
 
-- [[subjective feeling - 力量感 empowerment]]
-    - [[objective reason - 做足了准备 fully prepared]]
-    - [[objective reason - 按计划进行 things go as planned]]
-- [[subjective feeling - 意犹未尽 wish to continue]]
-    - [[objective reason - 太简单 too simple or under-challenge]]
-    - [[objective reason - 流程短 short duration]]
+- empowerment
+    - fully prepared
+    - things go as planned
+- wish to continue
+    - too simple or under-challenge
+    - short duration
 
 Before the boss fight, I prepared thoroughly: three sets of batteries and shields, three days’ worth of food for the Alters. I didn’t leave at 7 a.m. sharp (because I chose to watch the documentary with everyone the night before — watching a movie together before major events had become a ritual), but I still set out fairly early.  
 All the enemies were known quantities by then. The level design is clear, with no bottlenecks, so everything went smoothly — to the point that it actually felt over a bit too quickly.
 
 ---
 
-- [[subjective feeling - 解脱 安心 relief]]
-    - [[objective reason - 做足了准备 fully prepared]]
-- [[subjective feeling - 期待 looking forward]]
-    - [[objective reason - 即将通关 nearing completion]]
-- [[subjective feeling - 不确定感 uncertainty]]
-    - [[objective reason - 前途未卜 future unclear]]
+- relief
+    - fully prepared
+- looking forward
+    - nearing completion
+- uncertainty
+    - future unclear
 
 With the end in sight, I had taken every possible precaution and prepared every option. But I still didn’t know what all of it would truly mean. All that was left was to wait for the final outcome.
 
@@ -697,11 +699,11 @@ With the end in sight, I had taken every possible precaution and prepared every 
 
 ![|900x294](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511262305442.png)
 
-On the [[玩法和挑战 gameplay & challenges]] layer, there are no new structural tiers — only difficulty increases built on existing systems. New [[game mechanic - 环境机制 environment]] elements are introduced to raise the challenge of exploration:
+On the gameplay & challenges layer, there are no new structural tiers — only difficulty increases built on existing systems. New environment elements are introduced to raise the challenge of exploration:
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511242247633.jpg)
 
-[[gameplay & challenge - 解谜玩法 puzzle]] is also deepened further — you now have to use [[game mechanic - 制作机制 crafting]] to build more advanced PYLON HUBs to power some of the deeper deposits.
+puzzle is also deepened further — you now have to use crafting to build more advanced PYLON HUBs to power some of the deeper deposits.
 
 ![|900](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511242239721.png)
 
@@ -723,8 +725,8 @@ I went into the boss fight well prepared, and since the actual difficulty isn’
 
 ![|900x506](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202511180002241.png)
 
-- [[subjective feeling - 终结感 sense of closure]]
-    - [[objective reason - 通关 game completed]]
+- sense of closure
+    - game completed
 
 The PILOGUE takes place a few months after returning to Earth. The protagonist is about to appear in court and testify against Maxwell. Everything is heading toward its conclusion. Everyone who appears in this sequence speaks either for me or for Maxwell, based on their own value. To me, though, these things no longer feel as important — because everything is, one way or another, coming to an end.
 
@@ -734,9 +736,9 @@ The PILOGUE takes place a few months after returning to Earth. The protagonist i
 
 ---
 
-- [[subjective feeling - 成就感 achievement]]
-    - [[objective reason - 按计划进行 things go as planned]]
-    - [[objective reason - 符合自我价值观 aligned with personal value]]
+- achievement
+    - things go as planned
+    - aligned with personal value
 
 I looked up the deciphered text of this message online, and it really moved me:
 
@@ -752,7 +754,7 @@ Seeing the final photo of J&J filled me with a genuine sense of accomplishment. 
 
 #### As a player
 
-I later realized the save system is granular down to each day, which meant I had a total of 83 day-by-day saves. This significantly boosts [[subjective feeling - 可重玩性 Replayability]], which I imagine is great for more achievement- or collection-focused players. But I’m not really a completionist, and I don’t regret my choices. I also don’t want to revisit the same decisions and risk diluting their impact, so my character’s story ends here.
+I later realized the save system is granular down to each day, which meant I had a total of 83 day-by-day saves. This significantly boosts Replayability, which I imagine is great for more achievement- or collection-focused players. But I’m not really a completionist, and I don’t regret my choices. I also don’t want to revisit the same decisions and risk diluting their impact, so my character’s story ends here.
 
 #### As a designer
 

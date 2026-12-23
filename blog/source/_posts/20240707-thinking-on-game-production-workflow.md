@@ -30,7 +30,7 @@ The theme of this Design Discussion is "Questions that bother me along the way: 
 
 Before the discussion, I will start with the actual problems I encountered during my work and my personal solutions:
 - How to deliver the design clearly
-- How to enable everyone aware of current status
+- How to keep everyone aligned on current status
 - How to enable QC to know the flow easily
 - How to connect all job families together
 - How to track production status
@@ -55,14 +55,14 @@ Before the discussion, I will start with the actual problems I encountered durin
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202407062359591.PNG)
 
 - How to deliver the design clearly
-	- Inspired by [[Stone Librande]], I start to use [One Page Design](https://gdcvault.com/play/1012356/One-Page) to deliver my design (i.e., to visualize your design with the format of cards)
+	- Inspired by Stone Librande, I start to use [One Page Design](https://gdcvault.com/play/1012356/One-Page) to deliver my design (i.e., to visualize your design with the format of cards)
 		- Visualization makes it be more efficient on delivering info
 		- Easier to read compared with pure text
 		- Encourage comment
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202407070001292.PNG)
 
-- 如何清晰传 How to deliver the design clearly
+- How to deliver the design clearly
 	- I introduce Miro into the workflow
 		- Miro - all-in-one place to check info
 		- Confluence - storage, and facilitate the search across teams
@@ -76,7 +76,7 @@ Before the discussion, I will start with the actual problems I encountered durin
 		- More requirements for PM and QC to use correct labels
 		- Manual maintain takes time (so we introduced auto update jira-structure) 
 
-### How to enable everyone aware of current status
+### How to keep everyone aligned on current status
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202407070005355.PNG)
 
@@ -254,7 +254,7 @@ Later we discussed the pros and cons of different tool flows in more detail:
 	- It is not necessary to lay out the content flat, and the content can also be organized in a web page-like format (i.e. a clearer top-to-bottom structure)
 - Q How should designers work well with all job families to avoid waterfall-style, task-oriented designs?
 	- This is actually mentioned in the previous section on the core behind the collaboration. Designers should fully communicate with members of different job families based on the design intent to achieve the results expected by both parties as much as possible, and iterate based on the playtest results after implementation. Because each member participates in playtest, they can clearly understand the reasons behind the design decisions, and sometimes they can even make suggestions for improvement themselves.
-	- This is where the needs of creating the [Emotional Game Design System (EGDS)](https://medill-east.github.io/2024/04/14/20240414-emotional-game-design-system-1-create-the-system/) comes from. The way a Game Designer grows is to become an Experience Designer. Although it may not be possible to as capable as other job families in their expertise, designers should be clear of the help that others can provide. This can not only communicate efficiently, but also have better chance to improve a design.
+	- This is where the needs of creating the [Experiential Game Design System (EGDS, formerly Emotional Game Design System)](https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en) comes from. The way a Game Designer grows is to become an Experience Designer. Although it may not be possible to as capable as other job families in their expertise, designers should be clear of the help that others can provide. This can not only communicate efficiently, but also have better chance to improve a design.
 - Q How to determine the scope of the content to be included in the page (such as whether to put all related content in it)
 	- As mentioned earlier, you can create a miro page based on Jira Epic. Ideally, all the information on the current page is directly related and belongs to you. The remaining parts that are related but not your team is not directly responsible for production can be posted as external links at the bottom of the page, this part of the content is mainly used by designers to track related progress and does not need to take up too much space.
 - Q Regarding document editing permissions

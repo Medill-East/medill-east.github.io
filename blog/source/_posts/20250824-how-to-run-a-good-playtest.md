@@ -21,7 +21,7 @@ categories: Study-Game-Notes
 
 ![|723x408](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202508241558524.png)
 
-I recently ran a [[design discussion]] on the topic of “How to run good playtests.”  
+I recently ran a design discussion on the topic of “How to run good playtests.”  
 This post is a summary of that discussion.
 
 ## WHAT
@@ -42,7 +42,7 @@ The material here comes from several different sources, which are listed on the 
 
 ### PDF
 
-- [Check PDF](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202509282237144.pdf)
+- [Check PDF](https://medill-east.github.io/files/2025-08-How-to-Run-a-Good-Playtest-Slides.pdf)
 
 ### Table of Contents
 
@@ -50,8 +50,8 @@ The material here comes from several different sources, which are listed on the 
 
 This discussion covers:
 
-- The process of [[Playtest]]
-- Principles for [[Playtest]]
+- The process of Playtest
+- Principles for Playtest
 - Some lessons learned from shares
 - And a brief summary
 
@@ -59,7 +59,7 @@ This discussion covers:
 
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202508241619712.png)
 
-As [[Valve]] describes it, playtesting can be treated as an engineering method for iterative improvement.  
+As Valve describes it, playtesting can be treated as an engineering method for iterative improvement.  
 The process is basically the same as running experiments:
 
 - Identify the problem (Goal)  
@@ -90,7 +90,7 @@ You need to build the right test environment based on the design goal, and avoid
 - Find the right testers
 	- Ideally, recruit players from your *target audience*:
 		- People who might actually buy and play the game after launch – they best represent the “player voice.”
-		- For example, [[Valve]] saw people playing shooters in internet cafés as potential target players.
+		- For example, Valve saw people playing shooters in internet cafés as potential target players.
 	- Involve players of different skill levels
 		- You need clarity on who the game is really for. Balancing difficulty is hard, so it’s better to let players of different skill levels test it, and make sure the difficulty curve is reasonable.
 	- Kleenex testing
@@ -114,7 +114,7 @@ You need to build the right test environment based on the design goal, and avoid
 
 - Unbiased testing
 	- Get as close as possible to a real play environment
-		- It’s ideal if you can simulate the final conditions players will experience, though that’s often hard. Still, it’s worth treating as a refernce.
+		- It’s ideal if you can simulate the final conditions players will experience, though that’s often hard. Still, it’s worth treating as a reference.
 	- Give players time to practice
 		- Especially if you’re testing mid- or late-game content, you *must* give players time to get familiar with the 3Cs and any ingredients they’ll need.  
 		  Otherwise they’ll underperform simply due to unfamiliarity, and the results will be misleading.
@@ -170,7 +170,7 @@ You need to build the right test environment based on the design goal, and avoid
 ![](https://raw.githubusercontent.com/Medill-East/IMGStorage/master/img/PicGo-Github-PicBed/202508241654067.png)
 
 - Players struggle to learn under pressure
-	- I think I saw this in a GDC talk about [[Destiny]] at some point…
+	- I think I saw this in a GDC talk about Destiny at some point…
 - Players never look up
 	- This sounds like a joke, but it’s true for many players: most of them focus on what’s at eye level and rarely look upward.
 	- You can also *use* this: for example, hide secrets or jump scares above the player’s line of sight.
@@ -178,7 +178,7 @@ You need to build the right test environment based on the design goal, and avoid
 	  These habits come from their past experiences and need to be handled specifically.
 - The feelings are always real, but the feedback might not be
 	- This idea shows up in many domains, from many masters.
-	- [[Neil Gaiman]] once said something similar: “When people tell you something’s wrong or doesn’t work for them, they are almost always right.  
+	- Neil Gaiman once said something similar: “When people tell you something’s wrong or doesn’t work for them, they are almost always right.  
 	  When they tell you exactly what they think is wrong and how to fix it, they are almost always wrong.”
 	- Henry Ford’s quote – “If I had asked people what they wanted, they would have said faster horses” – points to the same thing.
 	- We also extended this point a bit during the discussion:
