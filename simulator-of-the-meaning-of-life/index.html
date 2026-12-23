@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulator of the Meaning of Life · Interactive Preview &amp; Design Notes — Haodong Liao</title>
+  <meta name="description" content="Login-free interactive browser preview and sample reflective reading for Simulator of the Meaning of Life, an 11-question AI reflective experience by Haodong Liao." />
+  <style>
+:root {
+  --pwe-bg: #0F1420;
+  --pwe-surface: #161D2E;
+  --pwe-sunk: #0A0E17;
+  --pwe-surface-2: #1D263B;
+  --pwe-ink: #E4E7EE;
+  --pwe-ink-2: #A9B1C3;
+  --pwe-ink-3: #8791A6;
+  --pwe-line: #263049;
+  --pwe-line-subtle: #1E273D;
+  --pwe-star: #F0C96A;
+  --pwe-on-star: #0F1420;
+  --link-teal: #7FB3AE;
+  --font-serif: "Charter", "Georgia", "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+}
+html[data-theme="light"] {
+  --pwe-bg: #EEF0F4;
+  --pwe-surface: #F9FAFC;
+  --pwe-sunk: #E3E7EE;
+  --pwe-surface-2: #EBF0F6;
+  --pwe-ink: #141A28;
+  --pwe-ink-2: #3F4860;
+  --pwe-ink-3: #5B6479;
+  --pwe-line: #CDD3DE;
+  --pwe-line-subtle: #DCE1EA;
+  --pwe-star: #80600F;
+  --pwe-on-star: #FFFFFF;
+  --link-teal: #226B66;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--pwe-bg);
+  color: var(--pwe-ink);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--link-teal); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s ease, color 0.15s ease; }
+a:hover { border-bottom-color: var(--link-teal); }
+.wrap { max-width: 880px; margin: 0 auto; padding: 36px 22px 72px; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--pwe-line);
+  margin-bottom: 30px; font-size: 0.88rem; color: var(--pwe-ink-3);
+}
+.topbar-nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.topbar-nav a { color: var(--pwe-ink-2); }
+.topbar-nav a:hover { color: var(--pwe-ink); }
+.theme-btn {
+  background: var(--pwe-surface-2); color: var(--pwe-ink-2);
+  border: 1px solid var(--pwe-line); border-radius: 6px;
+  padding: 5px 11px; font-size: 0.82rem; cursor: pointer; font-family: inherit;
+}
+.theme-btn:hover { color: var(--pwe-ink); border-color: var(--pwe-ink-3); }
+.eyebrow {
+  font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--pwe-star); font-weight: 600; margin-bottom: 8px;
+}
+h1 {
+  font-family: var(--font-serif); font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  font-weight: 600; line-height: 1.22; margin: 0 0 12px; color: var(--pwe-ink);
+}
+h2 {
+  font-family: var(--font-serif); font-size: 1.28rem; font-weight: 600;
+  margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--pwe-line);
+  color: var(--pwe-ink);
+}
+h3 {
+  font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600;
+  margin: 0 0 6px; color: var(--pwe-ink);
+}
+.lead { color: var(--pwe-ink-2); font-size: 1.02rem; margin: 0 0 18px; max-width: 72ch; }
+.vision-quote {
+  background: var(--pwe-surface); border-left: 3px solid var(--pwe-star);
+  padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 18px 0 24px;
+  font-family: var(--font-serif); font-style: italic; color: var(--pwe-ink);
+}
+.pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--pwe-star); color: var(--pwe-on-star);
+  border: 1px solid var(--pwe-star); border-radius: 7px;
+  padding: 9px 16px; font-weight: 600; font-size: 0.9rem; cursor: pointer;
+}
+.btn-primary:hover { opacity: 0.92; border-bottom-color: var(--pwe-star); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--pwe-surface-2); color: var(--pwe-ink);
+  border: 1px solid var(--pwe-line); border-radius: 7px;
+  padding: 8px 14px; font-weight: 500; font-size: 0.88rem; cursor: pointer;
+}
+.btn-secondary:hover { border-color: var(--pwe-ink-3); border-bottom-color: var(--pwe-ink-3); }
+.card-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--pwe-surface); border: 1px solid var(--pwe-line);
+  border-radius: 10px; padding: 18px 20px;
+}
+.card-meta {
+  font-size: 0.8rem; color: var(--pwe-ink-3); margin-bottom: 6px;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.badge {
+  display: inline-block; font-size: 0.74rem; padding: 2px 8px; border-radius: 999px;
+  background: var(--pwe-surface-2); color: var(--pwe-ink-2); border: 1px solid var(--pwe-line);
+}
+.card p { margin: 6px 0 10px; color: var(--pwe-ink-2); font-size: 0.94rem; }
+.card-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.88rem; font-weight: 500; }
+footer {
+  margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--pwe-line);
+  font-size: 0.84rem; color: var(--pwe-ink-3);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+}
+
+.tabs {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  border-bottom: 1px solid var(--pwe-line); margin: 22px 0 24px; padding-bottom: 12px;
+}
+.tab-btn {
+  background: var(--pwe-surface); color: var(--pwe-ink-2);
+  border: 1px solid var(--pwe-line); border-radius: 7px;
+  padding: 8px 14px; font-size: 0.9rem; font-weight: 500; cursor: pointer; font-family: inherit;
+}
+.tab-btn[aria-selected="true"] {
+  background: var(--pwe-star); color: var(--pwe-on-star); border-color: var(--pwe-star); font-weight: 600;
+}
+.panel { display: none; }
+.panel.active { display: block; }
+.progress-bar-wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-bottom: 16px; font-size: 0.85rem; color: var(--pwe-ink-3);
+}
+.progress-track {
+  flex: 1; height: 6px; background: var(--pwe-sunk); border-radius: 99px; overflow: hidden;
+  border: 1px solid var(--pwe-line-subtle);
+}
+.progress-fill { height: 100%; background: var(--pwe-star); width: 0%; transition: width 0.2s ease; }
+.chapter-dots { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.dot-btn {
+  width: 30px; height: 28px; border-radius: 6px; font-size: 0.78rem; font-weight: 600;
+  border: 1px solid var(--pwe-line); background: var(--pwe-surface); color: var(--pwe-ink-3);
+  cursor: pointer; font-family: inherit;
+}
+.dot-btn.current { border-color: var(--pwe-star); color: var(--pwe-star); background: var(--pwe-surface-2); }
+.dot-btn.answered { background: var(--pwe-surface-2); color: var(--pwe-ink); border-color: var(--link-teal); }
+.scenario-box {
+  background: var(--pwe-surface); border: 1px solid var(--pwe-line); border-radius: 10px;
+  padding: 22px 24px; margin-bottom: 18px;
+}
+.scenario-text {
+  font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.7;
+  color: var(--pwe-ink); margin: 10px 0 18px;
+}
+.opt-list { display: grid; gap: 10px; }
+.opt-btn {
+  text-align: left; width: 100%; padding: 13px 16px; border-radius: 8px;
+  background: var(--pwe-sunk); color: var(--pwe-ink);
+  border: 1px solid var(--pwe-line); cursor: pointer; font-family: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.opt-btn:hover { border-color: var(--pwe-ink-3); background: var(--pwe-surface-2); }
+.opt-btn.selected { border-color: var(--pwe-star); background: var(--pwe-surface-2); }
+.opt-main { display: block; font-size: 0.94rem; line-height: 1.5; color: var(--pwe-ink); }
+.opt-lens { display: block; font-size: 0.78rem; color: var(--link-teal); margin-top: 5px; }
+.free-note {
+  width: 100%; margin-top: 14px; padding: 10px 12px; border-radius: 7px;
+  background: var(--pwe-sunk); color: var(--pwe-ink); border: 1px solid var(--pwe-line);
+  font-family: inherit; font-size: 0.9rem; resize: vertical; min-height: 62px;
+}
+.sim-actions {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-top: 16px;
+}
+.result-card {
+  background: var(--pwe-surface); border: 1px solid var(--pwe-line); border-radius: 10px;
+  padding: 22px 24px; margin-bottom: 16px;
+}
+.axis-row { margin: 12px 0; }
+.axis-labels { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--pwe-ink-2); margin-bottom: 5px; }
+.axis-bar { position: relative; height: 8px; background: var(--pwe-sunk); border-radius: 99px; border: 1px solid var(--pwe-line-subtle); }
+.axis-marker { position: absolute; top: -4px; width: 14px; height: 14px; border-radius: 50%; background: var(--pwe-star); transform: translateX(-50%); }
+.sample-section { margin-bottom: 20px; }
+.sample-section h3 { color: var(--pwe-star); font-size: 0.95rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 8px; }
+.sample-section p, .sample-section li { color: var(--pwe-ink-2); font-size: 0.94rem; }
+.note-box {
+  background: var(--pwe-sunk); border: 1px solid var(--pwe-line); border-radius: 8px;
+  padding: 13px 16px; font-size: 0.86rem; color: var(--pwe-ink-2); margin-top: 14px;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <nav class="topbar-nav" aria-label="Breadcrumb">
+        <a href="/en/">← Selected Essays (EN)</a>
+        <a href="https://lhd-gamedesign.figma.site/?section=overview&amp;lang=en" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://playwithexperiences.github.io/PWE-EGDS-site/?lang=en" target="_blank" rel="noopener">EGDS</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button">Light Mode</button>
+    </header>
+
+    <main>
+      <div class="eyebrow">Interactive AI &amp; Reflective Media · Solo Project (2024 – Present)</div>
+      <h1>Simulator of the Meaning of Life</h1>
+      <p class="lead">
+        An 11-question reflective experience that treats conversational AI as a <strong>mirror rather than an answer engine</strong>.
+        Instead of prescribing what life means, it invites players through eleven unavoidable life themes and maps their responses onto philosophical and psychological perspectives.
+      </p>
+
+      <div class="tabs" role="tablist" aria-label="Simulator views">
+        <button class="tab-btn" role="tab" aria-selected="true" data-tab="interactive">1. Interactive Preview (No Login)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="sample">2. Complete Sample Reading</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="notes">3. Design Intent &amp; Prototype Notes</button>
+      </div>
+
+      <!-- TAB 1: INTERACTIVE PREVIEW -->
+      <section id="tab-interactive" class="panel active">
+        <div class="progress-bar-wrap">
+          <span id="progressText">0 of 11 chapters answered</span>
+          <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+          <button id="jumpResultBtn" class="btn-secondary" type="button" style="padding:5px 10px;font-size:0.8rem;">View Reflection</button>
+        </div>
+
+        <div id="chapterDots" class="chapter-dots" aria-label="Jump to chapter"></div>
+
+        <div id="questionView" class="scenario-box">
+          <div class="card-meta">
+            <span id="chapNum" class="badge">Chapter 01</span>
+            <span id="chapTitle" style="color:var(--pwe-ink);font-weight:600;"></span>
+          </div>
+          <p id="chapScenario" class="scenario-text"></p>
+          <div id="optList" class="opt-list"></div>
+          <label for="freeNote" style="display:block;font-size:0.82rem;color:var(--pwe-ink-3);margin-top:14px;">
+            Optional personal note (stays on your device; never sent to a server):
+          </label>
+          <textarea id="freeNote" class="free-note" placeholder="If none of the six perspectives fits cleanly, note what you notice in your own words..."></textarea>
+          <div class="sim-actions">
+            <div style="display:flex;gap:8px;">
+              <button id="prevBtn" class="btn-secondary" type="button">Previous</button>
+              <button id="nextBtn" class="btn-primary" type="button">Next Chapter</button>
+            </div>
+            <button id="quickDemoBtn" class="btn-secondary" type="button">Or Read Full Sample Output →</button>
+          </div>
+        </div>
+
+        <div id="resultView" style="display:none;">
+          <div class="result-card">
+            <div class="eyebrow">Your On-Device Reflective Mirror</div>
+            <h2 style="margin-top:4px;" id="resHeadline"></h2>
+            <p id="resSummary" style="color:var(--pwe-ink-2);"></p>
+            <div id="resTraditions" class="pill-row" style="margin:14px 0 18px;"></div>
+
+            <h3>Three Reflective Axes</h3>
+            <div id="resAxes"></div>
+
+            <h3 style="margin-top:20px;">Questions to Carry</h3>
+            <ul id="resQuestions" style="color:var(--pwe-ink-2);padding-left:20px;"></ul>
+
+            <h3 style="margin-top:20px;">Your Selected Perspectives</h3>
+            <ul id="resChoices" style="color:var(--pwe-ink-2);padding-left:20px;font-size:0.88rem;"></ul>
+
+            <div class="note-box">
+              <strong>Transparency note:</strong> This browser edition runs entirely on-device using deterministic lens synthesis over the 11 authentic chapters so international reviewers—including readers in regions without OpenAI access—can evaluate the structure without logging in. In the full LLM prototype, an AI model weaves open-ended free-text reflections directly into the synthesis (see <em>Complete Sample Reading</em>).
+            </div>
+
+            <div class="pill-row" style="margin-top:16px;">
+              <button id="backToQBtn" class="btn-secondary" type="button">← Revise Answers</button>
+              <button id="resetBtn" class="btn-secondary" type="button">Start Over</button>
+              <button id="openSampleFromRes" class="btn-primary" type="button">Inspect Full LLM Sample Reading</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: COMPLETE SAMPLE READING -->
+      <section id="tab-sample" class="panel">
+        <div class="result-card">
+          <div class="eyebrow">Authentic English Output · Sample Session</div>
+          <h2 style="margin-top:4px;">“The one who arranges everything has never been on the schedule.”</h2>
+          <p class="lead" style="font-size:0.95rem;">
+            An example reflective synthesis produced from an 11-chapter playthrough in the English companion dataset—illustrating how the system reframes choices without diagnosing or lecturing.
+          </p>
+
+          <div class="sample-section">
+            <h3>Core Judgment</h3>
+            <p>You currently believe a trustworthy life means carrying responsibility first: a stable foundation, a safety cushion for family, emotions managed so no one worries. These judgments made you the most dependable one around—and quietly built a paradox. At work you say “I will try that thing once everything is settled.” After a funeral you think “life is short, hurry.” Yet the next day’s schedule is full of everyone else’s matters again. It is not that you lack a life you want; you keep placing it at the end of a queue you yourself manage, where something urgent always cuts in.</p>
+          </div>
+
+          <div class="sample-section">
+            <h3>Portrait (Why · How · What)</h3>
+            <ul>
+              <li><strong>Why (deepest belief):</strong> Being needed equals being loved; reliability equals worth; as long as you can carry it, the weight should not be shared.</li>
+              <li><strong>How (the toolkit):</strong> A formidable self-management system—plans, schedules, postponed emotions, and one all-purpose sentence: “I’m fine.”</li>
+              <li><strong>What (what others see):</strong> Someone who never drops the ball. People only learn much later that you had hard days too.</li>
+            </ul>
+          </div>
+
+          <div class="sample-section">
+            <h3>Shadow &amp; Blind Spot</h3>
+            <p>Across every option involving asking for help, showing weakness, or putting yourself first, you chose none. That absence is a stable signal—attachment research calls this coping pattern <em>compulsive self-reliance</em>: needing no one as insurance against disappointment. It protected you well once, yet it leaves an unchallenged premise: <em>if I am no longer the one who carries everything, what about me is worth keeping?</em></p>
+          </div>
+
+          <div class="sample-section">
+            <h3>Nearest Philosopher &amp; Psychology Lens</h3>
+            <ul>
+              <li><strong>Epictetus (Stoicism):</strong> Resonance in sorting what is yours to carry from what is not; divergence in completing outward duty while leaving inward freedom unclaimed. <em>Question to carry:</em> “If one day everyone is finally settled, would you still recognize the person who has no task left?”</li>
+              <li><strong>John Bowlby (Attachment Research):</strong> Frames “carry first, speak later” as a learned coping style—not a diagnosis or fixed label—pointing toward small, low-stakes openings for being supported.</li>
+            </ul>
+          </div>
+
+          <div class="sample-section">
+            <h3>Continue Exploring</h3>
+            <ul>
+              <li>William B. Irvine, <em>A Guide to the Good Life</em> · Epictetus, <em>Enchiridion</em></li>
+              <li>John Bowlby, <em>A Secure Base</em> · Lori Gottlieb, <em>Maybe You Should Talk to Someone</em></li>
+              <li>Hirokazu Kore-eda, <em>Still Walking</em> (film)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: DESIGN INTENT & PROTOTYPE NOTES -->
+      <section id="tab-notes" class="panel">
+        <div class="result-card">
+          <div class="eyebrow">Design Rationale &amp; Critical Reflection</div>
+          <h2 style="margin-top:4px;">Conversational AI as a Reflective Medium</h2>
+          <p style="color:var(--pwe-ink-2);">
+            Conceived in late 2022 and first prototyped in February 2024, <em>Simulator of the Meaning of Life</em> began with a simple design question: how can a playful, low-friction interactive structure help someone explore an intimidating existential question without feeling judged or preached to?
+          </p>
+          <ul style="color:var(--pwe-ink-2);padding-left:20px;">
+            <li><strong>Design Influences:</strong> Combines the projective openness of the <em>Cube Test</em>, the life-arc structure of <em>Life Restart Simulator</em>, and Carl Jung’s concept of the <em>Shadow</em>—breaking one huge question into eleven grounded life chapters (blood ties, learning, self-awareness, intimacy, career, society, wealth, art, body, suffering, and mortality).</li>
+            <li><strong>Structured Freedom:</strong> Pure blank-page prompts intimidate players, while rigid multiple-choice tests feel reductive. Pairing six philosophically grounded options per chapter with free-text expression balances scaffolding with personal voice.</li>
+            <li><strong>Critical Self-Evaluation of v1:</strong> In the initial 2024 LLM bot prototype, responses reliably mapped answers to philosophical traditions, but successive chapter prompts mostly restated earlier choices rather than dynamically reshaping the narrative dilemma. Later iterations focused on stronger synthesis structure—separating observable choices, underlying drives, blind spots (what was <em>not</em> chosen), and concrete reflective questions—while explicitly guarding against clinical over-claiming.</li>
+            <li><strong>Pedagogical Relevance:</strong> Serves as a concrete studio case for teaching students how to design <em>human-in-the-loop AI experiences</em> where clear creative constraints, ethical disclaimers, and reflective intent matter far more than raw model output.</li>
+          </ul>
+          <div class="note-box">
+            <strong>Original ChatGPT Prototype (Optional Archival Link):</strong>
+            <a href="https://chatgpt.com/g/g-676f9dc749b48191a21c87cf859a6bc5-simulator-of-the-meaning-of-life" target="_blank" rel="noopener">Open in ChatGPT</a>
+            — requires an OpenAI account in a supported region (not accessible in Hong Kong without alternative access; not required to evaluate the work).
+            Original Chinese devlog (Feb 2024): <a href="/2024/02/25/20240225-simulator-of-the-meaning-of-life/">Design Postmortem (Chinese)</a>.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Haodong Liao · Simulator of the Meaning of Life</span>
+      <span><a href="/en/">Selected Essays (EN)</a> · <a href="https://lhd-gamedesign.figma.site/?section=overview&amp;lang=en" target="_blank" rel="noopener">Portfolio</a></span>
+    </footer>
+  </div>
+
+  <script>
+  const CHAPTERS = [{"key": "birth_blood", "num": "Chapter 01", "title": "Birth & Blood Ties", "scenario": "You cannot choose the family you are born into, nor the people who shape you first. Some spend a lifetime moving closer to their family of origin, while others spend a lifetime learning how to keep a healthy distance. When you face blood ties, do you see them as fate, responsibility, or a relationship that must be redefined?", "options": [{"id": "birth-root", "text": "Blood ties are an irreplaceable root. I would rather understand and carry them first, then decide how to live as myself.", "principle": "Confucian ethics · filial continuity"}, {"id": "birth-boundary", "text": "My family is related to me, but it does not have to define who I am; what matters is building boundaries I choose on purpose.", "principle": "Existentialism · self-definition"}, {"id": "birth-chosen-belonging", "text": "Blood is only the first accident of life. Real belonging comes from the people who later help each other become more whole.", "principle": "Relational philosophy · chosen community"}, {"id": "birth-healing", "text": "Understanding family history is not about forgiving everything, but about refusing to pass old wounds forward.", "principle": "Narrative healing · intergenerational repair"}, {"id": "birth-dialogue", "text": "I would rather treat family as a tradition that needs ongoing dialogue, not as a command that demands obedience.", "principle": "Hermeneutics · dialogue with tradition"}, {"id": "birth-freedom-in-return", "text": "Maturity is not simply escaping the family you came from, but gaining the freedom to move closer or farther away by choice.", "principle": "Differentiation of self · autonomous maturity"}]}, {"key": "knowledge", "num": "Chapter 02", "title": "Knowledge & Learning", "scenario": "You keep meeting new ideas, methods, and facts, yet knowledge does not automatically bring peace. Some people treat learning as ascent, some as self-cultivation, and some as a way to face the complexity of the world. Why are you still willing to keep learning?", "options": [{"id": "knowledge-autonomy", "text": "Learning gives me room to choose. The more I understand, the less passively I have to live.", "principle": "Enlightenment reason · autonomy"}, {"id": "knowledge-humility", "text": "I do not learn in order to win, but to become humbler and more capable of understanding other people and the world.", "principle": "Socratic tradition · knowing that one does not know"}, {"id": "knowledge-practice", "text": "Knowledge matters when it can illuminate reality; if it cannot improve life, it remains incomplete.", "principle": "Pragmatism · truth as usefulness"}, {"id": "knowledge-discipline", "text": "Learning is how I train my mind. It helps me keep judgment and order in a chaotic world.", "principle": "Classical self-cultivation · training the mind"}, {"id": "knowledge-complexity", "text": "The more I learn, the more I realize the world has no simple answers, and maturity lies in bearing that complexity.", "principle": "Complexity thinking · resisting simplification"}, {"id": "knowledge-joy", "text": "I keep learning because curiosity itself is one of the pleasures of being alive.", "principle": "Aristotelian tradition · the joy of knowing"}]}, {"key": "self_awareness", "num": "Chapter 03", "title": "Self-Awareness", "scenario": "Sometimes you feel as if you are performing the self society expects, and sometimes, in quiet moments, you hear another voice. Self-knowledge is not always easy, because the closer you come to yourself, the more contradictions, desires, and limits you see. Which “self” do you trust as the real one?", "options": [{"id": "self-values", "text": "The real me is revealed in the values and choices I still hold when no one is watching.", "principle": "Existentialism · authenticity"}, {"id": "self-becoming", "text": "I am not a fixed answer, but a person who keeps becoming through different stages and relationships.", "principle": "Process philosophy · the self in becoming"}, {"id": "self-complexity", "text": "To know myself is first to accept my complexity, without rushing to sort everything into a neat conclusion.", "principle": "Psychodynamic thought · self-integration"}, {"id": "self-body", "text": "I increasingly believe that the real self also lives in bodily reactions and intuition, not only in rational stories.", "principle": "Embodied cognition · bodily cues"}, {"id": "self-relational", "text": "Who I am does not belong to me alone; it slowly takes shape in the ways other people respond to me.", "principle": "Relational self · mirroring and interaction"}, {"id": "self-shadow", "text": "True self-knowledge also means admitting the desires, jealousy, and weakness I would rather avoid.", "principle": "Jungian psychology · integrating the shadow"}]}, {"key": "intimacy", "num": "Chapter 04", "title": "Intimacy", "scenario": "Intimacy makes you long to be seen, and also fear being hurt. Some people want dependable companionship, some want soul-level resonance, and some believe the best love does not require constant closeness. For you, what makes a relationship truly worth investing in?", "options": [{"id": "intimacy-stability", "text": "A good intimate relationship is one where ordinary life is shared with mutual responsibility and dependable steadiness.", "principle": "Virtue ethics · commitment and responsibility"}, {"id": "intimacy-soul", "text": "What I care about is deep understanding. If we cannot truly see each other’s inner world, even passion feels short-lived.", "principle": "Romanticism · resonance of the soul"}, {"id": "intimacy-boundary", "text": "Intimacy should not erase personal boundaries; the best relationship is one where love and wholeness coexist.", "principle": "Modern relationship ethics · boundaries and respect"}, {"id": "intimacy-growth", "text": "A relationship worth choosing is not only comforting, but one where we can grow and keep revising ourselves together.", "principle": "Practical ethics · growing together"}, {"id": "intimacy-peace", "text": "I increasingly treasure the kind of relationship that lets me lower my defenses and feel safe, not only intense passion.", "principle": "Attachment theory · felt security"}, {"id": "intimacy-freedom", "text": "The best intimacy makes both people freer, instead of turning love into possession or proof.", "principle": "Liberal view of love · non-possessive love"}]}, {"key": "career", "num": "Chapter 05", "title": "Career & Calling", "scenario": "Work takes up a large part of life, yet making a living and answering a calling do not always overlap. Some treat a career as a tool, some as a vocation, and some keep negotiating between responsibility and passion. What role do you hope work will play in your life?", "options": [{"id": "career-stability", "text": "A career should first support a stable life; meaning can be practiced outside work, little by little.", "principle": "Realism · survival first"}, {"id": "career-calling", "text": "I hope work itself can answer an inner calling, so that ability and meaning overlap as much as possible.", "principle": "Calling · mission-driven work"}, {"id": "career-growth", "text": "A career is a stage-based partnership; what matters is whether it keeps helping me grow.", "principle": "Developmentalism · self-realization"}, {"id": "career-service", "text": "I hope my work can genuinely help someone, instead of only creating more friction or empty motion.", "principle": "Ethics of service · being useful to others"}, {"id": "career-craft", "text": "I care about doing things beautifully and well; career meaning often comes from craftsmanship, not grand narratives.", "principle": "Craft ethics · focus and refinement"}, {"id": "career-balance", "text": "Work matters, but it should not swallow my whole life; I want to keep the parts of me that exist beyond a job.", "principle": "Holistic life view · balance of roles"}]}, {"key": "social", "num": "Chapter 06", "title": "Living With Society", "scenario": "You live in a personal world, yet you can never fully step outside a larger social structure. Friends, colleagues, strangers, and collective expectations all shape how you judge yourself and others. How do you want to live with society?", "options": [{"id": "social-nearby", "text": "I want to take good care of the people near me first; meaning often comes from concrete, nearby responsibilities.", "principle": "Care ethics · begin with the near"}, {"id": "social-public", "text": "I care more about whether I can move some small part of the public good, even if the change is modest.", "principle": "Civic ethics · public participation"}, {"id": "social-distance", "text": "Keeping some distance from society matters too; without that distance, collective noise can swallow my judgment.", "principle": "Stoicism · inner autonomy"}, {"id": "social-honesty", "text": "I want to remain an honest person in society. Even without doing anything grand, I do not want to grow numb or overly slick.", "principle": "Virtue ethics · honesty"}, {"id": "social-community", "text": "I believe meaning often comes from belonging to a trustworthy small community, not from trying to answer everyone.", "principle": "Communitarianism · bounded participation"}, {"id": "social-witness", "text": "I may not always be able to change things, but I at least want not to pretend I saw nothing when something matters.", "principle": "Ethics of witness · refusing indifference"}]}, {"key": "wealth", "num": "Chapter 07", "title": "Wealth & Values", "scenario": "Money can bring freedom, but it can also create new forms of anxiety. Some people see wealth as security, some as proof of capability, and some simply as a tool for more meaningful ends. What kind of relationship with wealth do you want to keep?", "options": [{"id": "wealth-freedom", "text": "The most important meaning of wealth is that it lets me live with dignity and freedom, without betraying myself just to survive.", "principle": "Liberalism · independence and choice"}, {"id": "wealth-tool", "text": "Money is a resource. I want it to serve the people and things that matter more, not the other way around.", "principle": "Aristotelian tradition · instrumental good"}, {"id": "wealth-restraint", "text": "I would rather keep my needs simple than let desire endlessly expand and begin to control my life.", "principle": "Simplicity · restraint"}, {"id": "wealth-security", "text": "I do not worship money, but I do admit that security changes the texture of life and the quality of one’s choices.", "principle": "Practical ethics · felt security"}, {"id": "wealth-distribution", "text": "Wealth matters not only in how much I have, but also in how I share it with the people and causes I care about.", "principle": "Care ethics · generosity and distribution"}, {"id": "wealth-distance", "text": "I want to use wealth without letting external possessions decide my self-worth.", "principle": "Stoicism · distance from externals"}]}, {"key": "art", "num": "Chapter 08", "title": "Art & Beauty", "scenario": "Art may not feed your survival directly, yet for many people it keeps life from becoming flat. Some seek beauty, some seek expression, and some seek a moment in which language fails and another kind of truth appears. What does art mean to you?", "options": [{"id": "art-feeling", "text": "Art reminds me that to be alive is not only to function, but also to feel deeply and fully.", "principle": "Aestheticism · the felt life"}, {"id": "art-perception", "text": "Art expands perception. It lets me see what is already there but usually hidden by habit.", "principle": "Phenomenology · perception and appearance"}, {"id": "art-freedom", "text": "Art gives me inner freedom. In it, I can step outside efficiency and other people’s expectations for a moment.", "principle": "Existentialism · inner freedom"}, {"id": "art-healing", "text": "Art helps me metabolize emotions that would otherwise stay wordless inside me.", "principle": "Aesthetic healing · emotional repair"}, {"id": "art-tradition", "text": "Through art, I can meet people who lived before me and feel that I am still in conversation with them.", "principle": "Cultural tradition · meeting those before us"}, {"id": "art-play", "text": "Art matters because it interrupts pure utility and returns a sense of play to life.", "principle": "Play theory · anti-utilitarian meaning"}]}, {"key": "body", "num": "Chapter 09", "title": "Body & Vitality", "scenario": "The body is not only a tool, but also the first place where fatigue, desire, limitation, and vitality are felt. Some people treat the body as an instrument to be trained, some as a home to be cared for, and some only remember it when it breaks down. What kind of relationship do you want with your body?", "options": [{"id": "body-existence", "text": "My body is not outside my life; it is the place where I exist first, and it deserves attention.", "principle": "Embodied philosophy · the body as existence"}, {"id": "body-stop", "text": "I want to live in a steadier rhythm, not in a cycle of overuse and repair.", "principle": "Middle way thought · balance"}, {"id": "body-awareness", "text": "Caring for the body starts with awareness: noticing hunger, fatigue, tension, and the need for rest in time.", "principle": "Mindfulness practice · awareness"}, {"id": "body-limits", "text": "Respecting the body means admitting my limits, not demanding endless output from myself.", "principle": "Ethics of finitude · acknowledging limits"}, {"id": "body-discipline", "text": "Discipline can also be a form of care, when it helps the body feel steadier instead of more controlled.", "principle": "Practical philosophy · discipline as care"}, {"id": "body-kindness", "text": "I want to stop treating my body only as a machine for goals and begin treating it with more kindness.", "principle": "Self-care · resisting self-objectification"}]}, {"key": "pain", "num": "Chapter 10", "title": "Suffering & Resilience", "scenario": "Suffering often arrives without permission: loss, illness, failure, shame, helplessness. It can narrow life, but it can also force a deeper question about what remains when control disappears. When pain arrives, what kind of answer do you most want to keep?", "options": [{"id": "pain-care", "text": "When pain comes, I first need to learn how not to abandon myself.", "principle": "Psychological integration · self-care"}, {"id": "pain-transcendence", "text": "Pain becomes bearable when I can place it inside a larger horizon of meaning.", "principle": "Religious and transcendent traditions · upward meaning"}, {"id": "pain-acceptance", "text": "Not everything can be changed. Sometimes the answer is to accept impermanence without collapsing into despair.", "principle": "Stoicism / Buddhism · accepting impermanence"}, {"id": "pain-resilience", "text": "Pain may wound me, but I still want to trust my capacity to recover and continue.", "principle": "Resilience theory · the power to recover"}, {"id": "pain-expression", "text": "To give pain language is already a way of loosening its grip.", "principle": "Expressive healing · putting experience into words"}, {"id": "pain-practice", "text": "When everything is hard, I believe in small and continuous actions more than dramatic transformation.", "principle": "Pragmatism · steady small steps"}]}, {"key": "death", "num": "Chapter 11", "title": "Mortality & Meaning", "scenario": "Thinking about death can feel distant, yet it quietly changes how we choose, love, delay, and let go. Some people confront it directly, some fold it into daily life, and some avoid it until a particular loss brings it close. When you face mortality, what matters most to you?", "options": [{"id": "death-present", "text": "Knowing life ends makes me want to live more honestly and stop postponing what truly matters.", "principle": "Existentialism · being-toward-death"}, {"id": "death-trace", "text": "What matters is leaving something behind: care, work, memory, or a trace that outlives me.", "principle": "Transpersonal meaning · legacy and trace"}, {"id": "death-nature", "text": "I want to meet mortality with less struggle, more acceptance, and a sense of returning to a larger order.", "principle": "Buddhist / Daoist thought · letting things follow their course"}, {"id": "death-reconciliation", "text": "If life is finite, then I want to spend less time on resentment and more time on reconciliation.", "principle": "Ethics of reconciliation · leaving fewer regrets"}, {"id": "death-today", "text": "Thinking about death reminds me that ordinary today is not expendable and should be lived carefully.", "principle": "Everyday philosophy · taking today seriously"}, {"id": "death-mystery", "text": "I may never solve death, but I want to keep a sense of reverence toward what exceeds understanding.", "principle": "Mystical traditions · reverence for the unknown"}]}];
+  const state = {
+    idx: 0,
+    answers: {}, // key -> optionId
+    notes: {},   // key -> freeText
+  };
+
+  // Tag mapping for transparent on-device reflective axes
+  const AXIS_WEIGHTS = {
+    // [outer(+), order(+), buffering(+)]  (negative = inner, openness/complexity, direct expression)
+    'birth-root': [1, 1, 0], 'birth-boundary': [-1, 0, -1], 'birth-chosen-belonging': [-1, -1, -1],
+    'birth-healing': [0, 0, -1], 'birth-dialogue': [0, -1, 0], 'birth-freedom-in-return': [-1, -1, 0],
+    'knowledge-autonomy': [-1, 0, -1], 'knowledge-humility': [-1, -1, 0], 'knowledge-practice': [1, 1, 0],
+    'knowledge-discipline': [0, 1, 1], 'knowledge-complexity': [-1, -1, 0], 'knowledge-joy': [-1, -1, -1],
+    'self-values': [-1, 1, 0], 'self-becoming': [-1, -1, -1], 'self-complexity': [-1, -1, 0],
+    'self-body': [-1, -1, -1], 'self-relational': [1, 0, 0], 'self-shadow': [-1, -1, -1],
+    'intimacy-stability': [1, 1, 0], 'intimacy-soul': [-1, -1, -1], 'intimacy-boundary': [0, 1, 1],
+    'intimacy-growth': [0, -1, -1], 'intimacy-peace': [-1, 0, 0], 'intimacy-freedom': [-1, -1, -1],
+    'career-stability': [1, 1, 1], 'career-calling': [-1, 0, -1], 'career-growth': [0, 0, 0],
+    'career-service': [1, 0, -1], 'career-craft': [0, 1, 0], 'career-balance': [-1, 0, 0],
+    'social-nearby': [1, 1, 0], 'social-public': [1, 0, -1], 'social-distance': [-1, 1, 1],
+    'social-honesty': [0, 1, -1], 'social-community': [1, 0, 0], 'social-witness': [1, -1, -1],
+    'wealth-freedom': [-1, 0, -1], 'wealth-tool': [1, 0, 0], 'wealth-restraint': [-1, 1, 1],
+    'wealth-security': [1, 1, 1], 'wealth-distribution': [1, 0, -1], 'wealth-distance': [-1, 1, 1],
+    'art-feeling': [-1, -1, -1], 'art-perception': [-1, -1, 0], 'art-freedom': [-1, -1, -1],
+    'art-healing': [-1, 0, 1], 'art-tradition': [1, 1, 0], 'art-play': [-1, -1, -1],
+    'body-existence': [-1, 0, -1], 'body-stop': [0, 1, 0], 'body-awareness': [-1, 0, 0],
+    'body-limits': [-1, -1, 0], 'body-discipline': [0, 1, 1], 'body-kindness': [-1, -1, -1],
+    'pain-care': [-1, 0, 0], 'pain-transcendence': [1, 0, 1], 'pain-acceptance': [-1, 0, 1],
+    'pain-resilience': [1, 1, 0], 'pain-expression': [-1, -1, -1], 'pain-practice': [1, 1, 0],
+    'death-present': [-1, -1, -1], 'death-trace': [1, 1, 0], 'death-nature': [-1, -1, 1],
+    'death-reconciliation': [1, 0, -1], 'death-today': [0, 1, 0], 'death-mystery': [-1, -1, 1],
+  };
+
+  // Tab switching
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  function switchTab(name) {
+    tabBtns.forEach(b => b.setAttribute('aria-selected', b.dataset.tab === name ? 'true' : 'false'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + name));
+  }
+  tabBtns.forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+  const elDots = document.getElementById('chapterDots');
+  const elProgressText = document.getElementById('progressText');
+  const elProgressFill = document.getElementById('progressFill');
+  const elChapNum = document.getElementById('chapNum');
+  const elChapTitle = document.getElementById('chapTitle');
+  const elChapScenario = document.getElementById('chapScenario');
+  const elOptList = document.getElementById('optList');
+  const elFreeNote = document.getElementById('freeNote');
+  const elQView = document.getElementById('questionView');
+  const elRView = document.getElementById('resultView');
+  const elPrev = document.getElementById('prevBtn');
+  const elNext = document.getElementById('nextBtn');
+
+  function answeredCount() { return Object.keys(state.answers).length; }
+
+  function renderDots() {
+    elDots.innerHTML = '';
+    CHAPTERS.forEach((c, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dot-btn' + (i === state.idx ? ' current' : '') + (state.answers[c.key] ? ' answered' : '');
+      b.textContent = String(i + 1);
+      b.title = c.title;
+      b.addEventListener('click', () => {
+        state.idx = i;
+        elRView.style.display = 'none';
+        elQView.style.display = 'block';
+        renderChapter();
+      });
+      elDots.appendChild(b);
+    });
+    const n = answeredCount();
+    elProgressText.textContent = n + ' of ' + CHAPTERS.length + ' chapters answered';
+    elProgressFill.style.width = Math.round((n / CHAPTERS.length) * 100) + '%';
+  }
+
+  function renderChapter() {
+    const c = CHAPTERS[state.idx];
+    elChapNum.textContent = c.num;
+    elChapTitle.textContent = c.title;
+    elChapScenario.textContent = c.scenario;
+    elOptList.innerHTML = '';
+    c.options.forEach(o => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'opt-btn' + (state.answers[c.key] === o.id ? ' selected' : '');
+      btn.innerHTML = '<span class="opt-main"></span><span class="opt-lens"></span>';
+      btn.querySelector('.opt-main').textContent = o.text;
+      btn.querySelector('.opt-lens').textContent = o.principle;
+      btn.addEventListener('click', () => {
+        state.answers[c.key] = o.id;
+        renderChapter();
+      });
+      elOptList.appendChild(btn);
+    });
+    elFreeNote.value = state.notes[c.key] || '';
+    elPrev.disabled = state.idx === 0;
+    elNext.textContent = state.idx === CHAPTERS.length - 1 ? 'Generate Reflective Mirror' : 'Next Chapter';
+    renderDots();
+  }
+
+  elFreeNote.addEventListener('input', () => {
+    state.notes[CHAPTERS[state.idx].key] = elFreeNote.value;
+  });
+
+  elPrev.addEventListener('click', () => {
+    if (state.idx > 0) { state.idx--; renderChapter(); }
+  });
+
+  elNext.addEventListener('click', () => {
+    if (state.idx < CHAPTERS.length - 1) {
+      state.idx++;
+      renderChapter();
+    } else {
+      renderResult();
+    }
+  });
+
+  function renderResult() {
+    const chosen = CHAPTERS.filter(c => state.answers[c.key]).map(c => {
+      const opt = c.options.find(o => o.id === state.answers[c.key]);
+      return { chapter: c, option: opt, note: (state.notes[c.key] || '').trim() };
+    });
+    if (chosen.length === 0) {
+      alert('Select at least one perspective across the chapters (or open the Complete Sample Reading tab).');
+      return;
+    }
+    const tradCounts = {};
+    let ax = [0, 0, 0];
+    chosen.forEach(item => {
+      const trad = item.option.principle.split('·')[0].trim();
+      tradCounts[trad] = (tradCounts[trad] || 0) + 1;
+      const w = AXIS_WEIGHTS[item.option.id] || [0, 0, 0];
+      ax[0] += w[0]; ax[1] += w[1]; ax[2] += w[2];
+    });
+    const topTrads = Object.entries(tradCounts).sort((a,b) => b[1] - a[1]).slice(0, 4);
+    const pct = v => Math.max(8, Math.min(92, Math.round(50 + (v / chosen.length) * 42)));
+
+    const p0 = pct(ax[0]), p1 = pct(ax[1]), p2 = pct(ax[2]);
+    const headline =
+      p0 >= 58 ? 'Meaning anchored through stewardship, responsibility, and tangible impact.' :
+      p0 <= 42 ? 'Meaning anchored through inner clarity, lived perception, and self-authorship.' :
+      'Meaning negotiated in the dialogue between inner authenticity and outward care.';
+    document.getElementById('resHeadline').textContent = headline;
+
+    const noteCount = chosen.filter(x => x.note).length;
+    document.getElementById('resSummary').textContent =
+      'Across ' + chosen.length + ' of 11 life chapters' + (noteCount ? ' (plus ' + noteCount + ' personal note' + (noteCount > 1 ? 's' : '') + ')' : '') +
+      ', your selections cluster most visibly around ' + topTrads.map(t => t[0]).join(', ') +
+      '. Rather than labeling your personality, the mirror highlights which values you protect first—and which quieter counter-voices remained unchosen.';
+
+    const elTrad = document.getElementById('resTraditions');
+    elTrad.innerHTML = '';
+    topTrads.forEach(([t, cnt]) => {
+      const sp = document.createElement('span');
+      sp.className = 'badge';
+      sp.textContent = t + ' (' + cnt + ')';
+      elTrad.appendChild(sp);
+    });
+
+    const axesMeta = [
+      ['Inner Experience', 'Outer Impact', p0],
+      ['Living With Complexity', 'Building Order', p1],
+      ['Direct Expression', 'Protective Buffering', p2],
+    ];
+    const elAxes = document.getElementById('resAxes');
+    elAxes.innerHTML = axesMeta.map(([l, r, p]) =>
+      '<div class="axis-row"><div class="axis-labels"><span>' + l + '</span><span>' + r + '</span></div>' +
+      '<div class="axis-bar"><div class="axis-marker" style="left:' + p + '%;"></div></div></div>'
+    ).join('');
+
+    const qs = [
+      p1 >= 55
+        ? 'Where does your instinct to build order protect you—and where might it postpone something that only starts inside uncertainty?'
+        : 'Where does your openness to complexity keep you free—and where might one concrete commitment turn reflection into form?',
+      p2 >= 55
+        ? 'When you hold things internally before speaking, what would change if you let someone meet you mid-process rather than after you are composed?'
+        : 'When you name what matters directly, which unspoken vulnerability or doubt still tends to stay off the table?',
+    ];
+    document.getElementById('resQuestions').innerHTML = qs.map(q => '<li>' + q + '</li>').join('');
+
+    document.getElementById('resChoices').innerHTML = chosen.map(item =>
+      '<li><strong>' + item.chapter.title + ':</strong> ' + item.option.principle +
+      (item.note ? ' — <em>“' + item.note.replace(/</g, '&lt;') + '”</em>' : '') + '</li>'
+    ).join('');
+
+    elQView.style.display = 'none';
+    elRView.style.display = 'block';
+    renderDots();
+  }
+
+  document.getElementById('jumpResultBtn').addEventListener('click', renderResult);
+  document.getElementById('quickDemoBtn').addEventListener('click', () => switchTab('sample'));
+  document.getElementById('openSampleFromRes').addEventListener('click', () => switchTab('sample'));
+  document.getElementById('backToQBtn').addEventListener('click', () => {
+    elRView.style.display = 'none';
+    elQView.style.display = 'block';
+    renderChapter();
+  });
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    state.idx = 0; state.answers = {}; state.notes = {};
+    elRView.style.display = 'none';
+    elQView.style.display = 'block';
+    renderChapter();
+  });
+
+  renderChapter();
+  </script>
+  
+<script>
+(function(){
+  const btn = document.getElementById('themeToggle');
+  const saved = localStorage.getItem('pwe_en_theme');
+  if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+  function syncLabel(){
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    btn.textContent = isLight ? 'Night Mode' : 'Light Mode';
+  }
+  syncLabel();
+  btn.addEventListener('click', function(){
+    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    if (next === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else document.documentElement.removeAttribute('data-theme');
+    localStorage.setItem('pwe_en_theme', next);
+    syncLabel();
+  });
+})();
+</script>
+
+</body>
+</html>
